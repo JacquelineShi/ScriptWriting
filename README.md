@@ -14,18 +14,17 @@ episodes/_template.yaml the episode data model
 episodes/ep01.yaml      EP. 01 "When You're Not His Only Option" (published)
 episodes/ep02.yaml      EP. 02 draft
 docs/laper-notes.md     where this workflow comes from: a reverse engineering of laper.ai
-.claude/skills/         /gate-premise /gate-structure /gate-scenes /gate-shots /gate-derived /doctor
+.claude/skills/         /write (default) plus /gate-* for one layer and /doctor
 ```
 
 Typical session:
 
 ```
-/gate-premise ep03 "idea in one or two sentences"
-/gate-structure ep03
-/gate-scenes ep03
-/gate-shots ep03
-/doctor ep03
-/gate-derived ep03
+/write ep03 "idea in one or two sentences"
 ```
 
-Each gate writes only its own section of the episode file and stops for approval.
+That produces the whole episode (structure, scenes, shots with visuals, subtitles and inner
+voice, cover and YouTube copy) plus a readable `episodes/ep03/script.md`. Then revise by
+naming a target ("rewrite s4", "shorter subtitles in s2"), or redo one layer with
+`/gate-structure`, `/gate-scenes`, `/gate-shots`, `/gate-derived`. `/doctor` gives notes
+without editing.

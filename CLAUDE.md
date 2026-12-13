@@ -18,24 +18,27 @@ keep a second copy of a scene in chat.
 
 Work on named fields and ids (`scenes[s3].shots[s3.2].subtitle`), not on "the middle part".
 
-## Five gates, one at a time
+## Default: one idea in, one whole episode out
 
-Each gate has a skill: `/gate-premise`, `/gate-structure`, `/gate-scenes`, `/gate-shots`,
-`/gate-derived`. A gate writes only its own section of the episode file, then stops and
-waits for Jackie's approval. Do not run ahead to the next gate unasked. Do not redo an
-approved gate unless she asks; if a later gate exposes a problem in an earlier one, say so
-and propose the smallest fix.
+The normal way to work is `/write epNN "idea"`. It produces the complete episode in one
+pass (feeling, outline, beats, scenes, shots, derived assets, readable `script.md`), runs
+the doctor and the self-audit on itself, commits, and hands Jackie a finished draft to
+react to. Do not stop for approval between layers unless she asks for a step-by-step run.
 
-| Gate | Writes | Jackie checks |
+The layers inside the file, and the skill that redoes just that layer on request:
+
+| Layer | Fields | Redo with |
 |---|---|---|
-| 1 premise | `feeling`, `logline`, `man`, `title` candidates | is the feeling one anyone in a situationship recognises |
-| 2 structure | `outline` (Markdown, causal chain, ending promise), `beats` (3 to 6) | where the reversal is, what emotion the ending lands on |
-| 3 scenes | `scenes[]` with `month`, `location`, `summary`, `beats` covered | month span, rhythm |
-| 4 shots | `scenes[].shots[]` with `visual`, `subtitle`, `inner_voice`, `duration_s` | subtitles sound spoken, visuals are paintable |
-| 5 derived | `derived.*` | against her publishing feedback in `series/publishing.md` |
+| premise | `feeling`, `logline`, `man`, `title_candidates` | `/gate-premise` |
+| structure | `outline`, `beats` | `/gate-structure` |
+| scenes | `scenes[]` (month, location, summary) | `/gate-scenes` |
+| shots | `scenes[].shots[]` (visual, subtitle, inner_voice, duration) | `/gate-shots`, can target one scene |
+| derived | `derived.*`, `episodes/epNN/*.md` | `/gate-derived` |
 
-`/doctor` is read-only: it returns prioritised notes attached to shot and scene ids and
-changes nothing. Run it when asked, or offer it once after gate 4.
+`/doctor` is read-only: prioritised notes attached to scene and shot ids, no edits.
+
+After the draft, Jackie revises by naming a target ("rewrite s4", "shorter subtitles in
+s2", "move the reversal earlier"). Change only that target.
 
 ## Editing rules
 
