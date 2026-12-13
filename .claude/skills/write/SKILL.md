@@ -26,8 +26,7 @@ the matching gate skill but without pausing between them:
    voice on at most a third of shots, durations summing to 60 to 120 s with the 3 s title
    and 1 s end card
 5. derived (`gate-derived`): cover title split, YouTube title, description, 5 hashtags
-   (mark unverified ones), plus `episodes/epNN/subtitles.md` and
-   `episodes/epNN/seedream-prompts.md`
+   (mark unverified ones)
 
 Set `status: draft`.
 
@@ -43,7 +42,9 @@ restated ideas, shot 1 strength, last shot lands as an image, YAML parses, ids u
 
 ## Deliver: the readable script
 
-Write `episodes/epNN/script.md` in this shape and show it to Jackie in full:
+Run `python3 tools/render.py epNN`. It writes `episodes/epNN/script.md`, `subtitles.md` and
+`seedream-prompts.md` from the YAML (never hand-edit those three). Show `script.md` to Jackie
+in full. Its shape:
 
 ```
 # EP. NN · {title}

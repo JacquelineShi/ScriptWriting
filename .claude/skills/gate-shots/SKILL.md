@@ -14,7 +14,8 @@ scene only.
    - `visual`: for Seedream, soft painted no-outline style. Emotion and composition first:
      where she is in frame, what her face is doing, light, one telling detail. No text in
      image. Keep the heroine's design consistent across shots; reuse phrasing for her look.
-   - `subtitle`: what is said or texted, short enough to read in about two seconds. Speech,
+   - `speaker`: who says the subtitle (Emma, Theo ...), null for a silent shot.
+   - `subtitle`: what is said, short enough to read in about two seconds. Speech,
      not caption. May be null for a silent shot.
    - `inner_voice`: one honest first-person thought, or null. Not every shot needs one; at
      most about a third of shots should.

@@ -19,7 +19,8 @@ Argument: `epNN`.
    - `hashtags`: exactly 5 (1 to 2 broad, 2 to 3 niche, optionally 1 series tag). Verify
      niche fit and volume with a web search when available and list the verified ones in
      `hashtags_verified`; label the rest as unverified.
-3. Write export files under `episodes/epNN/`:
+3. Run `python3 tools/render.py epNN` to regenerate the files under `episodes/epNN/`
+   (do not hand-write them):
    - `subtitles.md`: shot id, duration, subtitle, inner voice (italic marked), month label
      changes, in order.
    - `seedream-prompts.md`: one prompt per shot, id first, with the shared style prefix

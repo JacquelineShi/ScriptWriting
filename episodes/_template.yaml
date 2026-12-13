@@ -32,6 +32,7 @@ episode:
       shots:
         - id: s1.1
           visual: null    # paintable Seedream description: emotion, composition, no text
+          speaker: null   # Emma, Theo ... or null for a silent shot
           subtitle: null  # spoken, readable in ~2 s
           inner_voice: null
           duration_s: 0

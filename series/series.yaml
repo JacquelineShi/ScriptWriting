@@ -14,7 +14,7 @@ series:
   tone: literary, observational, warm; never advice-column, never a thesis
 
 heroine:
-  name: null            # TODO Jackie: confirm the heroine's name
+  name: Emma            # named by Jackie in the EP. 03 idea, 2026-12-13
   one_line: null        # who she is in one sentence, as she would describe herself
   look_ref: EP. 02 storyboard frames (see series/style.md)
 
@@ -22,6 +22,9 @@ recurring_men:
   - name: Ben
     pattern: texts every few months; she turns out to be one of several
     episodes: [ep01]
+  - name: Theo
+    pattern: a full boyfriend on Sundays, a polite acquaintance the other six days
+    episodes: [ep03]
 
 worldview:
   # Durable rules for the fictional world. Flat key/value. Agent is read-only here.
