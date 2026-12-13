@@ -1,33 +1,29 @@
 ---
 name: doctor
-description: Read-only script doctor for an episode. Maps outline and beats, reads the scenes and shots that matter, and returns prioritised notes attached to scene and shot ids. Never edits the episode. Use after gate 4, or whenever Jackie asks what is wrong before deciding what to change.
+description: Read-only script doctor for an episode. Reads thesis, outline and beats first, then the shots that matter, and returns prioritised notes attached to scene and shot ids. Never edits the episode except to record notes in doctor_notes.
 ---
 
 # Doctor (read-only)
 
-Argument: `epNN`, optionally a focus (`/doctor ep03 opening`, `/doctor ep03 s4`).
+Argument: `epNN`, optionally a focus (`/doctor ep03 opening`).
 
-Order of reading, like a script doctor and not a rewriter: `feeling` and `outline` first,
-then `beats`, then only the scenes and shots the structure points at. Say which you read.
+Read `thesis`, `outline`, `beats`, then only the scenes and shots the structure points at.
+Say which you read.
 
 Checks, in priority order:
 
-1. **Promise vs delivery.** Does the last shot deliver the ending promise in the outline
-   as an image? Does the episode actually show the `feeling`, or explain it?
-2. **Causal chain.** Any beat with no cause in the previous one, or no consequence in the
-   next? Any scene that carries no beat?
-3. **Opening three seconds.** Shot 1 image + subtitle: would a stranger stop? The cover is
-   not shown in feed.
-4. **Emotional curve.** Which shot is the peak? Is there a dip right before it? Is anything
-   after the peak longer than it needs to be?
-5. **Subtitle density and voice.** Any subtitle too long for about two seconds? Any line
-   that reads as caption, advice or thesis rather than speech? Any parallel reversal line?
-6. **Inner voice ration.** More than about a third of shots with inner voice, or an inner
-   voice that explains what the image already shows?
-7. **Time labels.** Do the month jumps serve the man's pattern, or just mark time?
-8. **Consistency.** Heroine design phrasing consistent across visuals; names and locations
-   match `series/series.yaml`.
+1. **Shown, not told.** Can a viewer see the pattern from behaviour alone? Does any dialogue or inner voice explain the thesis? Any line poetic or advice?
+2. **Chemistry.** Is there a moment of real warmth that makes her investment
+   understandable? Is the man more than a villain, Emma more than a victim?
+3. **Opening.** Shot 1: would a stranger stop scrolling? The cover is not shown in feed.
+4. **The telling moment.** Is there one specific, visual detail where Emma notices? Is it
+   given enough time to land (her face)?
+5. **Ending.** Does the last shot land as an image? No product on screen unless this is an
+   ad version Jackie asked for.
+6. **Runtime and density.** 30 to 60 s, 10 to 18 shots, nothing on screen too long to read.
+7. **Voice.** Natural American English; texts look like real texts; no parallel reversals.
+8. **Production.** Image prompts concise and text-free, motion prompts only action and
+   camera, locations reused where possible, character names match `series/series.yaml`.
 
-Output: a list sorted by priority, each item `priority (high/med/low) · target id · note ·
-smallest fix`. Write the same list into `doctor_notes` in the episode file. Change nothing
-else. End by asking which notes Jackie wants acted on; do not act on your own.
+Output: a list sorted by priority, each `priority · target id · note · smallest fix`. Write
+it into `doctor_notes`. Change nothing else. Ask which notes Jackie wants acted on.

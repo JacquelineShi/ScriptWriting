@@ -1,19 +1,55 @@
-# EP. 01, published 2026-12-13 to Instagram and TikTok (one shared post) and YouTube.
-# Recorded after the fact from Jackie's decisions; shots were not written in this format.
+# EP. 01. Published 2026-12-13 as "When You're Not His Only Option".
+# The scenes below are the story as written in the creative brief (docs/creative-brief.md),
+# kept as the reference example of the format. Shots were produced outside this repo and are
+# not recorded here; the published cut may differ in detail.
 episode:
   number: 1
   status: published
   title: When You're Not His Only Option
+  title_in_brief: The Man Who Always Comes Back
+  thesis: Someone can genuinely like you and genuinely like other people, too.
   feeling: he seems to like you, but not enough to commit
-  logline: >
-    Ben texts every few months. On Bondary's timeline she finds out she is one of several.
+  logline: >-
+    Every time Emma starts to move on from Ben, he reappears with a small message that pulls
+    her back. Their time together is warm and real, and his phone keeps lighting up.
   man:
     name: Ben
-    pattern: texts every few months; she is one of several
+    pattern: reappears after weeks of silence with a small message that pulls her back
     recurring: true
+  scenes:
+    - id: s1
+      label: Three weeks later
+      location: Emma's bedroom, night
+      summary: >-
+        Ben texts "walked past that ramen place on 9th lol". She sits up, types and deletes,
+        replies "lol which one", smiles.
+    - id: s2
+      label: null
+      location: Ramen shop, flashback
+      summary: He steals the egg from her bowl; she reaches for his chopsticks; he pulls them away, grinning.
+    - id: s3
+      label: null
+      location: City street, early evening
+      summary: Walking together, he moves to the traffic side and asks how her mother is doing. She is touched.
+    - id: s4
+      label: null
+      location: Restaurant, night
+      summary: >-
+        His phone lights up, Sophie: "still laughing about last night lol". He smiles and turns
+        it face down. Emma's smile fades for a moment.
+    - id: s5
+      label: Six days later
+      location: Emma's bedroom, night
+      summary: Ben has gone silent. She scrolls months of history and sees reconnections followed by silence.
+    - id: s_reveal
+      label: null
+      location: Bondary analysis interface (post-production)
+      summary: The conversation history turns into the Bondary analysis.
+      product: true
+  reads_from: months of her chat history with Ben
+  the_read: He seems genuinely interested in you, but he's likely still keeping his options open.
   derived:
     youtube_title: When You're Not His Only Option | Love & Other Uncertainties Ep. 1
     description_register: this is what it looks like when you're not his only option
   notes:
     - art made with Nano Banana; not the style reference going forward
-    - the title "The Man Who Always Comes Back" was reserved for a later episode, not used here

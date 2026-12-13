@@ -1,30 +1,25 @@
 ---
 name: gate-shots
-description: Gate 4 of the episode workflow. Write shots for each approved scene: paintable Seedream visual, spoken subtitle, optional italic inner voice, duration. Writes only scenes[].shots in episodes/epNN.yaml, then stops for approval. Can target one scene.
+description: Redo shots for one scene or a whole episode in episodes/epNN.yaml: image prompt, motion prompt, dialogue, phone texts, rare inner voice, duration. Can target one scene (/gate-shots ep03 s2).
 ---
 
-# Gate 4: Shots
+# Shots layer
 
-Arguments: `epNN`, optionally a scene id (`/gate-shots ep03 s2`) to write or rewrite one
-scene only.
+Arguments: `epNN`, optionally a scene id.
 
-1. Read `CLAUDE.md`, `series/style.md`, `series/series.yaml` and the episode file. Refuse
-   if `scenes` is empty.
-2. For each target scene write `shots[]`, typically 2 to 5 per scene, 15 to 25 per episode:
-   - `visual`: for Seedream, soft painted no-outline style. Emotion and composition first:
-     where she is in frame, what her face is doing, light, one telling detail. No text in
-     image. Keep the heroine's design consistent across shots; reuse phrasing for her look.
-   - `speaker`: who says the subtitle (Emma, Theo ...), null for a silent shot.
-   - `subtitle`: what is said, short enough to read in about two seconds. Speech,
-     not caption. May be null for a silent shot.
-   - `inner_voice`: one honest first-person thought, or null. Not every shot needs one; at
-     most about a third of shots should.
-   - `duration_s`: realistic, 2 to 6 s. Total should land between 60 and 120 s including
-     the 3 s opening title and 1 s end card.
-3. Shot 1 has to work alone: the Reel autoplays from frame one and the cover is not shown.
-   Say in one line why shot 1 stops a thumb.
-4. The last shot lands as an image. If it needs an inner-voice explanation to work, the
-   structure is the problem; say so instead of writing the explanation.
-5. Self-audit per CLAUDE.md (parallel reversals in subtitles and inner voice are the
-   usual failure). Set `status: shots`. Show the shots as a table (id, duration, subtitle,
-   inner_voice) plus the visuals beneath, stop. Offer `/doctor` once.
+For each shot:
+- `duration_s`: 2 to 4. Whole episode 10 to 18 shots, 30 to 60 s with the 1 s end card.
+- `image`: concise still prompt for this shot only: who, where, expression, pose,
+  composition, light. Characters per the approved designs. No text in the image; phones show
+  a blank glowing screen.
+- `motion`: image-to-video from that still: the action, the expression change, the camera
+  move. Nothing else.
+- `speaker` + `dialogue`: what is said aloud, natural American English, short enough to read
+  in about two seconds. Only when someone actually speaks.
+- `texts`: phone messages on screen, `{from, text}`, written the way people text.
+- `zh`, `dialogue_zh`, text `zh`: the Chinese layer (CLAUDE.md), natural spoken Chinese.
+- `inner_voice`: 0 to 2 in the whole episode. Never names the pattern or the lesson.
+
+Shot 1 must stop the scroll on its own: a face, an action, a message landing.
+
+Re-render with `python3 tools/render.py epNN`, show the shots, stop.

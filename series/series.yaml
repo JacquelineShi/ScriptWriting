@@ -1,35 +1,74 @@
-# Project-level truth for the series. The agent reads this and does not change it
-# unless Jackie's latest message asks for a specific value.
+# Project-level truth. The agent reads this and does not change it unless Jackie's latest
+# message asks for a specific value. Full brief: docs/creative-brief.md
 
 series:
+  brand: Bondary (AI-powered dating analysis app)
   banner: Bondary Originals
   title: Love & Other Uncertainties
-  format: animated short drama, 9:16 (1080x1920), 1 to 2 minutes
-  platforms: [TikTok, Instagram Reels, YouTube]
+  format: cinematic 2D animation, 9:16, 30 to 60 s per episode
+  season_1: 10 episodes, released daily
+  platforms: [Instagram Reels, TikTok, YouTube Shorts]
+  audience: women aged 25 to 40 navigating modern dating
   structure: >
-    Serialized drama in the Sex and the City mould: a fixed heroine, recurring men,
-    ongoing arcs. For now every episode works as a standalone story; no series bible
-    or large backstory yet (Jackie, 2026-12-12).
-  pov: heroine, first person; inner voice allowed and shown in italics
-  tone: literary, observational, warm; never advice-column, never a thesis
+    Standalone episodes inside a continuous storyline, with a recurring heroine and
+    recurring men. No large series bible yet (Jackie, 2026-12-12).
+  language: natural, conversational American English
+  tone: literary in titles; on screen, observed and specific, never advice or narration
+
+product_reveal:
+  default: off            # IP first (Jackie, 2026-12-13); only for an ad version she asks for
+  placement: last scene before the end card
+  format: her chat history transitions into the Bondary analysis interface
+  label: The Read
+  example: "He seems genuinely interested in you, but he's likely still keeping his options open."
+  tagline: "Stop guessing. Start knowing."
+  added_in_post: true
 
 heroine:
-  name: Emma            # named by Jackie in the EP. 03 idea, 2026-12-13
-  one_line: null        # who she is in one sentence, as she would describe herself
-  look_ref: EP. 02 storyboard frames (see series/style.md)
+  name: Emma
+  age: early thirties
+  city: New York City
+  one_line: >
+    Stylish, intelligent, independent, self-assured, emotionally perceptive, approachable
+    and feminine. Makes rational decisions and still feels the uncertainty.
+  look_ref: approved character design (EP. 02 storyboard frames)
 
-recurring_men:
+men:
   - name: Ben
-    pattern: texts every few months; she turns out to be one of several
+    age: early thirties
+    one_line: >
+      Attractive, charismatic, confident, playful, affectionate, naturally charming. Genuinely
+      attracted to Emma and enjoys their time together; also keeps his options open. Never
+      manipulative or villainous.
+    pattern: reappears after weeks of silence with a small message that pulls her back in
     episodes: [ep01]
   - name: Theo
-    pattern: a full boyfriend on Sundays, a polite acquaintance the other six days
+    one_line: a full boyfriend on Sundays, a polite acquaintance the other six days
+    pattern: one perfect day a week, nothing in between
     episodes: [ep03]
 
-worldview:
-  # Durable rules for the fictional world. Flat key/value. Agent is read-only here.
-  episode_feeling_rule: >
-    Every episode names one feeling that anyone in a situationship recognises, and
-    shows it through concrete scenes, never through explanation.
-  time_labels: month labels ("March", "April") mark time jumps on screen
-  ending_rule: the last shot should land as an image, not as an inner-voice explanation
+other_characters:
+  - name: Sophie
+    role: another woman Ben is seeing; appears only as a text on his phone (EP. 01)
+
+brief_overrides:
+  # Decisions Jackie made after the brief. These win over docs/creative-brief.md.
+  - topic: purpose and product reveal
+    brief: every episode is also a paid ad and ends on the Bondary reveal
+    now: >
+      Build awareness of and trust in the IP first, not ads. No product reveal by default;
+      only for an ad version Jackie asks for (2026-12-13).
+  - topic: episode length
+    brief: about 30 s
+    now: 30 to 60 s (Jackie, 2026-12-13)
+  - topic: EP. 01 title
+    brief: The Man Who Always Comes Back
+    now: >
+      Published as "When You're Not His Only Option" (2026-12-11). "The Man Who Always
+      Comes Back" moved to EP. 02.
+  - topic: image model and look
+    brief: hand-painted gouache and watercolor, vintage editorial illustration
+    now: >
+      From EP. 02, Seedream with a soft painted, no-outline, slightly cuter look; EP. 01's
+      inked-watercolor realistic look is not the reference (Jackie, 2026-12-12). Keep the
+      brief's gouache palette, paper texture and cinematic light.

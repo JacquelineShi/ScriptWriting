@@ -1,20 +1,18 @@
 ---
 name: gate-scenes
-description: Gate 3 of the episode workflow. Break approved beats into scenes with month labels, locations and one-line summaries. Writes only scenes[] (without shots) in episodes/epNN.yaml, then stops for approval.
+description: Redo the scene list of an episode (labels, locations, one-line summaries, beats covered) in episodes/epNN.yaml.
 ---
 
-# Gate 3: Scenes
+# Scenes layer
 
 Argument: `epNN`.
 
-1. Read `CLAUDE.md`, `series/series.yaml`, `series/style.md` and the episode file. Refuse
-   if `beats` is empty.
-2. Create `scenes[]`, usually 4 to 7 for a 1 to 2 minute episode. For each:
-   - `id` (s1, s2 ...), `month` (an on-screen label or null), `location`, `summary` (one
-     line, what we see and what turns), `beats` (which beat ids this scene carries).
-   - Every beat must be covered by at least one scene. A scene may carry several beats.
-   - Month labels are for real time jumps that serve the pattern ("he comes back"), not
-     decoration. Say the total span in your summary to Jackie.
-3. Do not write shots, subtitles or inner voice yet.
-4. Self-audit, set `status: scenes`, show the scene list as a table (id, month, location,
-   summary), stop.
+- 4 to 6 scenes. Add `s_reveal` (`product: true`) last only for an ad version Jackie asks for.
+- `label`: an on-screen time label only where a jump matters ("Three weeks later", "Six days
+  later"); otherwise null.
+- `location`: New York specifics where they help (a ramen place on 9th, a stoop, the subway).
+  Reuse locations to save generations.
+- Every beat covered by at least one scene.
+- The last scene lands as an image, not as an explanation.
+
+Show the list as a table and say which shots no longer fit.

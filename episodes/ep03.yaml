@@ -1,338 +1,303 @@
-# EP. 03. First full draft from Jackie's idea (2026-12-13):
-# "The Sunday Boyfriend. 周日一起买菜做饭，周一他恢复陌生人的节奏；Emma决定不再预留整个周末。"
+# EP. 03. Jackie's idea (2026-12-13): "The Sunday Boyfriend. 周日一起买菜做饭，周一他恢复陌生人的节奏；
+# Emma决定不再预留整个周末。" Second draft: cut from 96 s to 30-60 s, no product reveal.
 episode:
   number: 3
   status: draft
   title: The Sunday Boyfriend
+  title_zh: 周日男友
   title_candidates:
-    - The Sunday Boyfriend          # Jackie's; kept as the working title
+    - The Sunday Boyfriend          # Jackie's; working title
     - Sundays Only
-    - What He Does With the Rest of the Week
     - Monday, He's Someone Else
     - Open Weekends
-    - A Day a Week
 
+  thesis: >-
+    He can mean every minute of Sunday and still have no room for her on Monday.
   feeling: >-
     he gives you one perfect day a week, and you keep the other six open for it
   logline: >-
-    Every Sunday Emma and Theo shop, cook and fall asleep on the couch like a couple.
-    Every Monday he goes back to texting like a stranger. After a Saturday spent waiting
-    for him to confirm, she stops saving her whole weekend for a man who only turns up
-    for one day of it.
+    Every Sunday Emma and Theo shop, cook and fall asleep on the couch like a couple. Every
+    Monday he texts like a stranger. After a Saturday spent waiting for him to confirm, she
+    stops keeping her weekend free.
+  zh:
+    feeling: 他每周给你完美的一天，你把剩下六天都空出来等这一天。
+    logline: 每个周日，Emma 和 Theo 一起逛市集、做饭、窝在沙发上睡着，像一对真正的情侣。每到周一，他又回到陌生人的节奏。一个空等了一整天的周六之后，她不再把周末留给他。
+    outline: |
+      1. 三月·周日：市集挑香草，他在厨房从背后搂着她试味道，沙发上她把脚搭在他腿上，门口额头一吻："下周日老时间？"化学反应是真的。
+      2. 周一：她的消息秒已读，晚上才回"haha nice"。到周三，她把一长段话删到只剩"这周怎么样？"
+      3. 五月·周六：她空出一整天。厨房的光从金色变成深蓝。晚上他终于发来"明天还行吧？"她隔着房间看着手机，然后答应了朋友的早午餐。
+      4. 周日：和朋友吃早午餐。他发"去市集？"，她回"今天有事，下周日再说吧。"没有道歉。
+      5. 周四：她给自己做那顿周日的饭，用她选的那种香草。身后手机亮起"周日？"，她没有回头。
+
+      结尾：一个属于她自己的普通工作日晚上。是释然，不是报复。
   man:
     name: Theo
-    pattern: a full boyfriend on Sundays, a polite acquaintance the other six days
+    pattern: a full boyfriend on Sundays, two-word replies the rest of the week
     recurring: false
 
   outline: |
-    # The Sunday Boyfriend
+    1. **March, Sunday.** Market, the herb she picks, his hand at her waist while she cooks,
+       her feet in his lap, a forehead kiss at the door: "Same time next Sunday?" Real chemistry.
+    2. **Monday.** Her message is read and answered at night with "haha nice". By midweek she is
+       deleting her long text down to "how's your week?".
+    3. **May, Saturday.** She has kept the day free. Gold light turns blue on the oven clock. At
+       night he finally texts "tomorrow still good?". She looks at it from across the room, then
+       says yes to her friend's brunch instead.
+    4. **Sunday.** Brunch with friends. His "market?" gets "I'm out today. Maybe next Sunday."
+    5. **Thursday.** She cooks the Sunday meal for herself, with the right herb. Behind her the
+       phone lights up "Sunday?". She doesn't turn around.
 
-    1. **A Sunday in March.** Market, herbs, his hand at her waist while she stirs, her feet
-       in his lap on the couch. It looks exactly like a relationship. At the door: "Same time
-       next Sunday?" She says yes without thinking, because why would she not.
-    2. **Monday to Saturday.** Her message about leftovers is read at once and answered at
-       night with two words. By Wednesday she is shortening her texts so they do not sound
-       like waiting. He is "busy, good though". She decides that is what busy looks like.
-    3. **April. Her week starts bending.** She buys two of everything on Friday, turns down
-       her friends on Saturday night, cleans a clean kitchen. Sunday arrives and is as good
-       as the first one. That is the trap: nothing is wrong on the one day she can check.
-    4. **A Saturday in May.** She keeps the day free. He has not confirmed. The oven clock
-       goes from gold light to blue. At nine his text arrives: "tomorrow still good?" She
-       sees the shape of it for the first time: six of her days held open so he can have one.
-    5. **The turn.** She does not answer him that night. She answers her friend instead:
-       "is brunch still on tomorrow? i'm in." Sunday morning his "market?" lands on a terrace
-       table between mimosas. She writes back "I'm out today. Maybe next Sunday." No sorry at
-       the front of it.
-    6. **A Thursday.** She cooks the good meal for herself, on a weekday, with the right herb.
-       One plate, a book, the window gone dark blue. Behind her the phone lights up: "Sunday?"
-       She does not turn around.
-
-    **Ending promise:** the last image is Emma at her own table on an ordinary night, and the
-    phone asking for Sunday is just a light in the background. The feeling it leaves is relief,
-    not revenge.
+    **Ending:** an ordinary weeknight that belongs to her, his Sunday reduced to a light in the
+    background. Relief, not revenge.
   beats:
     - id: b1
-      change: >-
-        Theo spends a whole Sunday with Emma at full intimacy and leaves with "same time next
-        Sunday"; she agrees without thinking, which sets the standing appointment.
+      change: Theo spends a full, tender Sunday with Emma and leaves asking for the same next week; she agrees.
+      change_zh: Theo 陪她过了完整又温柔的一个周日，走时约下周，她答应了。
     - id: b2
-      change: >-
-        Across the week his replies shrink to two words while hers get shorter to hide the
-        waiting; she explains it as busy and keeps Sunday.
+      change: On weekdays his replies shrink; she trims her own texts so they don't look like waiting.
+      change_zh: 工作日他的回复越来越短；她也把自己的消息删短，免得像在等他。
     - id: b3
-      change: >-
-        She rearranges her week around Sunday (shops Friday, declines friends Saturday,
-        cleans Saturday night); Sunday is perfect again, which makes the pattern harder to
-        question.
+      change: A Saturday kept free ends with his late "tomorrow still good?"; she answers her friend instead.
+      change_zh: 空等一整天的周六，他很晚才问"明天还行吧"；她转头答应了朋友。
     - id: b4
-      change: >-
-        She spends a Saturday waiting for a confirmation that comes at nine; she sees she
-        has been holding six days open for one.
+      change: She spends Sunday with friends and tells him she's out, with no apology.
+      change_zh: 周日她和朋友在一起，告诉他自己有事，没有道歉。
     - id: b5
-      change: >-
-        She answers her friend instead of him, goes to Sunday brunch, and tells him she is
-        out without an apology.
-    - id: b6
-      change: >-
-        She cooks the Sunday meal for herself on a Thursday; his "Sunday?" arrives and she
-        lets it sit.
+      change: She gives herself the Sunday meal on a Thursday and leaves his "Sunday?" unanswered.
+      change_zh: 周四她给自己做了那顿周日的饭，"周日？"留着没回。
 
   scenes:
     - id: s1
-      month: March
-      location: Sunday farmers' market, then Emma's kitchen and couch
-      summary: The Sunday ritual at its best, ending with "same time next Sunday" at the door.
+      label: March · Sunday
+      location: Farmers' market, then Emma's kitchen, couch and front door
+      summary: The Sunday ritual at its best, ending with "same time next Sunday?".
+      summary_zh: 周日仪式最好的样子，以"下周日老时间？"结束。
       beats: [b1]
       shots:
         - id: s1.1
-          duration_s: 4
-          visual: >-
-            Sunday morning farmers' market, soft spring light, stalls of tomatoes and herbs.
-            Emma (series design) holds a paper bag of tomatoes; Theo stands shoulder to
-            shoulder with her holding two bunches of herbs up for her to choose. Warm,
-            close two-shot, both relaxed and smiling.
+          duration_s: 3
+          zh: 春天的市集，两人肩并肩站在香草摊前，Theo 举着两把香草让她选。
+          image: >-
+            Sunny spring farmers' market in New York. Emma and Theo shoulder to shoulder at an
+            herb stall, Theo holding up two bunches of herbs for her to choose, both smiling.
+            Warm close two-shot.
+          motion: >-
+            Theo lifts one bunch, then the other, playfully; Emma leans in to smell them and
+            laughs. Slight push in.
           speaker: Theo
-          subtitle: "Basil or the other one?"
+          dialogue: Basil or the other one?
+          dialogue_zh: 罗勒，还是另一种？
+          texts: []
           inner_voice: null
         - id: s1.2
-          duration_s: 3
-          visual: >-
-            Close on Emma smelling each bunch with her eyes closed, amused, sun on her
-            cheek, Theo soft-focus behind her.
-          speaker: Emma
-          subtitle: "The other one. Trust me."
+          duration_s: 4
+          zh: 她的小厨房，她在搅锅，Theo 从背后搂着她的腰，用木勺试味道。
+          image: >-
+            Emma's small kitchen, late afternoon light, steam from a pan. Emma stirs; Theo
+            behind her, one hand at her waist, tasting from a wooden spoon. Intimate
+            over-the-shoulder framing.
+          motion: >-
+            Theo tastes, his eyebrows lift; Emma glances back with a told-you-so smile. Steam
+            drifts. Camera holds.
+          speaker: Theo
+          dialogue: Okay. You were right about the herb.
+          dialogue_zh: 好吧，香草你选对了。
+          texts: []
           inner_voice: null
         - id: s1.3
-          duration_s: 5
-          visual: >-
-            Emma's small kitchen, late afternoon light through the window, onions on the
-            board, steam from a pan. Emma stirs; Theo stands behind her with one hand at her
-            waist, chin near her shoulder. Intimate over-the-shoulder framing.
-          speaker: Theo
-          subtitle: "Okay, you were right about the herb."
-          inner_voice: "On Sundays he stands this close."
+          duration_s: 3
+          zh: 黄昏的沙发，她的脚搭在他腿上，两人看着电影快睡着了。
+          image: >-
+            Dusk, living room. Emma's feet across Theo's lap on the couch, two empty bowls on
+            the coffee table, film light on their faces, both half asleep. Wide, cosy, blue-gold.
+          motion: Theo's thumb moves absently over her ankle; Emma's eyes close. Very slow push in.
+          speaker: null
+          dialogue: null
+          texts: []
+          inner_voice: null
         - id: s1.4
           duration_s: 4
-          visual: >-
-            Dusk. Living room couch, two empty bowls on the coffee table, Emma's feet across
-            Theo's lap, a film glowing on the TV, both half asleep. Wide, cosy, blue-gold.
-          speaker: null
-          subtitle: null
-          inner_voice: null
-        - id: s1.5
-          duration_s: 4
-          visual: >-
-            Night, Emma's front door from inside the flat. Theo in his jacket, kissing her
-            forehead, one hand on the door frame. Warm hall light behind him.
+          zh: 夜里门口，Theo 穿好外套亲她额头，她站在门口笑着目送他走。
+          image: >-
+            Night, Emma's front door from inside. Theo in his jacket kissing her forehead, one
+            hand on the door frame, warm hall light behind him.
+          motion: >-
+            Theo kisses her forehead and steps back into the hallway; Emma stays in the
+            doorway, smiling. Camera holds on her as he leaves frame.
           speaker: Theo
-          subtitle: "Same time next Sunday?"
-          inner_voice: null
-        - id: s1.6
-          duration_s: 2
-          visual: >-
-            Emma alone in the doorway after he has gone, still smiling, hall light on her
-            face, the flat dark behind her.
-          speaker: Emma
-          subtitle: "Same time."
+          dialogue: Same time next Sunday?
+          dialogue_zh: 下周日老时间？
+          texts: []
           inner_voice: null
 
     - id: s2
-      month: null
-      location: Emma's week, mostly through her phone
-      summary: Monday to Saturday, his replies shrink and hers shorten to hide the waiting.
+      label: Monday
+      location: Emma's office, her bed, a bus
+      summary: His replies shrink; hers get shorter so they don't look like waiting.
+      summary_zh: 他的回复越来越短，她的也越来越短，免得像在等。
       beats: [b2]
       shots:
         - id: s2.1
-          duration_s: 4
-          visual: >-
-            Monday morning, office desk, Emma's phone lying on an open notebook. On the
-            screen, painted softly: her message "made you a leftovers box, it's in my
-            fridge" with a small grey "Read" beneath and nothing else. Her hand rests
-            beside the phone, not touching it.
+          duration_s: 3
+          zh: 周一办公桌，手机亮着放在笔记本上，她的手在旁边，没去碰。
+          image: >-
+            Monday morning, office desk. Emma's phone lies screen-up on an open notebook,
+            glowing blank. Her hand rests beside it, not touching it. Cool daylight.
+          motion: Her fingers tap the notebook once, then go still. Static camera.
           speaker: null
-          subtitle: null
-          inner_voice: "He reads it right away. The answer takes all day."
+          dialogue: null
+          texts:
+            - {from: Emma, text: "made you a leftovers box, it's in my fridge", zh: "做了一盒剩菜给你，在我冰箱里"}
+            - {from: system, text: "Read 9:14 AM", zh: "已读 上午9:14"}
+          inner_voice: null
         - id: s2.2
           duration_s: 3
-          visual: >-
-            Night, Emma in bed, phone glow on her face. The screen shows his reply:
-            "haha nice". Her expression is neutral, reading it twice.
+          zh: 夜里床上，手机光照着她的脸，她把他的回复看了两遍。
+          image: >-
+            Night, Emma in bed, phone glow on her face, the room dark. Neutral expression.
+          motion: The phone lights her face; she reads, scrolls up, reads again. Static camera.
           speaker: null
-          subtitle: null
+          dialogue: null
+          texts:
+            - {from: Theo, text: "haha nice", zh: "哈哈不错"}
           inner_voice: null
         - id: s2.3
           duration_s: 4
-          visual: >-
-            Wednesday, rain on a bus window, Emma in a window seat typing. On screen a long
-            paragraph shrinks as she deletes, ending at just "how's your week?". Grey light,
-            reflections.
+          zh: 下雨的周三，公交车窗边，她把一长段话删到只剩一句才发出去。
+          image: >-
+            Rainy Wednesday, Emma in a bus window seat typing on her phone, grey light, rain
+            streaks and city reflections on the glass.
+          motion: >-
+            Her thumb holds delete; a long message shrinks on the screen. She pauses, types a
+            short line, sends, looks out the window. Slow drift with the bus.
           speaker: null
-          subtitle: null
-          inner_voice: "I keep shortening it so it doesn't sound like I'm waiting."
-        - id: s2.4
-          duration_s: 3
-          visual: >-
-            Thursday, office kitchen. Emma glances at his reply "busy, good though. u?" and
-            slides the phone into her pocket, turning toward a blurred colleague in the
-            doorway, putting on a normal face.
-          speaker: Emma
-          subtitle: "Yeah, coming."
+          dialogue: null
+          texts:
+            - {from: Emma, text: "how's your week?", zh: "这周怎么样？"}
           inner_voice: null
 
     - id: s3
-      month: April
-      location: Supermarket, Emma's flat, the market again
-      summary: Her week bends around Sunday, and Sunday is as good as the first one.
+      label: May · Saturday
+      location: Emma's apartment
+      summary: A Saturday kept free; his confirmation comes at night; she says yes to brunch instead.
+      summary_zh: 空出来的周六；他晚上才确认；她答应了早午餐。
       beats: [b3]
       shots:
         - id: s3.1
-          duration_s: 4
-          visual: >-
-            Friday evening supermarket, fluorescent light softened. Emma reads a recipe on
-            her phone, basket on her arm with two of everything: two steaks, two lemons,
-            two bunches of the herb.
+          duration_s: 3
+          zh: 周六下午，她穿戴整齐坐在沙发上，家里过分整洁，手机屏幕朝上一直没亮。
+          image: >-
+            Bright Saturday afternoon, Emma dressed and ready on the couch, apartment too tidy,
+            phone face-up on the cushion beside her, screen dark.
+          motion: She glances at the phone, then away, then back. Static wide.
           speaker: null
-          subtitle: null
-          inner_voice: "Two of everything, just in case Sunday happens."
+          dialogue: null
+          texts: []
+          inner_voice: null
         - id: s3.2
-          duration_s: 4
-          visual: >-
-            Saturday night, Emma wiping an already clean counter, candles unlit, phone
-            propped against the fruit bowl where she can see it. On screen a friend's
-            message "we're at Lou's, come!!" and her reply "next time x".
+          duration_s: 3
+          zh: 厨房台面上的光，从午后的金色慢慢变成深蓝的夜。
+          image: >-
+            Close on the kitchen counter and oven clock, warm gold afternoon light across the
+            counter.
+          motion: Time-lapse dissolve; the light slides across the counter from gold to deep blue night.
           speaker: null
-          subtitle: null
+          dialogue: null
+          texts: []
           inner_voice: null
         - id: s3.3
           duration_s: 4
-          visual: >-
-            Sunday market, same stall and almost the same framing as s1.1, slightly more
-            golden. Theo holds up one bunch of herbs, grinning; Emma laughs.
-          speaker: Theo
-          subtitle: "See, I remembered. The other one."
+          zh: 夜里手机在台面上亮起，她抱着手臂站在房间另一头看着它，过了一拍才走过去。
+          image: >-
+            Night kitchen. The phone lights up on the counter. Emma stands across the room with
+            her arms folded, looking at it. Wide, lots of empty space between her and the phone.
+          motion: The phone glows; Emma doesn't move for a beat, then exhales and walks to it. Static wide.
+          speaker: null
+          dialogue: null
+          texts:
+            - {from: Theo, text: "tomorrow still good?", zh: "明天还行吧？"}
           inner_voice: null
         - id: s3.4
-          duration_s: 4
-          visual: >-
-            Kitchen, Theo tasting from a wooden spoon, Emma watching his face closely,
-            hopeful. Soft steam between them.
-          speaker: Emma
-          subtitle: "Good?"
-          inner_voice: "Every Sunday it's this good. That's what makes it hard to ask."
-        - id: s3.5
           duration_s: 3
-          visual: >-
-            The front door again, framed exactly like s1.5. Theo in his jacket, forehead
-            kiss, hand on the frame.
-          speaker: Theo
-          subtitle: "Next Sunday."
+          zh: 越过她肩膀看手机：她划过他的对话，打开朋友的，回复、发送。窗上映着她平静的脸。
+          image: >-
+            Over Emma's shoulder at the phone in her hand, her calm face reflected in the dark
+            window.
+          motion: She swipes past one thread and opens another, types, sends. Slight push in on the reflection.
+          speaker: null
+          dialogue: null
+          texts:
+            - {from: Maya, text: "brunch tomorrow? no excuses", zh: "明天早午餐？不许找借口"}
+            - {from: Emma, text: "i'm in", zh: "我去"}
           inner_voice: null
 
     - id: s4
-      month: May
-      location: Emma's flat, a Saturday
-      summary: She keeps Saturday free and waits; his confirmation comes at nine.
+      label: Sunday
+      location: Café terrace
+      summary: Brunch with friends; his "market?" gets a reply with no sorry in it.
+      summary_zh: 早午餐；他问"去市集？"，她的回复里没有"抱歉"。
       beats: [b4]
       shots:
         - id: s4.1
-          duration_s: 4
-          visual: >-
-            Saturday afternoon, bright. Emma dressed and ready on the couch, the open
-            fridge visible in the background and full, her phone face up on the cushion
-            with no notifications. Still, slightly too tidy.
-          speaker: null
-          subtitle: null
+          duration_s: 3
+          zh: 阳光下的咖啡馆露台，她和两个朋友笑着聊天，手机扣在盘子旁。
+          image: >-
+            Sunny café terrace, Emma mid-laugh with two friends, hair down, mimosas, her phone
+            face-down beside her plate. Bright, loose, alive.
+          motion: Emma laughs and leans in toward her friend. Gentle handheld drift.
+          speaker: Emma
+          dialogue: No, go on. What did he say?
+          dialogue_zh: 不不，你接着说，他说什么了？
+          texts: []
           inner_voice: null
         - id: s4.2
-          duration_s: 3
-          visual: >-
-            Close on the oven clock. Time passes in a soft dissolve from afternoon to
-            night; the light on the counter goes from gold to deep blue.
-          speaker: null
-          subtitle: null
-          inner_voice: null
-        - id: s4.3
           duration_s: 4
-          visual: >-
-            Night kitchen. The phone lights up on the counter with "tomorrow still good?".
-            Emma stands across the room with her arms folded, looking at it, not moving
-            yet. Wide shot, a lot of empty kitchen between her and the phone.
+          zh: 特写：她翻开震动的手机，快速回复，再扣回去，手直接回到酒杯上。
+          image: >-
+            Close on the table: Emma's hand turning her buzzing phone over, sunlight on her
+            fingers, a mimosa glass at the edge of frame.
+          motion: >-
+            The phone buzzes; she turns it over, types quickly, sends, and lays it face-down
+            again, her hand going straight back to her glass. Static close-up.
           speaker: null
-          subtitle: null
-          inner_voice: "I've been keeping six days open so he can have one."
-        - id: s4.4
-          duration_s: 4
-          visual: >-
-            Over her shoulder on the phone. She swipes past Theo's message without opening
-            it, opens her friend's thread and types "is brunch still on tomorrow? i'm in."
-            Send. Her face, in the dark glass of the window, is calm.
-          speaker: null
-          subtitle: null
+          dialogue: null
+          texts:
+            - {from: Theo, text: "market?", zh: "去市集？"}
+            - {from: Emma, text: "I'm out today. Maybe next Sunday.", zh: "今天有事。下周日再说吧。"}
           inner_voice: null
 
     - id: s5
-      month: null
-      location: A café terrace, Sunday morning
-      summary: Sunday brunch with friends; his "market?" gets a reply with no sorry in it.
+      label: Thursday
+      location: Emma's kitchen, a weeknight
+      summary: She cooks the Sunday meal for herself; "Sunday?" lights up behind her.
+      summary_zh: 她给自己做那顿周日的饭；"周日？"在身后亮起。
       beats: [b5]
       shots:
         - id: s5.1
-          duration_s: 4
-          visual: >-
-            Sunny café terrace, Sunday morning. Emma mid-laugh with two friends, hair
-            down, mimosas, her phone face down beside her plate. Loose, bright, alive.
+          duration_s: 3
+          zh: 周四晚上，她穿着 T 恤在厨房，闭眼闻那把香草，和市集上一样的动作，然后丢进锅里。
+          image: >-
+            Thursday night, Emma's kitchen, window dark blue. Emma in a T-shirt, hair up,
+            holding a bunch of herbs to her nose, eyes closed, the same gesture as at the market.
+          motion: She smells the herb, smiles to herself, drops it into the pan. Slight push in.
           speaker: Emma
-          subtitle: "No, go on. What did he say?"
+          dialogue: The other one. Obviously.
+          dialogue_zh: 当然是另一种。
+          texts: []
           inner_voice: null
         - id: s5.2
-          duration_s: 3
-          visual: >-
-            The phone buzzes and slides a little on the table. Close on the screen:
-            "market?" from Theo. Emma's hand enters frame and turns it over to read.
-          speaker: null
-          subtitle: null
-          inner_voice: null
-        - id: s5.3
           duration_s: 4
-          visual: >-
-            Emma typing, calm, sunlight on her hands: "I'm out today. Maybe next Sunday."
-            She sends it and places the phone face down again, already turning back to her
-            friends.
+          zh: 她一个人坐在小桌前，一盘菜、一杯酒、一本书。身后手机亮了，她没有回头。
+          image: >-
+            Emma at her small table with one plate, a glass of wine and an open book, lamp
+            light. Behind her on the counter, her phone, screen dark.
+          motion: >-
+            She turns a page and takes a bite. Behind her the phone lights up. She doesn't turn
+            around. Hold, very slow pull back.
           speaker: null
-          subtitle: null
-          inner_voice: "I didn't start it with sorry."
-        - id: s5.4
-          duration_s: 3
-          visual: >-
-            Wide shot of the terrace from the street: three women at a table in the sun,
-            the city behind them, Emma's back to us, her shoulders loose.
-          speaker: null
-          subtitle: null
-          inner_voice: null
-
-    - id: s6
-      month: Thursday        # a day label instead of a month, on purpose: the point is the weekday
-      location: Emma's kitchen, a weekday night
-      summary: She cooks the Sunday meal for herself on a Thursday; "Sunday?" lights up behind her.
-      beats: [b6]
-      shots:
-        - id: s6.1
-          duration_s: 4
-          visual: >-
-            Thursday night, Emma's kitchen, window dark blue. The good tomatoes on the
-            board, one pan, one bunch of the herb. Emma in a T-shirt, hair up, smelling the
-            herb with her eyes closed, the same gesture as s1.2.
-          speaker: Emma
-          subtitle: "The other one. Obviously."
-          inner_voice: null
-        - id: s6.2
-          duration_s: 4
-          visual: >-
-            Final image. Emma at her small table with one plate, a glass of wine and an
-            open book, lamp light. Behind her on the counter the phone lights up with
-            "Sunday?". She does not turn around. Hold on the still frame.
-          speaker: null
-          subtitle: null
+          dialogue: null
+          texts:
+            - {from: Theo, text: "Sunday?", zh: "周日？"}
           inner_voice: null
 
   derived:
@@ -343,23 +308,23 @@ episode:
     description: |-
       this is what it looks like when he only has time for you on sundays.
 
-      Love & Other Uncertainties is an animated series about modern love, dating and everything in between. New episodes every week.
+      Love & Other Uncertainties is an animated series about modern love, dating and everything in between.
     hashtags: ["#situationship", "#datingstories", "#modernlove", "#animatedseries", "#datingadvice"]
-    hashtags_verified: []    # none verified this session; reuse EP. 01's set if it performed
+    hashtags_verified: []
 
   doctor_notes:
     - priority: high
-      target: s6.2
-      note: An earlier draft gave the last shot an inner voice explaining the relief. Cut it so the episode lands on the image.
+      target: whole episode
+      note: Cut from 25 shots / 96 s to 16 shots / 52 s. Dropped the April repeat-Sunday scene; time labels (March Sunday, Monday, May Saturday) now carry the repetition.
     - priority: high
-      target: s3.2
-      note: Moved the friends' invitation into April so the May pivot (s4.4) answers a thread the viewer has already seen.
+      target: inner_voice
+      note: Removed all seven inner-voice lines. Several stated the thesis ("six days open so he can have one"); her stillness in s3.3 and the unanswered phone in s5.2 show it instead.
     - priority: med
-      target: s1.1
-      note: Opening shot is a warm two-shot plus a spoken line, so the Reel starts on intimacy, not on a phone screen. The phone shots come once the viewer has something to lose.
+      target: s3.4
+      note: Friend named Maya so the brunch thread exists on screen; Emma answers her instead of Theo.
     - priority: med
-      target: s2
-      note: Scene has no month label by design; it sits inside March. Add "Monday" as an on-screen day label if the time jump reads unclear.
+      target: s5.1
+      note: Callback to the herb choice in s1.1 and s1.2, so the last scene reads as hers without explanation.
     - priority: low
       target: derived.hashtags
-      note: Not verified for volume this session. Marked unverified.
+      note: Not verified for volume this session. "New episodes every week" removed from the description.

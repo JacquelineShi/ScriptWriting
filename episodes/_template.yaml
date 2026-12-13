@@ -1,51 +1,62 @@
-# One episode. Gates fill sections top to bottom. Ids are stable: s1, s1.1, b1.
+# One episode, 30 to 60 s. Ids are stable: s1, s1.1, b1.
 episode:
   number: 0
-  status: idea            # idea | premise | structure | scenes | shots | derived | published
-  title: null             # literary, two lines on the cover; decided by Jackie
-  title_candidates: []    # gate 1 proposes, Jackie picks
+  status: idea            # idea | draft | approved | in_production | published
+  title: null             # literary; decided by Jackie
+  title_zh: null
+  title_candidates: []
 
-  # gate 1
-  feeling: null           # one sentence anyone in a situationship recognises
+  # premise
+  thesis: null            # internal creative thesis; never said or shown on screen
+  feeling: null           # one sentence anyone in a situationship recognises (feeds the description)
   logline: null
+  zh:                     # Chinese layer for Jackie's quick read (see CLAUDE.md)
+    feeling: null
+    logline: null
+    outline: |
+      # the story told plainly in Chinese, scene by scene, key lines quoted
   man:
     name: null
-    pattern: null         # his pattern in one sentence
-    recurring: false      # true if he is in series/series.yaml
+    pattern: null         # his behaviour in one sentence, observable, not a verdict
+    recurring: false      # true if he is in series/series.yaml men
 
-  # gate 2
+  # structure
   outline: |
-    # Markdown. Causal chain and an ending promise. What changes, why the next unit
-    # follows, what pressure increases.
-  beats:                  # 3 to 6 units of change, written as action + intent + result
+    # Markdown, short. Causal chain, chemistry first, the moment Emma notices, how it lands.
+  beats:                  # 3 to 5 units of change: action + intent + result
     - id: b1
       change: null
+      change_zh: null
 
-  # gate 3
+  # scenes and shots: 4 to 6 scenes, 10 to 18 shots, 2 to 4 s each
   scenes:
     - id: s1
-      month: null         # on-screen month label, or null for no label
+      label: null         # on-screen time label ("Three weeks later") or null
       location: null
       summary: null       # one line
+      summary_zh: null
       beats: [b1]
-      # gate 4
       shots:
         - id: s1.1
-          visual: null    # paintable Seedream description: emotion, composition, no text
-          speaker: null   # Emma, Theo ... or null for a silent shot
-          subtitle: null  # spoken, readable in ~2 s
-          inner_voice: null
-          duration_s: 0
+          duration_s: 3
+          zh: null        # 中文画面：一句话，看到什么、发生什么
+          image: null     # concise still prompt: who, where, expression, pose, composition, light. No text; phones blank
+          motion: null    # image-to-video: action, expression change, camera move only
+          speaker: null   # who says the dialogue
+          dialogue: null  # spoken aloud, becomes the subtitle
+          dialogue_zh: null
+          texts: []       # [{from: Ben, text: "lol which one", zh: "哈哈哪家"}], composited in post
+          inner_voice: null  # rare, 0 to 2 per episode, never explains
 
-  # gate 5
+  # Ad version only, when Jackie asks: add a last scene
+  #   - id: s_reveal, product: true, location: Bondary analysis interface (post-production)
+  # and fill the_read (one calm hedged sentence) and reads_from (which chat, what span).
+
   derived:
-    cover_title:
-      line1: null         # dark slate Playfair
-      line2: null         # pink italic
-    youtube_title: null   # "{hook} | Love & Other Uncertainties Ep. N"
+    cover_title: {line1: null, line2: null}   # slate Playfair / pink italic
+    youtube_title: null   # "{title} | Love & Other Uncertainties Ep. N"
     description: null
     hashtags: []          # exactly 5
-    hashtags_verified: [] # which of the 5 were checked this session
+    hashtags_verified: []
 
-  # /doctor
-  doctor_notes: []        # [{priority, target: s3.2, note}]
+  doctor_notes: []        # [{priority, target, note}]
