@@ -1,0 +1,50 @@
+# One episode. Gates fill sections top to bottom. Ids are stable: s1, s1.1, b1.
+episode:
+  number: 0
+  status: idea            # idea | premise | structure | scenes | shots | derived | published
+  title: null             # literary, two lines on the cover; decided by Jackie
+  title_candidates: []    # gate 1 proposes, Jackie picks
+
+  # gate 1
+  feeling: null           # one sentence anyone in a situationship recognises
+  logline: null
+  man:
+    name: null
+    pattern: null         # his pattern in one sentence
+    recurring: false      # true if he is in series/series.yaml
+
+  # gate 2
+  outline: |
+    # Markdown. Causal chain and an ending promise. What changes, why the next unit
+    # follows, what pressure increases.
+  beats:                  # 3 to 6 units of change, written as action + intent + result
+    - id: b1
+      change: null
+
+  # gate 3
+  scenes:
+    - id: s1
+      month: null         # on-screen month label, or null for no label
+      location: null
+      summary: null       # one line
+      beats: [b1]
+      # gate 4
+      shots:
+        - id: s1.1
+          visual: null    # paintable Seedream description: emotion, composition, no text
+          subtitle: null  # spoken, readable in ~2 s
+          inner_voice: null
+          duration_s: 0
+
+  # gate 5
+  derived:
+    cover_title:
+      line1: null         # dark slate Playfair
+      line2: null         # pink italic
+    youtube_title: null   # "{hook} | Love & Other Uncertainties Ep. N"
+    description: null
+    hashtags: []          # exactly 5
+    hashtags_verified: [] # which of the 5 were checked this session
+
+  # /doctor
+  doctor_notes: []        # [{priority, target: s3.2, note}]

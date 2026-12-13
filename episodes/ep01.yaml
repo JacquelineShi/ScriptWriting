@@ -1,0 +1,19 @@
+# EP. 01, published 2026-12-13 to Instagram and TikTok (one shared post) and YouTube.
+# Recorded after the fact from Jackie's decisions; shots were not written in this format.
+episode:
+  number: 1
+  status: published
+  title: When You're Not His Only Option
+  feeling: he seems to like you, but not enough to commit
+  logline: >
+    Ben texts every few months. On Bondary's timeline she finds out she is one of several.
+  man:
+    name: Ben
+    pattern: texts every few months; she is one of several
+    recurring: true
+  derived:
+    youtube_title: When You're Not His Only Option | Love & Other Uncertainties Ep. 1
+    description_register: this is what it looks like when you're not his only option
+  notes:
+    - art made with Nano Banana; not the style reference going forward
+    - the title "The Man Who Always Comes Back" was reserved for a later episode, not used here

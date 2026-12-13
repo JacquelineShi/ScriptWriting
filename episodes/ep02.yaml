@@ -1,0 +1,26 @@
+# EP. 02, script stage. Title is a working title, not final (Jackie, 2026-12-12).
+# Storyboard frames exist and are the series' visual style reference.
+episode:
+  number: 2
+  status: structure
+  title: The Man Who Always Comes Back
+  title_candidates: []
+  feeling: null
+  logline: null
+  man:
+    name: null
+    pattern: he leaves and comes back, and each return feels like the first time
+    recurring: false
+  outline: |
+    # TODO: paste or rebuild from Jackie's existing EP. 02 draft before running /gate-scenes
+  beats: []
+  scenes: []
+  derived:
+    cover_title: {line1: null, line2: null}
+    youtube_title: null
+    description: null
+    hashtags: []
+  finishing_decisions:
+    - month labels in white Playfair at the top of the frame
+    - subtitles white Satoshi with dark edge; inner voice italic
+    - opening title fades after a few seconds; end card 1 second

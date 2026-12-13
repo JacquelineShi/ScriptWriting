@@ -1,0 +1,32 @@
+# Project-level truth for the series. The agent reads this and does not change it
+# unless Jackie's latest message asks for a specific value.
+
+series:
+  banner: Bondary Originals
+  title: Love & Other Uncertainties
+  format: animated short drama, 9:16 (1080x1920), 1 to 2 minutes
+  platforms: [TikTok, Instagram Reels, YouTube]
+  structure: >
+    Serialized drama in the Sex and the City mould: a fixed heroine, recurring men,
+    ongoing arcs. For now every episode works as a standalone story; no series bible
+    or large backstory yet (Jackie, 2026-12-12).
+  pov: heroine, first person; inner voice allowed and shown in italics
+  tone: literary, observational, warm; never advice-column, never a thesis
+
+heroine:
+  name: null            # TODO Jackie: confirm the heroine's name
+  one_line: null        # who she is in one sentence, as she would describe herself
+  look_ref: EP. 02 storyboard frames (see series/style.md)
+
+recurring_men:
+  - name: Ben
+    pattern: texts every few months; she turns out to be one of several
+    episodes: [ep01]
+
+worldview:
+  # Durable rules for the fictional world. Flat key/value. Agent is read-only here.
+  episode_feeling_rule: >
+    Every episode names one feeling that anyone in a situationship recognises, and
+    shows it through concrete scenes, never through explanation.
+  time_labels: month labels ("March", "April") mark time jumps on screen
+  ending_rule: the last shot should land as an image, not as an inner-voice explanation
