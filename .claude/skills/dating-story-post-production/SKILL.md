@@ -1,0 +1,145 @@
+---
+name: dating-story-post-production
+description: Finish an episode of Love & Other Uncertainties (Bondary Originals' animated dating series with Emma and Ben) once its scene clips are generated - join the clips in order, find and fix pops at the cuts and drifting sync, match colour between clips, add subtitles, the opening title and optional on-screen text, the 1-second end card, and make the cover image. Use whenever the user uploads generated scene clips for this series, or asks to stitch, join, assemble or export an episode, add subtitles, fix a noise or colour jump at a cut, or make the cover, thumbnail or end card, even if they only ask for one of these steps. Scripts and storyboard/video prompts belong to dating-story-production, and captions and hashtags to bondary-content-writing.
+compatibility: Needs a shell with ffmpeg, Python 3 (numpy, Pillow), Node with Playwright and Chromium, and for subtitles `pip install faster-whisper` with network access to download its speech model.
+---
+
+# Love & Other Uncertainties: post-production
+
+The clips come from a video generator (TapNow) one scene at a time. Each clip is fine on its own; the problems appear where they meet. Most of the work here is making the joins invisible, then dressing the film in the series' text and stills. Regenerating a clip costs the user credits, so fix what can be fixed in post and ask before suggesting a new generation.
+
+## What to deliver
+
+Unless the user asks otherwise, deliver these five files, named by episode (`EP02_...`):
+
+1. the finished video with subtitles
+2. the same video without subtitles
+3. the subtitle file (`.srt`), which the user can import into CapCut/剪映 to restyle
+4. the cover image, 1080x1920
+5. the end card, 1080x1920
+
+## The series' fixed choices
+
+These were decided with the user; keep them unless she changes them.
+
+- **Opening title.** The series label and episode title sit over the first shot from frame one and fade out by 2.6 s. Viewers in the feed see the video from its first frame, so the title must be on the opening beat itself, not on a separate title screen.
+- **Subtitles.** White Satoshi with a dark edge, low in the frame. Plain white text disappears on white tablecloths and bedsheets, so the edge stays. A character's inner voice is set in italics, so someone watching muted can tell a thought from a spoken line.
+- **On-screen text is optional.** Months ("March", "Late April"), places, "Three weeks later": white Playfair Display at the top of the frame, about 2.4 s, only when the script calls for it. The default is none.
+- **End card.** 1 second, after the last shot, silent.
+- **Cover.** Uses the same layout as every episode's cover, with a character's face and a clear expression: the user found that a thumbnail of only graphics and letters does not make people tap. The cover is never placed at the start of the video. It is uploaded as the thumbnail (in Metricool or the app), so playback starts on Scene 1.
+- **Style.** Never describe or change the art style; the clips are the style.
+
+## Before you start
+
+Collect, from the user or the conversation:
+
+- the clips, in screen order (ask if the order is not obvious; do not guess from file names alone)
+- the episode number and the title as two lines (the second line is the pink italic one)
+- which lines are inner voice, from the approved script
+- any on-screen text the script calls for, and on which clip
+- the picture for the cover (see step 5)
+
+Work in a fresh folder, and copy this skill's `scripts/` path into a variable; every command below takes the episode file and `--work <folder>`.
+
+## The episode file
+
+Write `episode.json` next to the work folder. Clip paths may be absolute or relative to the file.
+
+```json
+{
+  "episode": 2,
+  "title": ["The Man Who", "Always Comes Back"],
+  "clips": ["clips/scene_1.mp4", "clips/scene_2.mp4", "clips/scene_3.mp4"],
+  "labels": [{"text": "March", "clip": 1}, {"text": "April", "clip": 2}],
+  "dissolve_into": [],
+  "pop_fix": "auto",
+  "end_card_seconds": 1.0,
+  "cover": {"art": "cover_art.png", "zoom": 1.2, "x": -196, "y": -400, "top_scrim": 0.45}
+}
+```
+
+- `labels`: leave empty unless the script has on-screen text. `"clip": N` shows it when clip N starts; use `"at": seconds` for any other moment, and `"seconds"` to change how long it stays.
+- `dissolve_into`: clip numbers that should dissolve in (about 0.25 s) instead of cutting; see step 1.
+- `pop_fix`: `"auto"` silences the last 0.1 s of any clip that ends in a pop; a list of clip numbers forces it.
+- `cover`: `art` is the picture; `zoom`, `x`, `y` place it on the 1080x1920 canvas (the bottom third is covered by the title block, so the face belongs in the upper two thirds); `top_scrim` darkens the top edge when it is too bright for the white "BONDARY ORIGINALS" line.
+
+## Step 1: inspect the clips
+
+```bash
+python3 $S/post.py probe episode.json --work work
+```
+
+It prints each clip's size and frame rate, how much shorter its picture is than its sound, whether it ends in a pop, and the colour on both sides of every join. It writes `work/probe/clip_NN.png` (eight frames across each clip) and `join_AA_BB.png` (the frames either side of each cut). Look at every picture, because the numbers cannot see what matters most:
+
+- **Order.** Do the clips tell the story in the script's order? If the user sends an extra clip, find where it belongs from its first and last frames.
+- **Wardrobe and props.** A character must wear the same thing throughout a continuous moment. Generators drift: in EP02 a close-up showed a rust sweater cuff while the next shot had an olive coat. A small region like a cuff can be recoloured to match (mask it by colour, keep only the region touching the frame edge, check a few frames); a whole outfit cannot. If it cannot be fixed in post, tell the user and let her decide whether to regenerate.
+- **Colour between clips of the same setting.** If two consecutive clips show the same place but one is cooler or greyer (in the probe numbers, more than about 3 per channel or 4 in saturation), match the later clip to the end of the earlier one:
+
+  ```bash
+  python3 $S/post.py match-color --src scene_6.mp4 --ref scene_5.mp4 --out work/scene_6_matched.mp4
+  ```
+
+  Put the new file in `episode.json` in place of the original and look at its middle and last frames: skin should still look natural. Large colour differences between different scenes are intended; leave them.
+- **Framing jumps.** When a clip continues the previous one but starts slightly closer or wider, the cut jumps. Add its number to `dissolve_into`.
+
+## Step 2: join the sound
+
+```bash
+python3 $S/post.py audio episode.json --work work
+```
+
+Two problems are handled here, both caused by how each clip was generated, not by the joining:
+
+- **Pops.** Some clips end with a burst of 20 ms or so in their last 0.1 s. Alone it is inaudible, because the clip ends; once the next clip follows, it lands on the cut and sounds like a bad join. The script finds these and silences the last 0.1 s of those clips.
+- **Drift.** Each clip's picture is a few frames shorter than its sound. Joined naively, the sound runs later and later (about 0.2 s by the end of EP02, enough to see on lips). The script plans every clip's picture to the length of its own sound; `render` uses that plan.
+
+## Step 3: subtitles
+
+```bash
+pip install faster-whisper      # once per session
+python3 $S/post.py transcribe episode.json --work work
+```
+
+This recognises the dialogue with word timings, splits it into one sentence per subtitle, and times each line so it never appears on the shot before a cut. It writes `work/cues.json` and the `.srt`. Then edit `cues.json` by hand against the approved script:
+
+- fix misheard words and punctuation (the recogniser sometimes turns a statement into a question); words it was unsure of are listed under `unsure_words`
+- set `"inner": true` on inner-voice lines
+- keep lines the clips contain even if the script does not (the generator sometimes adds dialogue), and tell the user which ones
+
+You cannot hear the audio. Say so, and ask the user to watch once and confirm that the subtitles match the voices and lips. If the speech model cannot be downloaded, write `cues.json` yourself from the script, using the times where each line's sound starts (the probe and the audio join tell you where clips start).
+
+## Step 4: text, end card and cover
+
+```bash
+node $S/render.js overlays episode.json --work work     # subtitles, opening title, on-screen text
+node $S/render.js endcard  episode.json --work work
+node $S/render.js cover    episode.json --work work
+```
+
+Run `overlays` again whenever `cues.json` or the labels change. Long titles shrink automatically to fit.
+
+**Choosing the cover picture.** Make the cover last, from what is actually in the finished film. Its outfit and setting must match the video: a storyboard frame made before generation may show clothes the clips no longer have (EP02's first cover showed a sweater that became a coat, and had to be redone). Prefer an approved still or a frame from the final clips that shows a face and an expression, and avoid a composition that repeats the previous episode's cover. A still from the user is sharper than a video frame; ask for one if she has it. Remove brand logos visible in the picture (a laptop lid, for example). Then look at the result: the face must sit in the upper two thirds, and on TikTok's profile grid the cover is cropped to about 3:4 from the centre, so keep the face and title away from the top and bottom edges.
+
+## Step 5: render and check
+
+```bash
+python3 $S/post.py render episode.json --work work
+python3 $S/post.py verify episode.json --work work
+```
+
+`verify` compares every picture cut with its sound cut (they should agree within about one frame; a dissolve or two similar shots shows no hard cut, which is fine), measures the sound at every join, and writes contact sheets to `work/verify/` with a frame for the title, every subtitle, every label, each dissolve and the end card. Look at every sheet before delivering: text readable on its background, nothing covering a face, wardrobe and colour consistent across cuts.
+
+## Delivering
+
+Send the five files from `work/out/`. Then mention, briefly:
+
+- that the user should watch it once with sound, since you cannot hear it
+- that the cover goes in as the thumbnail, not into the video. In Metricool it is set on the video in the post editor (three-dots menu, upload a thumbnail); on TikTok a custom image may need a Business account, otherwise a frame of the video is chosen. Platforms change these options, so check current help pages rather than relying on this.
+- for captions and hashtags, use the `bondary-content-writing` skill
+
+## When something goes wrong
+
+- **Clips of different sizes or frame rates.** `probe` warns; `render` scales everything to the first clip.
+- **A pop the script missed, or one it should leave alone** (a deliberate sound right at the end, like a message tone): set `pop_fix` to the list of clip numbers that need it.
+- **`faster-whisper` fails with an error about `metadata_errors`.** The script already decodes the audio with ffmpeg to avoid this; if a newer version fails another way, decode to a float array the same way and pass the array.
+- **Layout adjustments.** Sizes, colours and positions of every element are in `references/layout.md`, with the reasons behind them.
