@@ -534,6 +534,8 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 
 ## S1.2 备选：出一张有脸的图
 
+暂不使用（Jackie，2026-12-15）：先用现在这版，不补图。留在这里备查。
+
 如果拿起手机的手还是不够清楚，最稳的办法是补一张她的脸入画的图，从 S1.2 定稿图图生图，冰箱和饭盒不变。图片 prompt：
 
 ```
