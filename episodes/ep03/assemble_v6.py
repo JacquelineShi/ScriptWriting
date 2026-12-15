@@ -3,8 +3,7 @@ short audio edge fades, a room-tone bed under digital silence, two-pass loudness
 Usage: python3 assemble.py <part> <out.mp4>   (parts: part1, part2, full)"""
 import subprocess, json, sys
 FPS = 24
-COLORMATCH_S43 = ("format=rgb24,lutrgb=r='clip(val*0.9748+-7.054,0,255)':g='clip(val*0.9156+-4.391,0,255)'"
-                  ":b='clip(val*0.8806+-2.414,0,255)',format=yuv420p")   # S4.3-4.4 matched to S4.1 per channel
+COLORMATCH_S43 = "curves=r='0.000/0.000 0.075/0.078 0.118/0.110 0.145/0.125 0.173/0.137 0.200/0.161 0.227/0.184 0.247/0.208 0.282/0.231 0.310/0.255 0.337/0.290 0.369/0.322 0.404/0.353 0.443/0.396 0.498/0.439 0.565/0.490 0.635/0.576 0.714/0.655 0.812/0.757 0.871/0.867 1.000/1.000':g='0.000/0.000 0.051/0.059 0.078/0.075 0.106/0.094 0.125/0.106 0.145/0.122 0.165/0.137 0.200/0.165 0.231/0.188 0.263/0.212 0.298/0.235 0.341/0.267 0.384/0.314 0.412/0.349 0.443/0.384 0.486/0.420 0.522/0.463 0.565/0.498 0.624/0.553 0.706/0.651 0.984/0.976 1.000/0.992':b='0.000/0.000 0.051/0.059 0.071/0.071 0.090/0.078 0.106/0.094 0.129/0.110 0.165/0.129 0.208/0.157 0.247/0.192 0.286/0.227 0.318/0.259 0.349/0.286 0.376/0.314 0.404/0.337 0.439/0.365 0.471/0.396 0.498/0.427 0.537/0.467 0.576/0.514 0.651/0.580 1.000/0.933',eq=saturation=0.98"   # S4.3-4.4 histogram-matched to S4.1 per channel, saturation equalised
 # (clip, in_frame, out_frame, room_tone, video_filter)
 PART1 = [
   ("S1.1", 0, 94, False, None),     # 0.000-3.917  "I love Sundays", eyes close at 1.75, rests on him
@@ -20,7 +19,11 @@ PART2 = [
   ("S4.2b", 0, 96, False, None),    # 0.000-4.000  Emma frozen 1.4 s, says it quieter, eyes drop to the phone
   ("S4.3-4.4", 0, 238, False, COLORMATCH_S43),  # 0.000-9.917  phone down, voice message, flip, "I'm in", clink at 9.35
 ]
-PARTS = {"part1": PART1, "part2": PART2, "full": PART1 + PART2}
+# Maya's imitation (S4.2a): A = after Emma's line (she parrots her), B = dropped, C = before (as scripted)
+PART2_A = [PART2[0], PART2[1], ("S4.2b", 12, 96, False, None), PART2[2], PART2[4]]
+PART2_B = [PART2[0], PART2[1], ("S4.2b", 12, 96, False, None), PART2[4]]
+PARTS = {"part1": PART1, "part2": PART2, "full": PART1 + PART2,
+         "fullA": PART1 + PART2_A, "fullB": PART1 + PART2_B}
 cuts = PARTS[sys.argv[1]]; out = sys.argv[2]
 inputs, parts, vl, al = [], [], [], []
 for i, (k, a, b, tone, vf) in enumerate(cuts):
