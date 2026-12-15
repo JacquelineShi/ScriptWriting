@@ -6,6 +6,8 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 修订 2026-12-15 之二（Jackie，为少出分镜图）：酒吧 s4.1 到 s4.4 改为一个不切的双人镜头，s4.2 不再拆开；结尾 s5.3 拆成 s5.3a、s5.3b、s5.3c，收在她的脸上，不再拉成全景，也不再吃蛋糕；s5.1、s5.2 按分镜图微调。台词一句没改。
 
+修订 2026-12-15 之四（Jackie）：s1.2 成片里画外音看不懂，改成她拿起手机按住录音、对着手机说，4 秒。
+
 修订 2026-12-15 之三（Jackie）：酒吧改回切单人。18 秒不切的双人镜头在短剧里撑不住注意力，所以补两张单人图（S4.2A Maya、S4.2B Emma，从 S4.1 图生图），s4.2 重新拆成 s4.2a、s4.2b。其余不变。
 
 **V6 的原则：**
@@ -68,13 +70,13 @@ Picture: Sunday dusk, warm light, the couch, a two-shot. Emma leans on Theo's sh
 Theo（对白，低声，第一秒）：我最喜欢周日了。
 THEO (dialogue, murmured, in the first second): I love Sundays.
 
-**s1.2** (3s)
+**s1.2** (4s)
 
-画面：手的特写，接上一镜他放在她肩上的那只手。清晨的厨房，冷光，她穿着上班的衣服。她的手把一个蓝盖子的饭盒推进冰箱上层，单独放着。她边放边说话，手机立在远处的台面上，不是画面的重点。最后半句话是边说边关上冰箱门，奶白的门板扫满画面。画外，她拎起包就走。
-Picture: Close on a hand, picking up from his hand on her shoulder in the last shot. Early morning kitchen, cool light; she's dressed for work. Her hand slides a blue-lidded food box onto the top shelf of the fridge, set apart. She talks as she does it; her phone stands on the far counter, not the focus of the shot. She shuts the fridge on her last words and the cream door fills the frame. Off screen, she grabs her bag and goes.
+画面：手的特写，接上一镜他放在她肩上的那只手。清晨的厨房，冷光，她穿着上班的衣服，脸不入画。她的手把一个蓝盖子的饭盒推进冰箱上层，单独放着，然后从台面上拿起手机，举到镜头前，拇指按住录音，对着手机说话。说完拇指一松，发送，手放下，冰箱门扫满画面。画外，她拎起包就走。
+Picture: Close on a hand, picking up from his hand on her shoulder in the last shot. Early morning kitchen, cool light; she's dressed for work, her face out of frame. Her hand slides a blue-lidded food box onto the top shelf of the fridge, set apart, then picks her phone up off the counter, brings it close to the lens, holds the record button and talks into it. Her thumb lifts, sent; the hand drops and the cream fridge door fills the frame. Off screen, she grabs her bag and goes.
 
-Emma（语音，边忙边说）：周一快乐。你忘了拿剩菜，我给你留了一盒。
-EMMA (voice message, said while busy): Happy Monday. You forgot your leftovers, so I'm saving you a box.
+Emma（语音，对着手机说）：周一快乐。你忘了拿剩菜，我给你留了一盒。
+EMMA (voice message, into the phone): Happy Monday. You forgot your leftovers, so I'm saving you a box.
 
 ### S2 · 其余六天 · The Other Six Days　｜5.5–14.5s
 
@@ -242,7 +244,7 @@ MAYA (dialogue, off screen): Cake?
 Emma（对白）：当然。
 EMMA (dialogue): Obviously.
 
-**总时长：约 56 秒。加 1 秒片尾卡为 57 秒。**
+**总时长：约 58 秒（s1.2 多 1 秒给拿起手机的动作，s2.2 两句语音按正常语速要 7 秒）。加 1 秒片尾卡为 59 秒。**
 
 ---
 
@@ -251,7 +253,7 @@ EMMA (dialogue): Obviously.
 | 镜头 | 手机在画面里的角色 |
 |---|---|
 | s2.2 公交车 | **主体。** 全片唯一一次 |
-| s1.2 周一厨房 | 在远处台面上，她在放饭盒 |
+| s1.2 周一厨房 | 放好饭盒后拿起来举到镜头前，按住录音说话，发送。全片第一次出现留语音的动作 |
 | s2.1 浴室 | 在洗手台边，她在刷牙 |
 | s4.1 酒吧 | 躺在桌上，她拿起来举到下巴前，重点是 Maya 在提条件 |
 | s4.2a / s4.2b 酒吧 | 停在她下巴前不动，重点是 Maya 抢先说出那句话，然后是她的反应 |

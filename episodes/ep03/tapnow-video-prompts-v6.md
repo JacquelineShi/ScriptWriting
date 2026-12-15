@@ -14,7 +14,7 @@
 
 - 格式照 EP. 02 那条 Scene 1 写：标题、Length、Format、Storyboard frame、References，然后是 Prompt。方括号里的「插入…」换成 TapNow 里对应的图片节点。
 - 分镜图都当**首帧**用。酒吧第 2 段的首帧不是分镜图，是第 1 段视频的最后一帧，导出或截图就行。TapNow 里如果有续写、延长视频的功能，用它也一样。
-- 时间码是单条视频内部的时间。每条的最后一段都是 hold，生成时长比成片多 1 到 2 秒，剪的时候有余量。模型没有这个时长档位就选更长的一档，多出来的时间会落在 hold 上。
+- 每条标题后面的时间是成片里的位置，按“成片用前 N 秒”累加得到。方括号里的时间码是单条视频内部的时间。每条的最后一段都是 hold，生成时长比成片多 1 到 2 秒，剪的时候有余量。模型没有这个时长档位就选更长的一档，多出来的时间会落在 hold 上。
 - 每条里的 `Transition in` 写的是这条视频第一帧起画面上已经在发生什么，`Transition out` 写的是切走之前画面上最后发生什么。接点怎么剪、声音怎么接，看下面的转场总表。
 - 台词按模型原生配音加口型写。你如果单独配音，在 Sound 那行加一句 `No spoken audio; lips move as written.`，口型时间不变。括号里的音色描述（warm, mid-low 之类）是我按角色写的，你有前两集定下的音色描述就替换掉。
 - 全片零后期的原则不变：画面里没有任何文字，手机屏幕要么不朝镜头，要么是一片空白的光。
@@ -26,7 +26,7 @@
 | 接点 | 画面怎么接 | 声音怎么接 |
 |---|---|---|
 | 开场 → S1.1 | 冷开场，不淡入。第一帧就是对视，台词第一秒出来。 | 无前奏，直接是他的声音。 |
-| S1.1 → S1.2 | 手势接手势：他的手在她肩上轻轻一握，切到她的指尖把饭盒推到位。金色暖光切冷蓝晨光。 | 不做声音提前。S1.1 只有 2.5 秒，“Happy Monday.” 在第 2.5 秒就响了，反差已经在 3 秒内。 |
+| S1.1 → S1.2 | 手势接手势：他的手在她肩上轻轻一握，切到她的指尖把饭盒推到位，然后她拿起手机按住录音。金色暖光切冷蓝晨光。 | 不做声音提前。录音的那一声“嘀”在第 3.5 秒，“Happy Monday.” 紧跟着，反差仍在前 4 秒内。 |
 | S1.2 → S2.1 | 冰箱门从右边关上，奶白门板扫满画面，等于一次画面内的划像。切到浴室暖白灯下的镜子。 | 关门的闷响落在切点上，然后只剩刷牙声。 |
 | S2.1 → S2.2 | 手机的光灭掉是出点。镜子里的她切到车窗上的她，这一场两个镜头里她都对着自己的倒影。 | 浴室的安静直接切进雨声和引擎声。这里不做声音提前，那一秒安静要留着。 |
 | S2.2 → S3.1 | 光接光：她看向玻璃上的倒影，窗里那团橙色的路灯光晕涨开、扫过，画面提亮，切进阳光下的市集。 | 雨声骤停，市集的人声第一帧就是满音量。 |
@@ -75,44 +75,45 @@ Transition in: cold open, no fade-in. The first frame is already inside the mome
 Sound: Theo's murmured line (warm, easy baritone, natural American English, close), soft knit rustle, quiet room tone. No music, no narration.
 ```
 
-### S1.2 · 上层的蓝盖饭盒　｜0:02.5–0:05.5
+### S1.2 · 上层的蓝盖饭盒　｜0:02.5–0:06.5
 
-周一清晨的冷光。只拍她的手把蓝盖饭盒推到位，语音是画外音，她边说边关上冰箱门，奶白门板慢慢扫满画面。
+周一清晨的冷光。她的手把蓝盖饭盒推到位，然后从台面上拿起手机，举到镜头前，拇指按住录音，对着手机说话。说完拇指一松，发送，手放下，冰箱门扫满画面。
 
-剪辑：成片用前 3 秒，切在关门的闷响上。不用把声音提前：S1.1 只有 2.5 秒，“Happy Monday.” 在第 2.5 秒就响了。
+剪辑：成片用前 4 秒，切在关门的闷响上。比剧本多 1 秒，是给拿起手机、按住录音这个动作的，观众要靠它看懂她在给他留语音。
 
 ```
-S1.2 · Emma's Kitchen, Monday Morning · 0:02.5–0:05.5
+S1.2 · Emma's Kitchen, Monday Morning · 0:02.5–0:06.5
 
-Length: 5 s (final cut uses the first 3 s) · Format: vertical 9:16
+Length: 5 s (final cut uses the first 4 s) · Format: vertical 9:16
 Storyboard frame: [插入 S1.2 分镜图] (first frame)
 References: Emma [插入 Emma 角色图]
 
 Prompt
-Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style, palette and outfits. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Only Emma's hand and the sleeve of her light-blue shirt are seen; her face stays out of frame for the whole clip.
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style, palette and outfits. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Only Emma's hands and the sleeves of her light-blue shirt are seen; her face stays out of frame for the whole clip. The phone's screen is never visible: it always faces her, its back to the camera.
 
 Setting held throughout: the fridge in Emma's kitchen on a Monday morning, cool pale daylight. Close on a cream retro fridge: the freezer door on top is closed, the lower door stands open along the right edge of the frame, and the inside is lit cold white. A clear glass food box with a blue lid, spaghetti in red sauce inside, sits alone on the upper shelf. Emma's hand reaches in from the lower left in a light-blue shirt sleeve, index finger touching the near corner of the box. Back left, out of focus: a wooden counter, white tiles and her phone propped upright on the counter.
 
-Transition in: no fade. The clip opens on action: her fingertip is already nudging the box into place, and she is already talking.
+Transition in: no fade. The clip opens on action: her fingertip is already nudging the box into place.
 
-[0:00–0:01] Close-up, static. Her fingertip nudges the box a little further back on the shelf and squares it. Off screen, Emma speaks toward the phone while she does it, bright and brisk, half her mind elsewhere: "Happy Monday."
-[0:01–0:02] Her hand opens and rests flat on the blue lid, one light pat, as she keeps talking without a pause: "You forgot your leftovers,"
-[0:02–0:03] Transition out: "so I'm saving you a box." Her hand slides back out of the frame on the left and, in the same easy motion, the cream fridge door swings shut from the right, sweeping unhurried across the frame until its flat cream surface fills it. It seals with a soft thud on her last word.
-[0:03–0:05] Hold on the closed cream door. Off screen, a bag is picked up and quick footsteps walk away.
+[0:00–0:01] Close-up, static. Her fingertip nudges the box square on the shelf and lets go. Her hand goes to the counter at the back left, picks up the phone and brings it into the lower foreground, close to the lens, back of the phone to the camera, held upright the way you hold a phone to your mouth. Her thumb presses down on the hidden screen: a short record tick.
+[0:01–0:01.5] Holding the phone there, she speaks toward it, bright and brisk, half her mind elsewhere: "Happy Monday."
+[0:01.5–0:03.5] Still talking into the phone without a pause, the blue-lidded box on the shelf behind it: "You forgot your leftovers, so I'm saving you a box." On "box" her other hand enters from the left and gives the lid one light pat.
+[0:03.5–0:04] Transition out: her thumb lifts off the screen with a soft sent whoosh and the phone hand drops out of the bottom of the frame. In the same easy motion the cream fridge door swings shut from the right, sweeping across the frame until its flat cream surface fills it. It seals with a soft thud.
+[0:04–0:05] Hold on the closed cream door. Off screen, a bag is picked up and quick footsteps walk away.
 
-Sound: Emma's off-screen voice (warm, mid-low, natural American English, one unbroken sentence over the whole action), fridge hum, the glass box sliding on the shelf, the soft door thud, footsteps leaving. No music, no narration. The phone on the counter stays dark and out of focus.
+Sound: a short record tick, Emma's voice close to the phone (warm, mid-low, natural American English, one unbroken sentence), fridge hum, the pat on the lid, a soft sent whoosh, the door thud, footsteps leaving. No music, no narration.
 ```
 
 ## S2 · 其余六天
 
-### S2.1 · 镜子里的停顿　｜0:05.5–0:08.5
+### S2.1 · 镜子里的停顿　｜0:06.5–0:09.5
 
 深夜刷牙。台面上的手机已经亮着，他两秒的语音放完，她含着牙刷等下一句，没有。手机的光灭了。
 
 剪辑：成片用前 3 秒，切在手机光灭掉的那一刻。中间那半秒到一秒的安静不要盖任何声音。
 
 ```
-S2.1 · Emma's Bathroom, Late Night · 0:05.5–0:08.5
+S2.1 · Emma's Bathroom, Late Night · 0:06.5–0:09.5
 
 Length: 5 s (final cut uses the first 3 s) · Format: vertical 9:16
 Storyboard frame: [插入 S2.1 分镜图] (first frame)
@@ -133,14 +134,14 @@ Transition in: the clip opens mid-brush, in the second after the phone has lit u
 Sound: quiet bathroom room tone, toothbrush bristles, the short voice message from a small phone speaker with street noise behind it (Theo: warm, easy baritone), then near silence, then slow brushing. No music, no narration. The phone screen stays a blank glow: no text, no interface.
 ```
 
-### S2.2 · 没发出的邀请　｜0:08.5–0:14.5
+### S2.2 · 没发出的邀请　｜0:09.5–0:16.5
 
 雨天的公交车，全片唯一以手机为主体的镜头。录到一半取消，重录成一句，望向窗外，焦点落到玻璃上的倒影，一道车灯扫过。
 
 剪辑：成片用到最后的光晕，大约 7 秒，比剧本的 6 秒长 1 秒（两句语音按正常语速放不进 6 秒）。模型单次不到 8 秒时，在 0:05 处拆开，后半段用前半段的尾帧做首帧，prompt 只留 0:05 之后的几行。
 
 ```
-S2.2 · City Bus, Rainy Dusk · 0:08.5–0:14.5
+S2.2 · City Bus, Rainy Dusk · 0:09.5–0:16.5
 
 Length: 8 s (final cut uses about 7 s) · Format: vertical 9:16
 Storyboard frame: [插入 S2.2 分镜图] (first frame)
@@ -165,14 +166,14 @@ Sound: bus engine hum, rain on the window, her two quiet lines (Emma: warm, mid-
 
 ## S3 · 又一个周日
 
-### S3.1 · 闻的是罗勒，指的是另一把　｜0:14.5–0:18.5
+### S3.1 · 闻的是罗勒，指的是另一把　｜0:16.5–0:20.5
 
 阳光下的市集。她自己举着罗勒在闻，他放下中间那把，只举着红绳扎的迷迭香问她。她用指尖点了点迷迭香。他笑场，把它放进纸袋。
 
 剪辑：成片用前 4 秒，切在迷迭香落进纸袋。他的笑声留着，拖过切点。
 
 ```
-S3.1 · Farmers' Market, Sunday Morning · 0:14.5–0:18.5
+S3.1 · Farmers' Market, Sunday Morning · 0:16.5–0:20.5
 
 Length: 5 s (final cut uses the first 4 s) · Format: vertical 9:16
 Storyboard frame: [插入 S3.1 分镜图] (first frame)
@@ -193,14 +194,14 @@ Transition in: the clip opens in the middle of the game: herbs already up, the b
 Sound: market chatter, birds, paper bag rustle, their two lines (Theo: warm, easy baritone; Emma: warm, mid-low, amused), his laugh. No music, no narration.
 ```
 
-### S3.2 · 灶台边试味道　｜0:18.5–0:23.5
+### S3.2 · 灶台边试味道　｜0:20.5–0:25.5
 
 同一个周日。她刚吹了吹那勺酱，头也不回地把木勺往后递到他嘴边。他尝了一口认输，说下周日酱他来做。她：“口气不小。”
 
 剪辑：成片用前 5 秒，切在他把下巴搁到她肩上、两人不动的时候。
 
 ```
-S3.2 · Emma's Kitchen, Sunday Dusk · 0:18.5–0:23.5
+S3.2 · Emma's Kitchen, Sunday Dusk · 0:20.5–0:25.5
 
 Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
 Storyboard frame: [插入 S3.2 分镜图] (first frame)
@@ -224,14 +225,14 @@ Sound: sauce simmering, the spoon against the pan, their lines (Theo: warm, easy
 
 ## S4 · 周五
 
-### S4 第 1 段 · 生日邀请（剧本 s4.1）　｜0:23.5–0:27.5
+### S4 第 1 段 · 生日邀请（剧本 s4.1）　｜0:25.5–0:29.5
 
 双人镜头。Maya 一只手指着 Emma、另一只手点着桌面提条件。Emma 说“等我一下”，把手机举到下巴前。Maya 坐回去，垂眼看自己的酒杯。
 
 剪辑：首帧挂 S4.1 分镜图。成片用前 4 秒，切在手机到下巴前停住的那一刻。整条生成完后导出最后一帧，给第 2 段做首帧。
 
 ```
-S4 part 1 · Wine Bar, Friday Night · 0:23.5–0:27.5
+S4 part 1 · Wine Bar, Friday Night · 0:25.5–0:29.5
 
 Length: 5 s (final cut uses the first 4 s; part 2 starts from the last frame) · Format: vertical 9:16
 Storyboard frame: [插入 S4.1 分镜图] (first frame)
@@ -251,14 +252,14 @@ Transition in: the clip opens on a beat: Maya's fingertip taps the table on the 
 Sound: low bar murmur, glasses, fingertip taps on wood, their lines (Maya: bright, dry, quick; Emma: warm, mid-low). No music, no narration. The phone screen is never visible.
 ```
 
-### S4.2a · 她的台词被抢了 · Maya 单人　｜0:27.5–0:29.5
+### S4.2a · 她的台词被抢了 · Maya 单人　｜0:29.5–0:31.5
 
 Maya 的单人近景。她看着酒杯头也不抬，用 Emma 的语气先把那句话说了，嘴角微微一翘。画面左缘是 Emma 举到下巴前、停住的手机。
 
 剪辑：首帧挂 S4.2A 单人图（从 S4.1 图生图得到，prompt 在 bar-singles-image-prompts.md）。成片用前 2 秒，切在她话音落下、嘴角一翘的静止上。她是逗朋友，不是讽刺。
 
 ```
-S4.2a · Wine Bar, Maya · 0:27.5–0:29.5
+S4.2a · Wine Bar, Maya · 0:29.5–0:31.5
 
 Length: 4 s (final cut uses the first 2 s) · Format: vertical 9:16
 Storyboard frame: [插入 S4.2A Maya 单人图] (first frame)
@@ -277,14 +278,14 @@ Transition in: the clip opens on stillness: the phone at the left edge is alread
 Sound: low bar murmur, Maya's line (bright, dry voice, here deliberately soft and flat). No reaction sound from Emma. No music, no narration.
 ```
 
-### S4.2b · 她的台词被抢了 · Emma 单人　｜0:29.5–0:32.5
+### S4.2b · 她的台词被抢了 · Emma 单人　｜0:31.5–0:34.5
 
 Emma 的反应近景。手机停在下巴前，她僵住，笑收了一点。然后她还是说了，声音比平时小，拇指一松发送。手机留在下巴前不放下，眼睛落向手机。
 
 剪辑：首帧挂 S4.2B 单人图（从 S4.1 图生图得到）。成片用前 3 秒，切在她的眼睛从 Maya 落向手机的那一下。注意手机不放下，第 2 段从同一个位置接。
 
 ```
-S4.2b · Wine Bar, Emma · 0:29.5–0:32.5
+S4.2b · Wine Bar, Emma · 0:31.5–0:34.5
 
 Length: 4 s (final cut uses the first 3 s) · Format: vertical 9:16
 Storyboard frame: [插入 S4.2B Emma 单人图] (first frame)
@@ -305,14 +306,14 @@ Transition in: the clip opens on stillness: Emma is already frozen, phone at her
 Sound: low bar murmur, her quiet line close to the phone (Emma: warm, mid-low, smaller than usual), one soft sent tick. No music, no narration.
 ```
 
-### S4 第 2 段 · 他的语音，她的回答（剧本 s4.3、s4.4）　｜0:32.5–0:41.5
+### S4 第 2 段 · 他的语音，她的回答（剧本 s4.3、s4.4）　｜0:34.5–0:43.5
 
 回到双人镜头，接第 1 段的最后一帧：手机还在她下巴前。她把它平放到两只酒杯中间，手机震动亮起，Theo 的语音在桌上响，镜头慢推。Maya 抬眉、喝一口。手机暗下去，她把它翻过去扣下，镜头拉回：“十一点。我去。”“你终于来了。”碰杯。
 
 剪辑：首帧挂第 1 段视频的最后一帧，不是分镜图。成片用前 9 秒，切在碰杯的“叮”上。模型到不了 10 秒就在 0:05.5 处拆成两条：后一条用前一条的最后一帧做首帧，prompt 只留 0:05.5 之后的几行。
 
 ```
-S4 part 2 · Wine Bar, the Voice Message and the Answer · 0:32.5–0:41.5
+S4 part 2 · Wine Bar, the Voice Message and the Answer · 0:34.5–0:43.5
 
 Length: 10 s (final cut uses the first 9 s) · Format: vertical 9:16
 First frame: [插入 S4 第 1 段视频的最后一帧]
@@ -337,14 +338,14 @@ Transition in: the clip carries straight on from its first frame with no change 
 Sound: low bar murmur, the phone set down on wood, a buzz on the table, the voice message through a small phone speaker (Theo: warm, easy baritone, cheerful), one sip, the phone turned over, their lines (Emma: warm, mid-low, settled; Maya: bright, delighted), one bright clink that rings out. No music, no narration. The lit screen is a blank glow: no text, no interface.
 ```
 
-### S4.5 · 还在原位　｜0:41.5–0:44
+### S4.5 · 还在原位　｜0:43.5–0:46
 
 深夜的厨房，冰箱的冷光。那盒剩菜还在上层原位。她拿出来，顺手关上冰箱门，走两步丢进窗下的垃圾桶。
 
 剪辑：成片用前 2.5 秒，切在饭盒落进垃圾桶的那一声上。
 
 ```
-S4.5 · Emma's Kitchen, Friday Late Night · 0:41.5–0:44
+S4.5 · Emma's Kitchen, Friday Late Night · 0:43.5–0:46
 
 Length: 4 s (final cut uses the first 2.5 s) · Format: vertical 9:16
 Storyboard frame: [插入 S4.5 分镜图] (first frame)
@@ -367,14 +368,14 @@ Sound: fridge hum, the box sliding off the glass shelf, the fridge door sealing,
 
 ## S5 · 周日·早午餐
 
-### S5.1 · 蜡烛还亮着　｜0:44–0:47
+### S5.1 · 蜡烛还亮着　｜0:46–0:49
 
 阳光里的露台。Emma 举着手机在拍，Maya 吹灭蜡烛，大家鼓掌，Emma 喊“许个好的！”手机在她手里震了，她低头看屏幕。
 
 剪辑：成片用前 3 秒，切在她低头看手机的那一眼。
 
 ```
-S5.1 · Café Terrace, Sunday Morning · 0:44–0:47
+S5.1 · Café Terrace, Sunday Morning · 0:46–0:49
 
 Length: 4 s (final cut uses the first 3 s) · Format: vertical 9:16
 Storyboard frame: [插入 S5.1 分镜图] (first frame)
@@ -395,14 +396,14 @@ Transition in: the clip opens bright and loud, with no easing in: Maya is alread
 Sound: Maya's puff of breath, clapping, laughter, cups and cutlery, Emma's line (warm, mid-low, bright here), one short phone buzz in her hand. No music, no narration. No readable phone screen.
 ```
 
-### S5.2 · 他在门外　｜0:47–0:50
+### S5.2 · 他在门外　｜0:49–0:52
 
 全屏就是她手机里的视频。Theo 站在她家门口自拍，拎着一袋菜，袋口露出红绳扎的迷迭香：“惊喜。今天酱我来做。”
 
 剪辑：成片用前 3 秒，切在他笑着等回应的时候。剪辑时把露台的环境声压低垫在下面。
 
 ```
-S5.2 · Outside Emma's Door, Theo's Selfie Video · 0:47–0:50
+S5.2 · Outside Emma's Door, Theo's Selfie Video · 0:49–0:52
 
 Length: 4 s (final cut uses the first 3 s) · Format: vertical 9:16
 Storyboard frame: [插入 S5.2 分镜图] (first frame)
@@ -422,14 +423,14 @@ Transition in: the clip opens with him already grinning straight into the lens, 
 Sound: his voice through a phone microphone, slightly compressed, with a little hallway echo (Theo: warm, easy baritone), paper bag rustle. No music, no narration. No phone, no viewer's hand, no video-player interface, no play button, no frame around the image.
 ```
 
-### S5.3A · 她有一瞬想走　｜0:50–0:52
+### S5.3A · 她有一瞬想走　｜0:52–0:54
 
 她的近景，正低头看手机里他的视频，笑是软的。笑意晃了一下，身体往前探像要起身。没起来。朋友的笑声让她抬头，她举起手机对准她们。
 
 剪辑：成片用前 2 秒，切在手机还在往上举的时候。她看视频时的心动要是真的。这张图结尾还要再用一次。
 
 ```
-S5.3A · Café Terrace, Emma's Face · 0:50–0:52
+S5.3A · Café Terrace, Emma's Face · 0:52–0:54
 
 Length: 4 s (final cut uses the first 2 s) · Format: vertical 9:16
 Storyboard frame: [插入 S5.3A 分镜图] (first frame)
@@ -450,14 +451,14 @@ Transition in: the clip opens on her face with her eyes already on the phone and
 Sound: terrace chatter, laughter off screen, one small breath in. No dialogue, no music, no narration. The phone screen is never visible.
 ```
 
-### S5.3B · 她回的是一张照片　｜0:52–0:54
+### S5.3B · 她回的是一张照片　｜0:54–0:56
 
 这张图是她手机镜头里看到的画面：Maya 捧着蛋糕站在中间，两个朋友冲镜头挥手。快门一响，她们笑开，画面随着手机放下往下掉到桌面。
 
 剪辑：成片用前 2 秒，切在画面往下掉的时候。Emma 不在画里，这一条就是她发给他的那张照片。快门声要听得见。
 
 ```
-S5.3B · Café Terrace, the Photo · 0:52–0:54
+S5.3B · Café Terrace, the Photo · 0:54–0:56
 
 Length: 4 s (final cut uses the first 2 s) · Format: vertical 9:16
 Storyboard frame: [插入 S5.3B 分镜图] (first frame)
@@ -478,14 +479,14 @@ Transition in: the clip opens with all three already posed and mid-wave, looking
 Sound: terrace chatter, laughter, one shutter click. No dialogue, no music, no narration. No camera interface, no frame, no text.
 ```
 
-### S5.3C · 手机扣下，她没有翻开　｜0:54–0:56
+### S5.3C · 手机扣下，她没有翻开　｜0:56–0:59
 
 回到 S5.3A 的同一个近景。她点了发送，把手机翻过去放下，手机出画。桌上传来一声震动，她的眼睛往下落了一瞬，手没有动。画外 Maya：“吃蛋糕吗？”她抬头笑了：“当然。”
 
 剪辑：首帧再挂一次 S5.3A 分镜图，不用出新图。成片用前 2.5 到 3 秒，停在她看向朋友的笑上，接片尾卡。最后那条消息观众听不到，手机不再入画。
 
 ```
-S5.3C · Café Terrace, the Phone Stays Down · 0:54–0:56
+S5.3C · Café Terrace, the Phone Stays Down · 0:56–0:59
 
 Length: 5 s (final cut uses the first 2.5 to 3 s) · Format: vertical 9:16
 Storyboard frame: [插入 S5.3A 分镜图] (first frame, the same image as S5.3A)
@@ -516,7 +517,7 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 ## 实际分镜图和剧本对不上的地方，我是这样处理的
 
 - **S1.1 沙发。** 图是搂肩对视，他摩挲的是她的肩膀。剧本的 s1.1 已同步成这个动作（2026-12-15）。和 S1.2 的呼应是“他的手在她肩上一握，切到她的指尖推饭盒”。
-- **S1.2 冰箱。** 图里她是伸着食指碰饭盒的一角，背景台面上立着手机。动作写成指尖把饭盒推到位，手掌在盖子上轻轻一拍，最后半句话是边说边关门。整条动作压在前 3 秒，和其他条一样“用前 N 秒”，不再有声音提前的剪法。
+- **S1.2 冰箱。** 图里她是伸着食指碰饭盒的一角，背景台面上立着手机。Jackie 看了成片觉得画外音莫名其妙（2026-12-15），所以现在她把台面上的手机拿起来举到镜头前，拇指按住录音再说话，说完一松发送。这是 S2.2 里同一个动作的预演，观众在这里学会它。整条动作用 4 秒，比剧本多 1 秒。
 - **S2.1 浴室。** 图里手机一开始就亮着，开头是“手机刚亮，她的手停住”。
 - **S2.2 公交车。** 图里车窗上的倒影很大很清楚，还有一团橙色路灯光，出点的光晕就用它。
 - **S3.1 市集。** 图里有三把香草：罗勒在她自己手里，他一手一把，中间那把带叶子，右边才是红绳迷迭香。视频里他第一秒就把中间那把放下出画，只举着红绳那把问她，她再用指尖点它。
@@ -531,6 +532,28 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 
 台词一句没改。`script-v6.md` 已同步成这里的拍法（2026-12-15）：酒吧是 s4.1 双人、s4.2a Maya 单人、s4.2b Emma 单人、s4.3 和 s4.4 回双人；结尾是 s5.3a、s5.3b、s5.3c。
 
+## S1.2 备选：出一张有脸的图
+
+如果拿起手机的手还是不够清楚，最稳的办法是补一张她的脸入画的图，从 S1.2 定稿图图生图，冰箱和饭盒不变。图片 prompt：
+
+```
+[挂图1：S1.2 冰箱定稿图] 整幅画采用这张参考图的画风、冰箱款式、冷蓝色晨光、开着的冷藏室门和上层那只蓝盖饭盒。
+
+[挂图2：Emma 角色参考图] 严格沿用 Emma 的长相、发型和身材比例。
+
+竖屏 9:16，单幅静态画面。
+
+同一台奶白色复古冰箱，同一个周一清晨。镜头从挂图1的手部特写退开，取 Emma 胸部以上的中近景，她站在打开的冷藏室门前，身体朝向冰箱，侧脸四分之三朝向镜头。
+
+Emma 穿浅蓝色通勤衬衫，深棕色中长微卷发披在肩上。她右手把一部深色手机竖着举在嘴边，拇指按在屏幕上，屏幕朝向她自己，镜头只看到手机背面。她正对着手机说话，嘴唇微张，表情轻快，眼睛看着冷藏室上层那只透明的蓝盖饭盒，饭盒里是红酱意面，单独放在搁板右侧。她的左手搭在打开的冰箱门边缘。
+
+背景是挂图1里的厨房：浅木台面、白色小方砖，冷蓝色晨光从画外右侧照进来，冰箱内灯是暖白色。台面上不再有第二部手机。
+
+无文字、字幕、边框、拼格或可读界面。
+```
+
+有了这张图，S1.2 的视频 prompt 改成：首帧挂这张图，0 到 0.5 秒她拇指按下、短促的录音提示音；0.5 到 3 秒她对着手机说完整句话，眼睛在饭盒上，说到“box”时左手轻拍一下盖子；3 到 4 秒拇指一松发送，右手放下手机，左手把冰箱门推上，门板扫满画面，闷响。4 到 5 秒 hold。Sound 一行和现在的 S1.2 相同。
+
 ## 时长
 
-按剧本每个镜头的时长写的，合计 56 秒。唯一放不下的是 S2.2：两句语音按正常语速大约 7 秒，比剧本多 1 秒。全片预计 57 秒，加片尾卡 58 秒，仍在 60 秒以内。
+每条按成片用的秒数累加，片尾卡之前共 59 秒，加 1 秒片尾卡为 60 秒，在 60 秒以内。比剧本多出来的两处：S1.2 多 1 秒给拿起手机的动作，S2.2 多 1 秒是两句语音按正常语速放不进 6 秒。
