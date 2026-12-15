@@ -17,9 +17,9 @@ decision; you propose, she approves.
 
 ## What every episode is
 
-- 30 to 60 s: 4 to 6 scenes, 10 to 18 shots of 2 to 4 s, plus a 1 s end card. The opening
-  title is an overlay on the first shots and adds no time. (Jackie, 2026-12-13; overrides
-  the brief's 30 s.)
+- 30 to 70 s: 4 to 6 scenes, 10 to 18 shots of 2 to 4 s, plus a 1 s end card. The opening
+  title is an overlay on the first shots and adds no time. (Jackie, 2026-12-15, raised from
+  60 s so each beat can land before the cut; overrides the brief's 30 s.)
 - A standalone story inside a continuous storyline: Emma is the recurring protagonist and
   men can recur.
 - The job right now is building the IP: an entertaining short film people want to follow,
@@ -138,7 +138,7 @@ Change only that target.
 
 ## Before delivering, self-audit
 
-1. Runtime 30 to 60 s including the end card; 10 to 18 shots.
+1. Runtime 30 to 70 s including the end card; 10 to 18 shots.
 2. Shot 1 stops the scroll on its own (Reels autoplay from frame one; the cover is not shown).
 3. Every line of dialogue sounds spoken. Inner voice 0 to 2 lines, none explanatory.
 4. Scan for parallel reversals, invented numbers, absolutes, restated ideas.
