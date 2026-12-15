@@ -4,11 +4,11 @@ import subprocess, json, sys
 FPS = 24
 # (clip, in_frame, out_frame, needs_room_tone)
 CUTS = [
-  ("S1.1", 0, 60, False),    # 0.000-2.500  "I love Sundays", eyes close
-  ("S1.2", 0, 114, False),   # 0.000-4.750  voice message, door shuts, thud at 4.70
-  ("S2.1", 0, 72, True),     # 0.000-3.000  his reply, phone goes dark at 2.2, silence
+  ("S1.1", 0, 94, False),    # 0.000-3.917  "I love Sundays", eyes close at 1.75, rests on him to the end
+  ("S1.2", 0, 120, False),   # 0.000-5.000  voice message, door shuts, thud at 4.70, hold on the door
+  ("S2.1", 0, 120, True),    # 0.000-5.000  his reply, phone dark at 2.2, she waits, brushing resumes at 4.1
   ("S2.2", 0, 192, False),   # 0.000-8.000  two takes, headlight flare
-  ("S3.1", 10, 117, False),  # 0.417-4.875  herbs, laugh, rosemary into the bag
+  ("S3.1", 0, 117, False),   # 0.000-4.875  market registers 0.7 s before his line; rosemary into the bag
 ]
 out = sys.argv[1]
 inputs, parts, vlabels, alabels = [], [], [], []
