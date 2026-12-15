@@ -8,6 +8,8 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 修订 2026-12-15 之四（Jackie）：s1.2 成片里画外音看不懂，改成她拿起手机按住录音、对着手机说，4 秒。
 
+修订 2026-12-15 之五（Jackie，看成片后定）：s4.2 改成 Emma 先对着手机说，Maya 再学她一遍。原来是 Maya 先说，但观众之前没听过这句话，学舌没有可以呼应的东西。s4.2a 的画面裁掉左边，Emma 和手机都在画外。台词没改，只换了顺序。
+
 修订 2026-12-15 之三（Jackie）：酒吧改回切单人。18 秒不切的双人镜头在短剧里撑不住注意力，所以补两张单人图（S4.2A Maya、S4.2B Emma，从 S4.1 图生图），s4.2 重新拆成 s4.2a、s4.2b。其余不变。
 
 **V6 的原则：**
@@ -25,7 +27,7 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 **Feeling:** he gives you one perfect day a week, and somewhere along the way you start keeping the rest open for it.
 
-**故事：** 周日的 Theo 是真的温柔，周一的 Theo 回到陌生人的节奏。Emma 给他留的那盒剩菜在冰箱里放了一整周。周五晚上她和 Maya 喝酒，Maya 约她周日过生日。Emma 拿起手机要问 Theo，Maya 头也不抬，先替她把那句话说了出来，一字不差。Theo 的语音在桌上响起："应该吧！明天告诉你。"Emma 把手机扣在桌上，对 Maya 说："我去。"那个周日，Theo 第一次没约就拎着菜站在了她家门口，而她不在。
+**故事：** 周日的 Theo 是真的温柔，周一的 Theo 回到陌生人的节奏。Emma 给他留的那盒剩菜在冰箱里放了一整周。周五晚上她和 Maya 喝酒，Maya 约她周日过生日。Emma 拿起手机问 Theo“这周日见吗？”，Maya 头也不抬，用她的语气一字不差地学了一遍。Theo 的语音在桌上响起："应该吧！明天告诉你。"Emma 把手机扣在桌上，对 Maya 说："我去。"那个周日，Theo 第一次没约就拎着菜站在了她家门口，而她不在。
 
 **Logline:** Every Sunday Theo is a boyfriend in Emma's kitchen; every Monday he sounds like someone she just met. The one Sunday she gives to a friend instead, he turns up at her door with groceries.
 
@@ -34,7 +36,7 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 1. **周日 / 周一**：沙发上她靠在他肩上，他搂着她，拇指摩挲着她的肩膀，说"我最喜欢周日了"。切到周一早上，她一边把一盒剩菜放进冰箱，一边给他留语音。
 2. **其余六天**：深夜她在刷牙，洗手台上的手机响起他两秒钟的回复。雨天的公交车上，她录了一长段，取消，重录成一句"这周怎么样？"
 3. **又一个周日**：市集上选香草，厨房里他从背后搂着她试味道，说"下周日酱我来做"。
-4. **周五**：酒吧里，Maya 当面约她周日。Emma 刚举起手机，Maya 就替她说出了那句"这周日见吗"。Theo 的语音在两人之间响起。Emma 把手机扣下："我去。"回到家，她把冰箱里那盒没人动过的剩菜扔了。
+4. **周五**：酒吧里，Maya 当面约她周日。Emma 举起手机问 Theo"这周日见吗"，Maya 头也不抬，学着她的语气一字不差地重复了一遍。Theo 的语音在两人之间响起。Emma 把手机扣下："我去。"回到家，她把冰箱里那盒没人动过的剩菜扔了。
 5. **周日·早午餐**：手机亮了，是 Theo 在她家门口拍的视频："惊喜。今天酱我来做。"她举起手机拍了一张生日桌的照片发过去，把手机扣回桌面。手机又震了一下，她没有翻开。
 
 ---
@@ -134,19 +136,19 @@ EMMA (dialogue): Bold.
 **节拍 B4 · 即时目标、致命规则、信息反转、选择**
 - 即时目标：Maya 就坐在对面等答案，Emma 要现在从 Theo 那里拿到一句准话。
 - 致命规则：Maya 不接受"到时候告诉你"。答应她，这个周日就不再留给他。
-- 信息反转（s4.2a）：Maya 一字不差地替她说出了那句话。这句话她问过太多次，连朋友都会背了。
+- 信息反转（s4.2a）：Emma 刚说完，Maya 就一字不差地学了她一遍。这句话她问过太多次，连朋友都会背了。
 - 选择（s4.4）：整集只做一次决定，是当着一个人的面说的。
 
 **Beat B4 · Goal, rule, reversal, decision**
 - Goal: Maya is sitting right there waiting, so Emma needs a straight answer from Theo now.
 - Rule: Maya won't take "I'll let you know". Saying yes to her means this Sunday is no longer held for him.
-- Reversal (s4.2a): Maya says Emma's line for her, word for word. Emma has asked it so many times her friend knows it by heart.
+- Reversal (s4.2a): the moment Emma has said it, Maya repeats it word for word. Emma has asked it so many times her friend knows it by heart.
 - Decision (s4.4): the only decision in the episode, said to someone's face.
 
 **s4.1–s4.4 · 酒吧的拍法** (18s)
 
-拍法：整场一个机位，侧面双人镜头，只切两次单人。窗边圆桌，琥珀色吊灯，窗外是傍晚的街，Emma 在左，Maya 在右，各一杯红酒。双人图只有 S4.1 一张；两张单人图（S4.2A Maya、S4.2B Emma）从它图生图得到，机位、光、衣服不变。顺序：s4.1 双人（S4.1 图起），切 s4.2a Maya 单人，切 s4.2b Emma 单人，s4.3 和 s4.4 回双人，首帧接 s4.1 那条视频的最后一帧。Theo 的语音响起时镜头很慢地推近，碰杯时拉回。
-Staging: one camera position for the whole scene, a side-on two-shot, cut to a single only twice. A round table by the window, an amber pendant lamp, the evening street outside, Emma on the left and Maya on the right with a glass of red wine each. There is one two-shot frame (S4.1); the two singles (S4.2A Maya, S4.2B Emma) are made from it image-to-image, same camera, light and clothes. Order: s4.1 two-shot from the S4.1 frame, cut to s4.2a Maya single, cut to s4.2b Emma single, then s4.3 and s4.4 back in the two-shot, starting from the last frame of the s4.1 clip. A very slow push-in while Theo's voice message plays, a pull-back for the toast.
+拍法：整场一个机位，侧面双人镜头，只切两次单人。窗边圆桌，琥珀色吊灯，窗外是傍晚的街，Emma 在左，Maya 在右，各一杯红酒。双人图只有 S4.1 一张；两张单人图（S4.2A Maya、S4.2B Emma）从它图生图得到，机位、光、衣服不变。顺序：s4.1 双人（S4.1 图起），切 s4.2b Emma 单人，切 s4.2a Maya 单人，s4.3 和 s4.4 回双人，首帧接 s4.1 那条视频的最后一帧。Theo 的语音响起时镜头很慢地推近，碰杯时拉回。
+Staging: one camera position for the whole scene, a side-on two-shot, cut to a single only twice. A round table by the window, an amber pendant lamp, the evening street outside, Emma on the left and Maya on the right with a glass of red wine each. There is one two-shot frame (S4.1); the two singles (S4.2A Maya, S4.2B Emma) are made from it image-to-image, same camera, light and clothes. Order: s4.1 two-shot from the S4.1 frame, cut to s4.2b Emma single, cut to s4.2a Maya single, then s4.3 and s4.4 back in the two-shot, starting from the last frame of the s4.1 clip. A very slow push-in while Theo's voice message plays, a pull-back for the toast.
 
 **s4.1** (4s)
 
@@ -159,21 +161,23 @@ MAYA (dialogue): My birthday. Sunday at eleven. And don't say you'll let me know
 Emma（对白）：等我一下。
 EMMA (dialogue): One sec.
 
-**s4.2a** (2s)
-
-画面：Maya 的单人近景。她看着自己的酒杯，头也不抬，用 Emma 的语气把那句话先说了出来，嘴角微微一翘。画面左缘是 Emma 举到下巴前、停住的手机。
-Picture: Close single on Maya. Eyes on her own glass, not looking up, she says the line first in Emma's exact cadence, the corner of her mouth lifting. At the left edge of the frame, Emma's phone, raised to her chin and frozen there.
-
-Maya（对白，平平地，学她）：嘿。这周日见吗？
-MAYA (dialogue, flat, doing her voice): Hey. Are we doing Sunday?
+顺序：s4.2b（Emma）在前，s4.2a（Maya）在后。编号沿用分镜图和视频文件名，不改。
 
 **s4.2b** (3s)
 
-画面：Emma 的反应近景。手机停在下巴前，她僵住，脸上的笑收了一点。然后她还是说了，声音比平时小，拇指一松发送。手机留在下巴前没有放下，她的眼睛落向手机。
-Picture: Close on Emma's reaction. The phone stops at her chin; she freezes, her smile slipping a little. Then she says it anyway, smaller than usual, and her thumb lifts to send. The phone stays at her chin; her eyes drop to it.
+画面：Emma 的近景。手机举在下巴前，她停了一下，像在想怎么问才不显得在等。然后按住，对着手机说了，声音比平时小，拇指一松发送。手机留在下巴前没有放下，她的眼睛落向手机。
+Picture: Close on Emma. The phone is up at her chin; she pauses, as if working out how to ask without sounding like she's waiting. Then she holds the button and says it, smaller than usual, and her thumb lifts to send. The phone stays at her chin; her eyes drop to it.
 
 Emma（语音，声音变小）：嘿。这周日见吗？
 EMMA (voice message, quieter): Hey. Are we doing Sunday?
+
+**s4.2a** (2s)
+
+画面：Maya 的单人近景。她看着自己的酒杯，头也不抬，用 Emma 刚才的语气一字不差地学了一遍，嘴角微微一翘。Emma 和她的手机都在画外。
+Picture: Close single on Maya. Eyes on her own glass, not looking up, she repeats the line in Emma's exact cadence, word for word, the corner of her mouth lifting. Emma and her phone are out of frame.
+
+Maya（对白，平平地，学她）：嘿。这周日见吗？
+MAYA (dialogue, flat, doing her voice): Hey. Are we doing Sunday?
 
 **s4.3** (5s)
 
@@ -256,7 +260,7 @@ EMMA (dialogue): Obviously.
 | s1.2 周一厨房 | 放好饭盒后拿起来举到镜头前，按住录音说话，发送。全片第一次出现留语音的动作 |
 | s2.1 浴室 | 在洗手台边，她在刷牙 |
 | s4.1 酒吧 | 躺在桌上，她拿起来举到下巴前，重点是 Maya 在提条件 |
-| s4.2a / s4.2b 酒吧 | 停在她下巴前不动，重点是 Maya 抢先说出那句话，然后是她的反应 |
+| s4.2b / s4.2a 酒吧 | 先在她下巴前，她对着它说那句话；切到 Maya 学她时手机在画外 |
 | s4.3 / s4.4 酒吧 | 放回两只酒杯中间，亮起又暗下，最后被翻过去扣下 |
 | s5.1 露台 | 她举着拍蜡烛，在她手里震了一下，她低头看 |
 | s5.3a 露台 | 在她手里，屏幕背向镜头，重点是她的脸 |
@@ -277,7 +281,7 @@ EMMA (dialogue): Obviously.
 | 浴室 | s2.1 | 新场景，替换了原来的床 |
 | 公交车 | s2.2 | 一组 |
 | 市集 | s3.1 | 一组 |
-| 酒吧 | s4.1, s4.2a, s4.2b, s4.3, s4.4 | 双人、Maya 单人、Emma 单人、回双人。两张单人图从 S4.1 图生图得到 |
+| 酒吧 | s4.1, s4.2b, s4.2a, s4.3, s4.4 | 双人、Emma 单人、Maya 单人、回双人。两张单人图从 S4.1 图生图得到 |
 | 咖啡馆露台 | s5.1, s5.3a, s5.3b, s5.3c | 俯拍全景、她的近景、她手机里的画面。s5.3c 复用 s5.3a 的分镜图 |
 | 门口的 Theo | s5.2 | 自拍角度，他直接对镜头说话 |
 
@@ -289,7 +293,7 @@ EMMA (dialogue): Obviously.
 
 ## 剧本医生：还需要注意的地方
 
-- **s4.2 是全片的反转，拆成两镜（Jackie，2026-12-15）。** s4.2a 是 Maya 的单人，s4.2b 是 Emma 的反应。接点在 Maya 话音落下、Emma 僵住的那一瞬，切之前留两三帧空白。s4.2b 结尾手机留在下巴前，s4.3 回双人时从同一个位置接。
+- **s4.2 是全片的反转，Emma 先说、Maya 再学（Jackie，2026-12-15，看成片后定）。** 学舌必须紧跟在原句后面，观众才认得出是在学她。s4.2b 结尾 Emma 的眼睛落向手机，切到 Maya 头也不抬地学。s4.2a 画面已裁掉左边，生成图里 Emma 的手机拿反了，现在不入画。
 - **s4.2a 里 Maya 的语气决定这场戏的温度。** 她是在逗朋友，不是在讽刺。念得太尖，她就成了审判者。
 - **s4.1 和 s4.3 之间的巧合不要强调。** Maya 说"别跟我说到时候告诉你"，几秒后 Theo 说了同样的话。Maya 只抬一下眉毛，让观众自己接上。
 - **s2.1 的配音。** "Ha, nice. Thank you." 念冷了他就成了反派，念太热了观众感觉不到落差。要的是真心但随手。
