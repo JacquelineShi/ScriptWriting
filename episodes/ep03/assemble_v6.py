@@ -31,8 +31,8 @@ PART2 = [                              # version A (Jackie, 2026-12-15): Emma sa
 ]
 PART3 = [
   clip("S4.5", 0, 97),                 # 0.000-4.042  box out, door shut (thud 2.1), kitchen goes dark, into the bin (3.3), she stands still
-  clip("S5.1", 0, 55, vf=PUSHIN_S51),  # 0.000-2.292  candle out, applause, she picks up the phone, digital push-in; cut before her top changes
-  clip("S5.2", 0, 90, af=PHONE_SPEAKER, bed=("S5.1", 2.292, 4.04, -12)),  # 0.000-3.750  "Surprise. I'm making the sauce." then his waiting grin; the party carries on under it
+  clip("S5.1_fix", 0, 97),             # 0.000-4.042  whole clip (Jackie: the early cut lost the "she is watching his video" read); cream turtleneck tinted blue by fix_s51_turtleneck.py
+  clip("S5.2", 0, 90, af=PHONE_SPEAKER, bed=("S5.1", 3.0, 4.04, -12)),  # 0.000-3.750  "Surprise. I'm making the sauce." then his waiting grin; the party carries on under it
   clip("S5.3a", 0, 97),                # 0.000-4.042  she watches the video, the smile wavers, looks up at 2.0, raises the phone at 3.25
   clip("S5.3b", 0, 97),                # 0.000-4.042  the photo: three friends pose, laugh at 2.5, the view dips to the table at 3.5
   clip("S5.4", 0, 121),                # 0.000-5.042  send, phone down, the buzz off screen, "Cake?" 2.7, "Obviously." 3.7, she smiles at her friends (script s5.3c)
