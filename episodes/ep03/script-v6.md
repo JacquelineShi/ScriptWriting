@@ -2,7 +2,7 @@
 
 Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 5 场 · 15 个镜头
 
-修订 2026-12-15（Jackie）：s1.1 台词落在第一秒，手部动作改为握手；s4.2 拆成 s4.2a 和 s4.2b；时长不压，s3.1 保留。
+修订 2026-12-15（Jackie）：s1.1 台词落在第一秒，动作改为搂着她、摩挲她的肩膀；s4.2 拆成 s4.2a 和 s4.2b；时长不压，s3.1 保留。
 
 **V6 的原则：**
 
@@ -25,7 +25,7 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 **脉络：**
 
-1. **周日 / 周一**：沙发上她靠在他肩上，他摩挲着她的手背，说"我最喜欢周日了"。切到周一早上，她一边把一盒剩菜放进冰箱，一边给他留语音。
+1. **周日 / 周一**：沙发上她靠在他肩上，他搂着她，拇指摩挲着她的肩膀，说"我最喜欢周日了"。切到周一早上，她一边把一盒剩菜放进冰箱，一边给他留语音。
 2. **其余六天**：深夜她在刷牙，洗手台上的手机响起他两秒钟的回复。雨天的公交车上，她录了一长段，取消，重录成一句"这周怎么样？"
 3. **又一个周日**：市集上选香草，厨房里他从背后搂着她试味道，说"下周日酱我来做"。
 4. **周五**：酒吧里，Maya 当面约她周日。Emma 刚举起手机，Maya 就替她说出了那句"这周日见吗"。Theo 的语音在两人之间响起。Emma 把手机扣下："我去。"回到家，她把冰箱里那盒没人动过的剩菜扔了。
@@ -53,13 +53,13 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 ### S1 · 周日 / 周一 · Sunday / Monday　｜0–5.5s
 
-**节拍 B1 · 异常事件：** 同一个手部构图，周日是他的手握着她的手，周一是她的手在替他留东西。
-**Beat B1 · Anomaly:** the same hand framing twice. On Sunday his hand is holding hers; on Monday her hand is saving something for him.
+**节拍 B1 · 异常事件：** 手接手。周日是他的手在她肩上，周一是她的手在替他留东西。
+**Beat B1 · Anomaly:** a hand, then a hand. On Sunday his hand is on her shoulder; on Monday her hand is saving something for him.
 
 **s1.1** (2.5s)
 
-画面：周日傍晚，暖光，沙发。她靠在 Theo 肩上，闭着眼在笑，她的手放在他手里，他的拇指无意识地摩挲她的手背。台词在第一秒就出来，然后镜头才从两人的手上移到侧脸。
-Picture: Sunday dusk, warm light, the couch. Emma leans on Theo's shoulder, eyes closed, smiling; her hand rests in his, his thumb moving absently over the back of it. The line lands in the first second; only then does the camera tilt up from their hands to their profiles.
+画面：周日傍晚，暖光，沙发，双人中近景。她靠在 Theo 肩上，抬眼看着他，他一条手臂搂着她的肩膀，低头看她。台词在第一秒就出来，他的拇指无意识地摩挲她的肩膀。她笑着闭上眼，往他身上靠得更深。镜头结束在他的手在她肩上轻轻一握。
+Picture: Sunday dusk, warm light, the couch, a two-shot. Emma leans on Theo's shoulder and looks up at him; he has one arm around her shoulders and looks down at her. The line lands in the first second, his thumb moving absently over her shoulder. She smiles, closes her eyes and settles deeper against him. The shot ends on his hand giving her shoulder a small squeeze.
 
 Theo（对白，低声，第一秒）：我最喜欢周日了。
 THEO (dialogue, murmured, in the first second): I love Sundays.
@@ -69,8 +69,8 @@ Editing note: the first half of the s1.2 voice message can start over the tail o
 
 **s1.2** (3s)
 
-画面：同样的手部构图。清晨的厨房，冷光，她穿着上班的衣服。她的手把一个蓝盖子的饭盒推进冰箱上层，单独放着。她边放边说话，手机立在远处的台面上，不是画面的重点。关上冰箱门，她拎起包就走。
-Picture: The same hand framing. Early morning kitchen, cool light; she's dressed for work. Her hand slides a blue-lidded food box onto the top shelf of the fridge, set apart. She talks as she does it; her phone stands on the far counter, not the focus of the shot. She shuts the fridge, grabs her bag and goes.
+画面：手的特写，接上一镜他放在她肩上的那只手。清晨的厨房，冷光，她穿着上班的衣服。她的手把一个蓝盖子的饭盒推进冰箱上层，单独放着。她边放边说话，手机立在远处的台面上，不是画面的重点。关上冰箱门，她拎起包就走。
+Picture: Close on a hand, picking up from his hand on her shoulder in the last shot. Early morning kitchen, cool light; she's dressed for work. Her hand slides a blue-lidded food box onto the top shelf of the fridge, set apart. She talks as she does it; her phone stands on the far counter, not the focus of the shot. She shuts the fridge, grabs her bag and goes.
 
 Emma（语音，边忙边说）：周一快乐。你忘了拿剩菜，我给你留了一盒。
 EMMA (voice message, said while busy): Happy Monday. You forgot your leftovers, so I'm saving you a box.
