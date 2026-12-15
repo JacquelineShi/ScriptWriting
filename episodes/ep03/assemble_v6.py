@@ -29,9 +29,13 @@ PART2 = [                              # version A (Jackie, 2026-12-15): Emma sa
   clip("S4.2a", 0, 84, vf=CROP_S42A),  # 0.000-3.500  Maya repeats it without looking up, then a 1.2 s hold
   clip("S4.3-4.4", 0, 238, vf=COLORMATCH_S43),  # 0.000-9.917  phone down, voice message, flip, "I'm in", clink at 9.35
 ]
-PART3 = [                              # S4.5 not delivered yet; it goes between the clink and S5.1
+PART3 = [
+  clip("S4.5", 0, 97),                 # 0.000-4.042  box out, door shut (thud 2.1), kitchen goes dark, into the bin (3.3), she stands still
   clip("S5.1", 0, 55, vf=PUSHIN_S51),  # 0.000-2.292  candle out, applause, she picks up the phone, digital push-in; cut before her top changes
   clip("S5.2", 0, 90, af=PHONE_SPEAKER, bed=("S5.1", 2.292, 4.04, -12)),  # 0.000-3.750  "Surprise. I'm making the sauce." then his waiting grin; the party carries on under it
+  clip("S5.3a", 0, 97),                # 0.000-4.042  she watches the video, the smile wavers, looks up at 2.0, raises the phone at 3.25
+  clip("S5.3b", 0, 97),                # 0.000-4.042  the photo: three friends pose, laugh at 2.5, the view dips to the table at 3.5
+  clip("S5.4", 0, 121),                # 0.000-5.042  send, phone down, the buzz off screen, "Cake?" 2.7, "Obviously." 3.7, she smiles at her friends (script s5.3c)
 ]
 PARTS = {"part1": PART1, "part2": PART2, "part3": PART3, "full": PART1 + PART2 + PART3}
 cuts = PARTS[sys.argv[1]]; out = sys.argv[2]
@@ -60,8 +64,8 @@ if "input_i" not in r.stderr: print(r.stderr[-3000:]); raise SystemExit(1)
 m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
 ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
       f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,aresample=48000")
-p2 = base + ["-filter_complex", ";".join(parts + [f"[a0]{ln}[a]"]), "-map", "[v]", "-map", "[a]",
+p2 = base + ["-filter_complex", ";".join(parts + [f"[a0]{ln},alimiter=limit=0.75:attack=1:release=50:level=false[a]"]), "-map", "[v]", "-map", "[a]",
              "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-r", str(FPS), "-pix_fmt", "yuv420p",
-             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out]
+             "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out]
 subprocess.run(p2, check=True, capture_output=True)
 print(sys.argv[1], "measured", m["input_i"], "LUFS; total", round(sum(c["b"] - c["a"] for c in cuts) / FPS, 3), "s")
