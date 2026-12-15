@@ -1,8 +1,10 @@
 # EP. 03 · 周日男友 / The Sunday Boyfriend
 
-Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 5 场 · 15 个镜头
+Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 5 场 · 14 个镜头
 
 修订 2026-12-15（Jackie）：s1.1 台词落在第一秒，动作改为搂着她、摩挲她的肩膀；s4.2 拆成 s4.2a 和 s4.2b；时长不压，s3.1 保留。
+
+修订 2026-12-15 之二（Jackie，为少出分镜图）：酒吧 s4.1 到 s4.4 改为一个不切的双人镜头，s4.2 不再拆开；结尾 s5.3 拆成 s5.3a、s5.3b、s5.3c，收在她的脸上，不再拉成全景，也不再吃蛋糕；s5.1、s5.2 按分镜图微调。台词一句没改。
 
 **V6 的原则：**
 
@@ -131,19 +133,24 @@ EMMA (dialogue): Bold.
 **节拍 B4 · 即时目标、致命规则、信息反转、选择**
 - 即时目标：Maya 就坐在对面等答案，Emma 要现在从 Theo 那里拿到一句准话。
 - 致命规则：Maya 不接受"到时候告诉你"。答应她，这个周日就不再留给他。
-- 信息反转（s4.2a）：Maya 一字不差地替她说出了那句话。这句话她问过太多次，连朋友都会背了。
+- 信息反转（s4.2）：Maya 一字不差地替她说出了那句话。这句话她问过太多次，连朋友都会背了。
 - 选择（s4.4）：整集只做一次决定，是当着一个人的面说的。
 
 **Beat B4 · Goal, rule, reversal, decision**
 - Goal: Maya is sitting right there waiting, so Emma needs a straight answer from Theo now.
 - Rule: Maya won't take "I'll let you know". Saying yes to her means this Sunday is no longer held for him.
-- Reversal (s4.2a): Maya says Emma's line for her, word for word. Emma has asked it so many times her friend knows it by heart.
+- Reversal (s4.2): Maya says Emma's line for her, word for word. Emma has asked it so many times her friend knows it by heart.
 - Decision (s4.4): the only decision in the episode, said to someone's face.
+
+**s4.1–s4.4 · 一镜到底** (18s)
+
+拍法：酒吧这场从头到尾是同一个侧面双人镜头，不切。窗边圆桌，琥珀色吊灯，窗外是傍晚的街，Emma 在左，Maya 在右，各一杯红酒。只用一张分镜图（S4.1），分三段接力生成，每段的首帧是上一段的最后一帧：第 1 段到 Emma 僵住为止，第 2 段到语音放完为止，第 3 段是碰杯。镜头只动两次：Theo 的语音响起时很慢地推近，碰杯时拉回双人全景。下面的 s4.1 到 s4.4 是这个镜头里的四个节拍。
+Staging: the whole bar scene is one side-on two-shot with no cuts. A round table by the window, an amber pendant lamp, the evening street outside, Emma on the left and Maya on the right with a glass of red wine each. It comes from one storyboard frame (S4.1) and is generated in three chained parts, each starting from the last frame of the one before: part 1 ends on Emma frozen, part 2 ends when the voice message finishes, part 3 is the toast. The camera moves twice: a very slow push-in when Theo's voice message plays, and a pull-back to the full two-shot for the toast. s4.1 to s4.4 below are the four beats inside this one shot.
 
 **s4.1** (4s)
 
-画面：晚上，一家小酒吧的窗边小桌，两杯酒，暖黄的灯。Maya 身体前倾，用手指点着桌面，一条一条地说。Emma 笑着听，手已经伸向桌上的手机。
-Picture: Evening, a small table by the window of a wine bar, two glasses, warm amber light. Maya leans in, tapping the table as she lists her terms. Emma listens, smiling, her hand already moving toward the phone on the table.
+画面：Maya 身体前倾，一只手指着 Emma，另一只手的指尖点着桌面，一条一条地说。Emma 笑着听，手已经伸向桌上的手机。说完"等我一下"，她拿起手机举到下巴前。Maya 往后一靠，垂眼看自己的酒杯。
+Picture: Maya leans in, pointing at Emma with one hand and tapping the table with the other as she lists her terms. Emma listens, smiling, her hand already moving toward the phone on the table. On "One sec" she lifts it up in front of her chin. Maya sits back and lowers her eyes to her glass.
 
 Maya（对白）：我生日。周日十一点。别跟我说"到时候告诉你"。
 MAYA (dialogue): My birthday. Sunday at eleven. And don't say you'll let me know.
@@ -151,34 +158,29 @@ MAYA (dialogue): My birthday. Sunday at eleven. And don't say you'll let me know
 Emma（对白）：等我一下。
 EMMA (dialogue): One sec.
 
-**s4.2a** (2s)
+**s4.2** (5s)
 
-画面：Maya 的单人镜头。她看着自己的酒杯，头也不抬，用 Emma 的语气把那句话先说了出来，嘴角微微一翘。画面边缘能看到 Emma 举起手机的手。
-Picture: Single on Maya. Eyes on her own glass, not looking up, she says the line first in Emma's exact cadence, the corner of her mouth lifting. Emma's hand lifting the phone is visible at the edge of frame.
+画面：Emma 吸了口气，还没开口，Maya 头也不抬，看着自己的酒杯，用 Emma 的语气把那句话先说了出来，嘴角微微一翘。Emma 僵住，手机停在半空，脸上的笑收了一点。两个反应在同一个画面里。然后她还是说了，声音比平时小，松手发送，把手机平放回两只酒杯中间。
+Picture: Emma draws a breath. Before she can speak, Maya, eyes on her own glass, not looking up, says the line first in Emma's exact cadence, the corner of her mouth lifting. Emma freezes, phone in mid-air, her smile slipping. Both reactions sit in the same frame. Then she says it anyway, smaller than usual, releases to send, and lays the phone flat between the two glasses.
 
 Maya（对白，平平地，学她）：嘿。这周日见吗？
 MAYA (dialogue, flat, doing her voice): Hey. Are we doing Sunday?
-
-**s4.2b** (3s)
-
-画面：Emma 的反应镜头。手机停在嘴边半空，她僵住，脸上的笑收了一点。然后她还是说了，声音比平时小，松手发送，把手机放低。
-Picture: Emma's reaction. The phone stops in mid-air by her mouth; she freezes, her smile dropping a little. Then she says it anyway, smaller than usual, releases to send and lowers the phone.
 
 Emma（语音，声音变小）：嘿。这周日见吗？
 EMMA (voice message, quieter): Hey. Are we doing Sunday?
 
 **s4.3** (5s)
 
-画面：手机放在两只酒杯中间，亮了。Emma 伸手点了一下，他的声音在桌面上响起，背景有街上的嘈杂。两个人都听着。Maya 抬了一下眉毛，什么也没说，慢慢喝了一口酒。
-Picture: The phone lies between the two glasses; it lights up. Emma reaches over and taps it. His voice plays out across the table, street noise behind it. They both listen. Maya's eyebrow goes up; she says nothing and takes a slow sip.
+画面：手机震了，屏幕亮起一片空白的光。Emma 点了一下，他的声音在桌面上响起，背景有街上的嘈杂，镜头很慢地推近。两个人都听着。Maya 抬了一下眉毛，什么也没说，慢慢喝了一口酒。语音放完，屏幕暗下去。
+Picture: The phone buzzes and its screen lights up with a blank glow. Emma taps it. His voice plays out across the table, street noise behind it, as the camera pushes in very slowly. They both listen. Maya's eyebrow goes up; she says nothing and takes a slow sip. The message ends and the screen goes dark.
 
 Theo（语音，从手机里传出）：应该吧！这周太忙了。明天告诉你，好吗？
 THEO (voice message from the phone): Probably! Crazy week. I'll let you know tomorrow, okay?
 
 **s4.4** (4s)
 
-画面：Emma 的手伸向手机，悬了一下，把它翻过去扣在桌上。她抬头看着 Maya。Maya 整张脸亮了，举杯碰了她的杯子。
-Picture: Emma's hand goes to the phone, hovers, and turns it face-down on the table. She looks up at Maya. Maya's whole face lights up; she clinks her glass against Emma's.
+画面：Emma 的手伸向手机，悬了一下，把它翻过去扣在桌上，镜头慢慢拉回双人全景。她抬头看着 Maya，肩膀松下来。Maya 整张脸亮了。两只酒杯在画面中央碰在一起，扣着的手机留在下方的桌面上。
+Picture: Emma's hand goes to the phone, hovers, and turns it face-down on the table as the camera eases back to the full two-shot. She looks up at Maya, her shoulders dropping. Maya's whole face lights up. Their glasses meet in the middle of the frame, the face-down phone on the table below.
 
 Emma（对白）：十一点。我去。
 EMMA (dialogue): Eleven. I'm in.
@@ -198,33 +200,43 @@ Picture: Late night, her kitchen, lit only by the fridge. She's still in her coa
 
 **s5.1** (3s)
 
-画面：上午，阳光里的咖啡馆露台。Maya 在吹蛋糕上的蜡烛，Emma 和朋友们鼓掌大笑。盘子边的手机震了，她顺手拿起来。
-Picture: Morning, a sunlit café terrace. Maya blows out the candle on her cake; Emma and the others clap, laughing. The phone beside Emma's plate buzzes; she picks it up without thinking.
+画面：上午，阳光里的咖啡馆露台，俯拍四个人的小圆桌。Emma 举着手机在拍，Maya 吹灭蛋糕上的蜡烛，朋友们鼓掌大笑。手机在 Emma 手里震了，她把屏幕转向自己，低头看。镜头慢慢推向她和手机。
+Picture: Morning, a sunlit café terrace, looking down on four women at a small round table. Emma is filming on her phone as Maya blows out the candle on her cake; the others clap, laughing. The phone buzzes in Emma's hand; she turns the screen toward herself and looks down. The camera pushes slowly in on her and the phone.
 
 Emma（对白）：许个好的！
 EMMA (dialogue): Make it a good one!
 
 **s5.2** (3s)
 
-画面：全屏，自拍视频的角度。Theo 站在她家门口，一手举着手机，一手拎着装满菜的袋子，对着镜头笑。袋口露出一把香草，是她选的那种。
-Picture: Full frame, selfie-video angle. Theo on her doorstep, phone held out in one hand, a full grocery bag in the other, grinning into the lens. A bunch of herbs sticks out of the bag, the one she picked.
+画面：全屏，就是她手机里的那段自拍视频。Theo 站在她家门口，怀里抱着一袋菜，对着镜头笑。袋口露出一把香草，是她在市集选的那把。门在他身后关着。
+Picture: Full frame: the selfie video on her phone. Theo on her doorstep, hugging a bag of groceries, grinning into the lens. A bunch of herbs sticks out of the bag, the one she picked at the market. The door behind him is shut.
 
 Theo（对着镜头说）：惊喜。今天酱我来做。
 THEO (to camera): Surprise. I'm making the sauce.
 
-**s5.3** (6s)
+**s5.3a** (2s)
 
-画面：她的脸，笑慢慢收住，变成一种更软的表情。有一瞬间她想走。然后她举起手机，对准桌子：Maya 捧着蛋糕，朋友们挤进画面冲镜头挥手。她拍下，拇指一点，发送。她把手机扣回桌面。镜头拉远成整张桌子。扣着的手机又震了一下，酒杯轻轻一响。她没有翻开，叉起一口蛋糕。切。
-Picture: Emma's face; the laugh fades into something softer. For a second she wants to go. Then she lifts the phone and points it at the table: Maya holding up the cake, friends squeezing into frame and waving at the lens. She takes the photo, taps once, sends. She lays the phone face-down. Pull back to the whole table. The face-down phone buzzes once more; a glass rattles lightly. She doesn't turn it over. She forks up a bite of cake. Cut.
-
-Maya（对白）：吃蛋糕吗？
-MAYA (dialogue): Cake?
-
-Emma（对白）：当然。
-EMMA (dialogue): Obviously.
+画面：Emma 的近景，坐在藤椅上，身后是阳光里的街道。她低头看着手里那段视频，笑是软的。笑意晃了一下，身体往前探，像要起身。有一瞬间她想走。画外朋友们一阵笑声，她抬起头，举起手机对准她们。
+Picture: Close on Emma in a rattan chair, the sunny street behind her. She looks down at the video in her hand with a soft smile. The smile wavers; she tips forward as if to get up. For a second she wants to go. A burst of laughter off screen; she looks up and raises the phone at her friends.
 
 表演提示：她依然喜欢他。看到视频时的心动要是真的，她的选择才有代价。
 Performance note: she still likes him. The pull she feels at the video has to be real, or her choice costs nothing.
+
+**s5.3b** (2s)
+
+画面：她手机镜头里看到的画面，也就是她要发出去的那张照片。Maya 捧着蛋糕站在中间，两个朋友一左一右冲镜头挥手。快门一响，三个人笑开，画面随着手机放下往下掉。
+Picture: The view through her phone, which is the photo she is about to send. Maya stands in the middle holding the cake, a friend on each side waving at the lens. The shutter clicks, the three of them burst out laughing, and the view dips as the phone comes down.
+
+**s5.3c** (2s)
+
+画面：回到她的近景。她拇指一点，发送，把手机翻过去放下，手机出了画面。桌上传来一声震动，酒杯轻轻一响。她的眼睛往下落了一瞬，手没有动。画外 Maya 问她吃不吃蛋糕，她抬起头，笑着看向朋友们。切。
+Picture: Back on her close-up. One tap, sent; she turns the phone over and puts it down out of frame. On the table it buzzes once and a glass rattles faintly. Her eyes drop for an instant; her hands don't move. Off screen, Maya asks about cake; she looks up and smiles at her friends. Cut.
+
+Maya（对白，画外）：吃蛋糕吗？
+MAYA (dialogue, off screen): Cake?
+
+Emma（对白）：当然。
+EMMA (dialogue): Obviously.
 
 **总时长：约 56 秒。加 1 秒片尾卡为 57 秒。**
 
@@ -237,17 +249,17 @@ Performance note: she still likes him. The pull she feels at the video has to be
 | s2.2 公交车 | **主体。** 全片唯一一次 |
 | s1.2 周一厨房 | 在远处台面上，她在放饭盒 |
 | s2.1 浴室 | 在洗手台边，她在刷牙 |
-| s4.1 酒吧 | 躺在桌上，她的手刚伸过去，重点是 Maya 在提条件 |
-| s4.2a / s4.2b 酒吧 | 她举起来一下，重点是 Maya 抢先说出那句话，然后是她的反应 |
-| s4.3 酒吧 | 躺在两只酒杯中间，重点是两个人在听 |
-| s4.4 酒吧 | 被翻过去扣下，是一个决定的动作 |
-| s5.1, s5.3 露台 | 拿起、拍照、扣下，重点是那桌人 |
+| s4.1–s4.4 酒吧 | 拿起、举到下巴前、放回两只酒杯中间、亮起又暗下、最后被扣下。重点一直是两个人的脸 |
+| s5.1 露台 | 她举着拍蜡烛，在她手里震了一下，她低头看 |
+| s5.3a 露台 | 在她手里，屏幕背向镜头，重点是她的脸 |
+| s5.3b 露台 | 画面就是手机镜头里看到的，手机本身不入画 |
+| s5.3c 露台 | 翻过去放下，出画，最后那一震只留在声音里 |
 
 其余五个镜头里完全没有手机：s1.1、s3.1、s3.2、s4.5、s5.2。
 
 ## 制作清单
 
-**15 个镜头，9 组画面，全部不含文字：**
+**14 个镜头，9 组画面，全部不含文字。** 分镜图 12 张，图生视频 15 条（酒吧一镜到底分三段生成），见 `tapnow-video-prompts-v6.md`。
 
 | 场景 | 镜头 | 备注 |
 |---|---|---|
@@ -257,8 +269,8 @@ Performance note: she still likes him. The pull she feels at the video has to be
 | 浴室 | s2.1 | 新场景，替换了原来的床 |
 | 公交车 | s2.2 | 一组 |
 | 市集 | s3.1 | 一组 |
-| 酒吧 | s4.1, s4.2a, s4.2b, s4.3, s4.4 | 新场景，同一张桌子的五个镜头 |
-| 咖啡馆露台 | s5.1, s5.3 | 中景和全景 |
+| 酒吧 | s4.1–s4.4 | 一个不切的双人镜头，只用 S4.1 一张分镜图，分三段接力生成 |
+| 咖啡馆露台 | s5.1, s5.3a, s5.3b, s5.3c | 俯拍全景、她的近景、她手机里的画面。s5.3c 复用 s5.3a 的分镜图 |
 | 门口的 Theo | s5.2 | 自拍角度，他直接对镜头说话 |
 
 **需要保持一致的道具：** 蓝盖子的饭盒，s1.2 放进去，s4.5 从同一个位置拿出来。
@@ -269,9 +281,9 @@ Performance note: she still likes him. The pull she feels at the video has to be
 
 ## 剧本医生：还需要注意的地方
 
-- **s4.2 是全片的反转，已拆成两镜（Jackie，2026-12-15）。** s4.2a 是 Maya 说话的单人镜头，s4.2b 是 Emma 的反应和她那句。接点在 Maya 话音落下、Emma 僵住的那一瞬。
-- **s4.2a 里 Maya 的语气决定这场戏的温度。** 她是在逗朋友，不是在讽刺。念得太尖，她就成了审判者。
+- **s4.2 是全片的反转，在双人镜头里发生（Jackie，2026-12-15）。** 不切单人镜头：Maya 头也不抬地说，Emma 同时僵住，两个反应在一个画面里。第 1 段生成到 Emma 僵住为止，这一帧要干净，两人都不动，第 2 段从这里接。
+- **s4.2 里 Maya 的语气决定这场戏的温度。** 她是在逗朋友，不是在讽刺。念得太尖，她就成了审判者。
 - **s4.1 和 s4.3 之间的巧合不要强调。** Maya 说"别跟我说到时候告诉你"，几秒后 Theo 说了同样的话。Maya 只抬一下眉毛，让观众自己接上。
 - **s2.1 的配音。** "Ha, nice. Thank you." 念冷了他就成了反派，念太热了观众感觉不到落差。要的是真心但随手。
-- **s5.3 她用照片回复，没有说话。** 这个动作必须清楚：举起手机、对准桌子、朋友挥手、放下。如果成片里看不懂她是在回复他，退路是让她小声说一句"我在 Maya 的生日早午餐"再拍。
+- **s5.3 她用照片回复，没有说话。** s5.3b 直接就是她手机里的画面，快门声和 s5.3c 的发送声都要听得见。如果成片里还是看不懂她是在回复他，退路是让她在 s5.3a 举起手机时小声说一句"我在 Maya 的生日早午餐"。
 - **时长。** 现在 57 秒，离 60 秒上限有 3 秒余量。Jackie 决定不压时长（2026-12-15）。s3.1 的市集保留，它是 s5.2 袋口那把香草的来处。

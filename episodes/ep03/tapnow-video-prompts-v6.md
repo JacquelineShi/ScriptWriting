@@ -222,7 +222,7 @@ Sound: sauce simmering, the spoon against the pan, their lines (Theo: warm, easy
 
 ## S4 · 周五
 
-### S4 第 1 段 · 生日邀请，台词被抢（剧本 s4.1、s4.2a）　｜0:23.5–0:29.5
+### S4 第 1 段 · 生日邀请，台词被抢（剧本 s4.1、s4.2 前半）　｜0:23.5–0:29.5
 
 酒吧整场是一个不切的双人镜头，分三段接力生成，只用 S4.1 这一张分镜图。这一段：Maya 一条一条提条件，Emma 说“等我一下”举起手机，Maya 看着酒杯先把那句话说了，Emma 僵住。
 
@@ -250,7 +250,7 @@ Transition in: the clip opens on a beat: Maya's fingertip taps the table on the 
 Sound: low bar murmur, glasses, fingertip taps on wood, their lines (Maya: bright, dry, quick, then deliberately soft and flat for the imitation; Emma: warm, mid-low). No music, no narration. The phone screen is never visible.
 ```
 
-### S4 第 2 段 · 她还是问了，他的语音（剧本 s4.2b、s4.3）　｜0:29.5–0:37.5
+### S4 第 2 段 · 她还是问了，他的语音（剧本 s4.2 后半、s4.3）　｜0:29.5–0:37.5
 
 接着上一段的最后一帧。Emma 僵了一下，还是小声说了那句话，发送，把手机放回桌上。手机震动亮起，Theo 的语音在桌上响。Maya 只抬了一下眉毛，慢慢喝了一口。
 
@@ -501,7 +501,7 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 
 ## 和剧本的关系
 
-台词一句没改。`script-v6.md` 我没有动：里面 s4.1 到 s4.4（含拆开的 s4.2a、s4.2b）现在是酒吧一个长镜头里的几个节拍，s5.3 结尾的全景和吃蛋糕改成了上面说的近景收尾。
+台词一句没改。`script-v6.md` 已同步成这里的拍法（2026-12-15）：酒吧是 s4.1–s4.4 一个镜头里的四个节拍，结尾是 s5.3a、s5.3b、s5.3c。
 
 ## 时长
 
