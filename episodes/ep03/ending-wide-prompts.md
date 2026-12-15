@@ -44,10 +44,10 @@ Setting held throughout: the sunlit café terrace seen from above, the whole rou
 
 Transition in: the clip opens mid-motion, the slice already on the server moving toward Emma's plate, chatter and laughter at full level.
 
-[0:00–0:01] Very slow pull-back begins. Maya slides the slice onto Emma's plate. Emma laughs and says something we don't hear over the chatter.
-[0:01–0:02] As Emma starts to draw her plate back, the phone on the table buzzes once against the wood and its screen lights up with a soft blank glow. Emma's eyes drop to it for one beat. Her hands stay on the plate.
-[0:02–0:03] The glow fades and the screen goes dark. She doesn't reach for it. She looks back up at Maya and the smile comes back; Maya turns to serve the next friend.
-[0:03–0:04] Transition out: Emma sets her plate down and picks up her fork. The pull-back settles on the whole table in the sun, the dark phone untouched by her glass at the bottom of the frame.
+[0:00–0:01] Very slow pull-back begins. Maya slides the slice onto Emma's plate. Emma laughs, says something we don't hear over the chatter, and sets the plate down in front of her.
+[0:01–0:02] The phone on the table buzzes once against the wood and its screen lights up with a soft blank glow. Emma glances down at it for one beat.
+[0:02–0:03] With her left hand she turns the phone over and lays it face-down on the table, dark back cover up, without hurry. She looks back up at Maya and the smile comes back; Maya turns to serve the next friend.
+[0:03–0:04] Transition out: Emma picks up her fork. The pull-back settles on the whole table in the sun, the face-down phone by her glass at the bottom of the frame.
 [0:04–0:05] Hold.
 
 Sound: terrace chatter and laughter, the cake server on the plate, cutlery, one phone buzz on wood and a faint glass rattle, nothing else. No dialogue, no music, no narration. The lit screen is a blank glow: no text, no interface.
@@ -56,4 +56,4 @@ Sound: terrace chatter and laughter, the cake server on the plate, cutlery, one 
 ## 剪进去时
 
 - S5.4 原来 1.0 到 1.8 秒那声震动从原位去掉，换成环境声；全片只在 S5.5 里震一次。
-- S5.5 用到她吃下那口、镜头拉定，最后一帧停住，环境声和画面一起淡出到片尾卡，不硬切。
+- S5.5 用到她拿起叉子、镜头拉定，最后一帧停住，环境声和画面一起淡出到片尾卡，不硬切。结尾的动作（Jackie，2026-12-15）：手机震一下亮一下，她看一眼，把它翻过去扣在桌上。
