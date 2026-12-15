@@ -1,5 +1,7 @@
 # EP. 03 · 周日男友 / The Sunday Boyfriend · V6 分镜 Prompt（TapNow 用）
 
+> 2026-12-15：这份已被取代。分镜图以 ChatGPT 的《EP03 角色与分镜 V6》为准，图生视频 prompt 见 `tapnow-video-prompts-v6.md`。这里的 Maya 设计和构图不要再用。
+
 来源：Jackie 的 Script V6（`episodes/ep03/script-v6.md`，2026-12-15 修订版）。15 个镜头，约 57 秒含片尾卡。
 每个镜头：先中文说明，再 Image prompt（生成静帧），再 Motion prompt（图生视频）。配音台词附在后面供参考，不进画面。
 
