@@ -1,12 +1,14 @@
 # EP. 03 · 周日男友 / The Sunday Boyfriend
 
-Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 5 场 · 15 个镜头
+Love & Other Uncertainties · Script V6 · 成片约 86 秒（含 1 秒片尾卡）· 5 场 · 18 个镜头
 
 修订 2026-12-15（Jackie）：s1.1 台词落在第一秒，动作改为搂着她、摩挲她的肩膀；s4.2 拆成 s4.2a 和 s4.2b；时长不压，s3.1 保留。
 
 修订 2026-12-15 之二（Jackie，为少出分镜图）：酒吧 s4.1 到 s4.4 改为一个不切的双人镜头，s4.2 不再拆开；结尾 s5.3 拆成 s5.3a、s5.3b、s5.3c，收在她的脸上，不再拉成全景，也不再吃蛋糕；s5.1、s5.2 按分镜图微调。台词一句没改。
 
 修订 2026-12-15 之四（Jackie）：s1.2 成片里画外音看不懂，改成她拿起手机按住录音、对着手机说，4 秒。
+
+修订 2026-12-15 之六（Jackie）：扔剩菜那一镜（原 s4.5，现 s2.3）挪到又一个周日之前。原来剩菜在冰箱里放了十一天左右，又一个周日 Theo 就在她厨房里做饭，说不通。现在它在周中就被扔掉，扔剩菜变成"她受够了"，紧接着的周日他又把她暖回来，酒吧的决定才是真正的选择。台词没改。
 
 修订 2026-12-15 之五（Jackie，看成片后定）：s4.2 改成 Emma 先对着手机说，Maya 再学她一遍。原来是 Maya 先说，但观众之前没听过这句话，学舌没有可以呼应的东西。s4.2a 的画面裁掉左边，Emma 和手机都在画外。台词没改，只换了顺序。
 
@@ -27,30 +29,30 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 **Feeling:** he gives you one perfect day a week, and somewhere along the way you start keeping the rest open for it.
 
-**故事：** 周日的 Theo 是真的温柔，周一的 Theo 回到陌生人的节奏。Emma 给他留的那盒剩菜在冰箱里放了一整周。周五晚上她和 Maya 喝酒，Maya 约她周日过生日。Emma 拿起手机问 Theo“这周日见吗？”，Maya 头也不抬，用她的语气一字不差地学了一遍。Theo 的语音在桌上响起："应该吧！明天告诉你。"Emma 把手机扣在桌上，对 Maya 说："我去。"那个周日，Theo 第一次没约就拎着菜站在了她家门口，而她不在。
+**故事：** 周日的 Theo 是真的温柔，周一的 Theo 回到陌生人的节奏。Emma 给他留的那盒剩菜一直没人动，一个深夜她把它扔了。可到了又一个周日，他一来，她又被暖回来。周五晚上她和 Maya 喝酒，Maya 约她周日过生日。Emma 拿起手机问 Theo“这周日见吗？”，Maya 头也不抬，用她的语气一字不差地学了一遍。Theo 的语音在桌上响起："应该吧！明天告诉你。"Emma 把手机扣在桌上，对 Maya 说："我去。"那个周日，Theo 第一次没约就拎着菜站在了她家门口，而她不在。
 
 **Logline:** Every Sunday Theo is a boyfriend in Emma's kitchen; every Monday he sounds like someone she just met. The one Sunday she gives to a friend instead, he turns up at her door with groceries.
 
 **脉络：**
 
 1. **周日 / 周一**：沙发上她靠在他肩上，他搂着她，拇指摩挲着她的肩膀，说"我最喜欢周日了"。切到周一早上，她一边把一盒剩菜放进冰箱，一边给他留语音。
-2. **其余六天**：深夜她在刷牙，洗手台上的手机响起他两秒钟的回复。雨天的公交车上，她录了一长段，取消，重录成一句"这周怎么样？"
+2. **其余六天**：深夜她在刷牙，洗手台上的手机响起他两秒钟的回复。雨天的公交车上，她录了一长段，取消，重录成一句"这周怎么样？"一个深夜回到家，她把冰箱里那盒没人动过的剩菜扔了。
 3. **又一个周日**：市集上选香草，厨房里他从背后搂着她试味道，说"下周日酱我来做"。
-4. **周五**：酒吧里，Maya 当面约她周日。Emma 举起手机问 Theo"这周日见吗"，Maya 头也不抬，学着她的语气一字不差地重复了一遍。Theo 的语音在两人之间响起。Emma 把手机扣下："我去。"回到家，她把冰箱里那盒没人动过的剩菜扔了。
-5. **周日·早午餐**：手机亮了，是 Theo 在她家门口拍的视频："惊喜。今天酱我来做。"她举起手机拍了一张生日桌的照片发过去，把手机扣回桌面。手机又震了一下，她没有翻开。
+4. **周五**：酒吧里，Maya 当面约她周日。Emma 举起手机问 Theo"这周日见吗"，Maya 头也不抬，学着她的语气一字不差地重复了一遍。Theo 的语音在两人之间响起。Emma 把手机扣下："我去。"
+5. **周日·早午餐**：手机亮了，是 Theo 在她家门口拍的视频："惊喜。今天酱我来做。"她举起手机拍了一张生日桌的照片发过去，把手机放下。Maya 分蛋糕的时候，桌上的手机亮了又震，震了一次又一次，她看了一眼，把屏幕按掉。
 
 ---
 
 ## 节拍总览
 
-**情绪曲线：** 亲密 → 落差 → 把自己缩小 → 又被暖回来 → 被看穿 → 选择 → 动摇 → 悬着
+**情绪曲线：** 亲密 → 落差 → 把自己缩小 → 受够了 → 又被暖回来 → 被看穿 → 选择 → 动摇 → 悬着
 
 | 场次 | 时间 | 节拍 | 六拍对应 | 观众心里的问题 |
 |---|---|---|---|---|
 | S1 周日 / 周一 | 0–5.5s | B1 反差 | 异常事件 | 他们到底是什么关系？ |
-| S2 其余六天 | 5.5–14.5s | B2 缩小 | 现实阻力 | 她为什么不直接说？ |
-| S3 又一个周日 | 14.5–23.5s | B3 暖回来 | 投入与伏笔 | 我懂她为什么留下，可这能撑多久？ |
-| S4 周五 | 23.5–44s | B4 被看穿与选择 | 即时目标 + 致命规则 + 信息反转 | 她还会继续等吗？ |
+| S2 其余六天 | 5.5–17s | B2 缩小，受够了 | 现实阻力 | 她为什么不直接说？ |
+| S3 又一个周日 | 17–26s | B3 又被暖回来 | 投入与伏笔 | 我懂她为什么又留下，可这能撑多久？ |
+| S4 周五 | 26–44s | B4 被看穿与选择 | 即时目标 + 致命规则 + 信息反转 | 她还会继续等吗？ |
 | S5 周日·早午餐 | 44–56s | B5 门口 | 未完成的答案 | 他是变了，还是只是慌了？ |
 
 ---
@@ -80,10 +82,10 @@ Picture: Close on a hand, picking up from his hand on her shoulder in the last s
 Emma（语音，对着手机说）：周一快乐。你忘了拿剩菜，我给你留了一盒。
 EMMA (voice message, into the phone): Happy Monday. You forgot your leftovers, so I'm saving you a box.
 
-### S2 · 其余六天 · The Other Six Days　｜5.5–14.5s
+### S2 · 其余六天 · The Other Six Days　｜5.5–17s
 
-**节拍 B2 · 现实阻力：** 阻力是他的工作日节奏。他没有恶意，只是周日以外没有她的位置。重点是她的反应：她开始把自己缩小。
-**Beat B2 · Resistance:** what blocks her is his weekday rhythm. No malice; there is just no room for her outside Sunday. The point is her reaction: she starts making herself smaller.
+**节拍 B2 · 现实阻力：** 阻力是他的工作日节奏。他没有恶意，只是周日以外没有她的位置。重点是她的反应：她开始把自己缩小，缩到一个深夜，她把那盒没人动过的剩菜扔了。
+**Beat B2 · Resistance:** what blocks her is his weekday rhythm. No malice; there is just no room for her outside Sunday. The point is her reaction: she starts making herself smaller, until one night she throws out the leftovers nobody touched.
 
 **s2.1** (3s)
 
@@ -104,10 +106,15 @@ EMMA (voice message, unfinished): I walked past that Italian place you told me a
 Emma（语音，重录）：嘿。这周怎么样？
 EMMA (voice message, second take): Hey. How's your week?
 
-### S3 · 又一个周日 · Sunday, Again　｜14.5–23.5s
+**s2.3** (2.5s，视频文件 S4.5)
 
-**节拍 B3 · 投入与伏笔：** 他的好是真的，观众要在这里重新喜欢上他。埋下两个伏笔：她选的香草，和"下周日酱我来做"。
-**Beat B3 · Investment and setups:** his warmth is real, and the audience has to like him again here. Two things are planted: the herb she picks, and "next Sunday I'm doing the sauce".
+画面：一个深夜，她回到家，厨房里只有冰箱的光。她还穿着外套。她拉开冰箱，拿出那个蓝盖子的饭盒，它还在上层原来的位置，没人动过。她关上冰箱门，走到窗下把它丢进垃圾桶。没有手机，没有台词。
+Picture: Late one night she comes home; the kitchen is lit only by the fridge. She's still in her coat. She opens the fridge and takes out the blue-lidded box, still exactly where she left it on the top shelf, untouched. She shuts the fridge, walks to the bin under the window and drops it in. No phone, no words.
+
+### S3 · 又一个周日 · Sunday, Again　｜17–26s
+
+**节拍 B3 · 投入与伏笔：** 她刚扔掉那盒剩菜，他一来，她又被暖回来。他的好是真的，观众要在这里重新喜欢上他。埋下两个伏笔：她选的香草，和"下周日酱我来做"。
+**Beat B3 · Investment and setups:** she has just thrown the leftovers out, and the moment he is back she warms to him again. His warmth is real, and the audience has to like him again here. Two things are planted: the herb she picks, and "next Sunday I'm doing the sauce".
 
 **s3.1** (4s)
 
@@ -131,7 +138,7 @@ THEO (dialogue): Okay, you win. Next Sunday I'm doing the sauce.
 Emma（对白）：口气不小。
 EMMA (dialogue): Bold.
 
-### S4 · 周五 · Friday　｜23.5–44s
+### S4 · 周五 · Friday　｜26–44s
 
 **节拍 B4 · 即时目标、致命规则、信息反转、选择**
 - 即时目标：Maya 就坐在对面等答案，Emma 要现在从 Theo 那里拿到一句准话。
@@ -198,11 +205,6 @@ EMMA (dialogue): Eleven. I'm in.
 Maya（对白）：你终于来了。
 MAYA (dialogue): Finally.
 
-**s4.5** (2.5s)
-
-画面：深夜，她的厨房，只有冰箱的光。她还穿着外套。她拉开冰箱，拿出那个蓝盖子的饭盒，它还在上层原来的位置。她把它丢进垃圾桶，关上冰箱门。没有手机，没有台词。
-Picture: Late night, her kitchen, lit only by the fridge. She's still in her coat. She opens the fridge and takes out the blue-lidded box, still exactly where she left it on the top shelf. She drops it in the bin and shuts the fridge. No phone, no words.
-
 ### S5 · 周日·早午餐 · Sunday, Brunch　｜44–56s
 
 **节拍 B5 · 未完成的答案：** 她一直想要的事发生了，他没约就来了。但它发生在她不在的那天。最后一条消息观众听不到。
@@ -248,7 +250,15 @@ MAYA (dialogue, off screen): Cake?
 Emma（对白）：当然。
 EMMA (dialogue): Obviously.
 
-**总时长：约 58 秒（s1.2 多 1 秒给拿起手机的动作，s2.2 两句语音按正常语速要 7 秒）。加 1 秒片尾卡为 59 秒。**
+**s5.4** (5s，视频文件 S5.5，结尾全景)
+
+画面：俯拍整张露台圆桌。蜡烛已经吹灭，Maya 切好了蛋糕，正把一块放进 Emma 的盘子。桌上 Emma 的手机亮了，震了一下，她看了一眼；过了一会儿又震一下，她伸手把屏幕按掉，抬头回到朋友们那边。镜头慢慢拉远，最后一秒淡出到片尾卡。没有台词。
+Picture: From above, the whole terrace table. The candle is out; Maya has cut the cake and is sliding a slice onto Emma's plate. Emma's phone on the table lights up and buzzes; she glances at it. A moment later it buzzes again and she reaches over and presses the screen dark, then turns back to her friends. A slow pull-back; the last second fades to the end card. No dialogue.
+
+表演提示：不管震几下，她都不回（Jackie）。最后那条消息观众永远听不到。
+Performance note: however often it buzzes, she does not answer (Jackie). The audience never hears the last message.
+
+**总时长：成片约 85 秒，加 1 秒片尾卡约 86 秒。每个镜头的实际入出点见 `edit-list-v6.md`。**
 
 ---
 
@@ -267,7 +277,7 @@ EMMA (dialogue): Obviously.
 | s5.3b 露台 | 画面就是手机镜头里看到的，手机本身不入画 |
 | s5.3c 露台 | 翻过去放下，出画，最后那一震只留在声音里 |
 
-其余五个镜头里完全没有手机：s1.1、s3.1、s3.2、s4.5、s5.2。
+其余五个镜头里完全没有手机：s1.1、s2.3、s3.1、s3.2、s5.2。
 
 ## 制作清单
 
@@ -276,7 +286,7 @@ EMMA (dialogue): Obviously.
 | 场景 | 镜头 | 备注 |
 |---|---|---|
 | 沙发，暖光 | s1.1 | 一组 |
-| 厨房，冷光 | s1.2, s4.5 | 同一个厨房，清晨一次，深夜一次 |
+| 厨房，冷光 | s1.2, s2.3 | 同一个厨房，清晨一次，深夜一次 |
 | 厨房，暖光 | s3.2 | 同一个厨房 |
 | 浴室 | s2.1 | 新场景，替换了原来的床 |
 | 公交车 | s2.2 | 一组 |
@@ -285,7 +295,7 @@ EMMA (dialogue): Obviously.
 | 咖啡馆露台 | s5.1, s5.3a, s5.3b, s5.3c | 俯拍全景、她的近景、她手机里的画面。s5.3c 复用 s5.3a 的分镜图 |
 | 门口的 Theo | s5.2 | 自拍角度，他直接对镜头说话 |
 
-**需要保持一致的道具：** 蓝盖子的饭盒，s1.2 放进去，s4.5 从同一个位置拿出来。
+**需要保持一致的道具：** 蓝盖子的饭盒，s1.2 放进去，s2.3 从同一个位置拿出来。
 
 **需要新做的角色：** Maya，出现在第四场和第五场。
 

@@ -9,6 +9,41 @@
   "clips/02_S1.2.mp4",
   "clips/03_S2.1.mp4",
   "clips/04_S2.2.mp4",
+  "clips/11_S4.5.mp4",
+  "clips/05_S3.1.mp4",
+  "clips/06_S3.2.mp4",
+  "clips/07_S4.1.mp4",
+  "clips/08_S4.2b.mp4",
+  "clips/09_S4.2a.mp4",
+  "clips/10_S4.3-4.4.mp4",
+  "clips/12_S5.1.mp4",
+  "clips/13_S5.2.mp4",
+  "clips/14_S5.3a.mp4",
+  "clips/15_S5.3b.mp4",
+  "clips/16_S5.4.mp4",
+  "clips/17_S5.5.mp4"
+ ],
+ "labels": [
+  {
+   "text": "Another Sunday",
+   "clip": 6
+  }
+ ],
+ "dissolve_into": [],
+ "pop_fix": "auto",
+ "end_card_seconds": 1.0,
+ "cover": {
+  "art": "covers/B_kitchen.webp",
+  "zoom": 1.0,
+  "x": 0,
+  "y": -280,
+  "top_scrim": 0.25
+ },
+ "old_clips": [
+  "clips/01_S1.1.mp4",
+  "clips/02_S1.2.mp4",
+  "clips/03_S2.1.mp4",
+  "clips/04_S2.2.mp4",
   "clips/05_S3.1.mp4",
   "clips/06_S3.2.mp4",
   "clips/07_S4.1.mp4",
@@ -22,21 +57,5 @@
   "clips/15_S5.3b.mp4",
   "clips/16_S5.4.mp4",
   "clips/17_S5.5.mp4"
- ],
- "labels": [
-  {
-   "text": "Another Sunday",
-   "clip": 5
-  }
- ],
- "dissolve_into": [],
- "pop_fix": "auto",
- "end_card_seconds": 1.0,
- "cover": {
-  "art": "covers/B_kitchen.webp",
-  "zoom": 1.0,
-  "x": 0,
-  "y": -280,
-  "top_scrim": 0.25
- }
+ ]
 }
