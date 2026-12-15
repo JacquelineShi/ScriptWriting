@@ -35,7 +35,8 @@ PART3 = [
   clip("S5.2", 0, 90, af=PHONE_SPEAKER, bed=("S5.1", 3.0, 4.04, -12)),  # 0.000-3.750  "Surprise. I'm making the sauce." then his waiting grin; the party carries on under it
   clip("S5.3a", 0, 97),                # 0.000-4.042  she watches the video, the smile wavers, looks up at 2.0, raises the phone at 3.25
   clip("S5.3b", 0, 97),                # 0.000-4.042  the photo: three friends pose, laugh at 2.5, the view dips to the table at 3.5
-  clip("S5.4", 0, 121),                # 0.000-5.042  send, phone down, the buzz off screen, "Cake?" 2.7, "Obviously." 3.7, she smiles at her friends (script s5.3c)
+  clip("S5.4", 0, 121),                # 0.000-5.042  send, phone down, a buzz off screen (1.0-1.8), "Cake?" 2.7, "Obviously." 3.7, she smiles at her friends (script s5.3c)
+  clip("S5.5", 0, 121, vf="fade=t=out:st=4.042:d=1.0", af="afade=t=out:st=4.042:d=1.0"),  # 0.000-5.042  Maya serves the cake, the phone lights and buzzes (1.0), she presses it dark (3.4) as it buzzes again (3.1); all buzzes kept (Jackie: however often it buzzes, she does not answer); last second fades out
 ]
 PARTS = {"part1": PART1, "part2": PART2, "part3": PART3, "full": PART1 + PART2 + PART3}
 cuts = PARTS[sys.argv[1]]; out = sys.argv[2]
