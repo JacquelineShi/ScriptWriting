@@ -5,6 +5,7 @@ import subprocess, json, sys
 FPS = 24
 COLORMATCH_S43 = "curves=r='0.000/0.000 0.075/0.078 0.118/0.110 0.145/0.125 0.173/0.137 0.200/0.161 0.227/0.184 0.247/0.208 0.282/0.231 0.310/0.255 0.337/0.290 0.369/0.322 0.404/0.353 0.443/0.396 0.498/0.439 0.565/0.490 0.635/0.576 0.714/0.655 0.812/0.757 0.871/0.867 1.000/1.000':g='0.000/0.000 0.051/0.059 0.078/0.075 0.106/0.094 0.125/0.106 0.145/0.122 0.165/0.137 0.200/0.165 0.231/0.188 0.263/0.212 0.298/0.235 0.341/0.267 0.384/0.314 0.412/0.349 0.443/0.384 0.486/0.420 0.522/0.463 0.565/0.498 0.624/0.553 0.706/0.651 0.984/0.976 1.000/0.992':b='0.000/0.000 0.051/0.059 0.071/0.071 0.090/0.078 0.106/0.094 0.129/0.110 0.165/0.129 0.208/0.157 0.247/0.192 0.286/0.227 0.318/0.259 0.349/0.286 0.376/0.314 0.404/0.337 0.439/0.365 0.471/0.396 0.498/0.427 0.537/0.467 0.576/0.514 0.651/0.580 1.000/0.933',eq=saturation=0.98"   # S4.3-4.4 histogram-matched to S4.1 per channel, saturation equalised
 # (clip, in_frame, out_frame, room_tone, video_filter)
+CROP_S42A = "crop=520:924:200:220,scale=720:1280:flags=lanczos"   # push in on Maya; Emma's mis-drawn phone and hand at the left edge go out of frame
 PART1 = [
   ("S1.1", 0, 94, False, None),     # 0.000-3.917  "I love Sundays", eyes close at 1.75, rests on him
   ("S1.2", 0, 120, False, None),    # 0.000-5.000  voice message, door thud at 4.70, hold on the door
@@ -15,7 +16,7 @@ PART1 = [
 PART2 = [
   ("S3.2", 0, 144, False, None),    # 0.000-6.000  she blows on the spoon, he tastes, "Bold", chin on her shoulder
   ("S4.1", 0, 120, False, None),    # 0.000-5.000  Maya's terms, "One sec", phone up to her chin, Maya looks down
-  ("S4.2a", 0, 84, False, None),    # 0.000-3.500  Maya says the line (0.6-2.3), then a 1.2 s hold
+  ("S4.2a", 0, 84, False, CROP_S42A),    # 0.000-3.500  Maya says the line (0.6-2.3), then a 1.2 s hold
   ("S4.2b", 0, 96, False, None),    # 0.000-4.000  Emma frozen 1.4 s, says it quieter, eyes drop to the phone
   ("S4.3-4.4", 0, 238, False, COLORMATCH_S43),  # 0.000-9.917  phone down, voice message, flip, "I'm in", clink at 9.35
 ]
