@@ -31,6 +31,7 @@ def load_episode(path):
     ep.setdefault("dissolve_into", [])
     ep.setdefault("pop_fix", "auto")
     ep.setdefault("end_card_seconds", 1.0)
+    ep.setdefault("cover_first_frame", False)
     return ep
 
 
@@ -361,6 +362,11 @@ def cmd_render(a):
                     "fade=t=in:st=%.4f:d=0.25:alpha=1,fade=t=out:st=%.4f:d=0.45:alpha=1" % (st, st + dur - 0.45),
                     "between(t,%.4f,%.4f)" % (st, st + dur))
         add(os.path.join(ov, "endcard.png"), "fade=t=in:st=%.4f:d=0.2:alpha=1" % end, "gte(t,%.4f)" % end)
+        if ep.get("cover_first_frame"):          # the cover as frame 0 only: platforms take it as the thumbnail, viewers never see it
+            cov = os.path.join(outd, tag(ep) + "_cover.png")
+            if not os.path.exists(cov):
+                sys.exit("cover_first_frame needs the cover image - run: node scripts/render.js cover ... first")
+            add(cov, "scale=%d:%d:flags=lanczos" % (W, H), "lt(n,1)", loop=False)
         g.append("[%d:a]apad=pad_dur=%g[aout]" % (len(infos), ep["end_card_seconds"] + 0.2))
         sh(["ffmpeg", "-v", "error", "-y"] + inp + ["-filter_complex", ";".join(g), "-map", "[%s]" % cur, "-map", "[aout]",
             "-frames:v", str(tl["end_frame"] + tl["end_card_frames"]), "-t", "%g" % total, "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-pix_fmt", "yuv420p", "-r", "%g" % fps,

@@ -26,7 +26,9 @@ These were decided with the user; keep them unless she changes them.
 - **Subtitles.** White Satoshi with a dark edge, low in the frame. Plain white text disappears on white tablecloths and bedsheets, so the edge stays. A character's inner voice is set in italics, so someone watching muted can tell a thought from a spoken line.
 - **On-screen text is optional.** Months ("March", "Late April"), places, "Three weeks later": white Playfair Display at the top of the frame, about 2.4 s, only when the script calls for it. The default is none.
 - **End card.** 1 second, after the last shot, silent.
-- **Cover.** Uses the same layout as every episode's cover, with a character's face and a clear expression: the user found that a thumbnail of only graphics and letters does not make people tap. The cover is never placed at the start of the video. It is uploaded as the thumbnail (in Metricool or the app), so playback starts on Scene 1.
+- **Cover.** Uses the same layout as every episode's cover, with a character's face and a clear expression: the user found that a thumbnail of only graphics and letters does not make people tap. The cover is never shown at the start of the video: playback starts on Scene 1. It reaches the profile grid in one of two ways:
+  - uploaded as a custom thumbnail where the platform allows it (Instagram does; TikTok's custom image needs a Business account), or
+  - `"cover_first_frame": true` in `episode.json`: `render` puts the cover on frame 0 only (one frame, about 40 ms). Platforms that default to the first frame as the thumbnail then show the cover in the grid, and a viewer scrolling sees nothing but a flicker too short to read. The user chose this on EP03 (2026-12-15) because adding the cover in CapCut/剪映 makes it blurry; this keeps it at full quality. Set the cover frame in the app to 0:00 if the app asks.
 - **Style.** Never describe or change the art style; the clips are the style.
 
 ## Before you start
@@ -54,9 +56,12 @@ Write `episode.json` next to the work folder. Clip paths may be absolute or rela
   "dissolve_into": [],
   "pop_fix": "auto",
   "end_card_seconds": 1.0,
+  "cover_first_frame": true,
   "cover": {"art": "cover_art.png", "zoom": 1.2, "x": -196, "y": -400, "top_scrim": 0.45}
 }
 ```
+
+- `cover_first_frame`: put the cover on frame 0 of both finished videos (see "Cover" above). It needs the cover rendered first (step 4).
 
 - `labels`: leave empty unless the script has on-screen text. `"clip": N` shows it when clip N starts; use `"at": seconds` for any other moment, and `"seconds"` to change how long it stays.
 - `dissolve_into`: clip numbers that should dissolve in (about 0.25 s) instead of cutting; see step 1.
@@ -161,6 +166,7 @@ Send the five files from `work/out/`. Then mention, briefly:
 ## When something goes wrong
 
 - **Clips of different sizes or frame rates.** `probe` warns; `render` scales everything to the first clip.
+- **Delivering 1080x1920 from 720x1280 clips.** Upscale every clip first (`ffmpeg -i in.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 14 -preset slow -c:a copy out.mp4`) and point `episode.json` at the upscaled files. The overlays, the end card and the cover frame then render at 1080 and stay sharp; upscaling the finished 720 video instead would soften the text.
 - **A pop the script missed, or one it should leave alone** (a deliberate sound right at the end, like a message tone): set `pop_fix` to the list of clip numbers that need it.
 - **`faster-whisper` fails with an error about `metadata_errors`.** The script already decodes the audio with ffmpeg to avoid this; if a newer version fails another way, decode to a float array the same way and pass the array.
 - **Layout adjustments.** Sizes, colours and positions of every element are in `references/layout.md`, with the reasons behind them.
