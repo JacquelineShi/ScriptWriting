@@ -1,6 +1,8 @@
 # EP. 03 · 周日男友 / The Sunday Boyfriend
 
-Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 5 场 · 14 个镜头
+Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 5 场 · 15 个镜头
+
+修订 2026-12-15（Jackie）：s1.1 台词落在第一秒，手部动作改为握手；s4.2 拆成 s4.2a 和 s4.2b；时长不压，s3.1 保留。
 
 **V6 的原则：**
 
@@ -23,7 +25,7 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 **脉络：**
 
-1. **周日 / 周一**：沙发上他摩挲着她的脚踝，说"我最喜欢周日了"。切到周一早上，她一边把一盒剩菜放进冰箱，一边给他留语音。
+1. **周日 / 周一**：沙发上她靠在他肩上，他摩挲着她的手背，说"我最喜欢周日了"。切到周一早上，她一边把一盒剩菜放进冰箱，一边给他留语音。
 2. **其余六天**：深夜她在刷牙，洗手台上的手机响起他两秒钟的回复。雨天的公交车上，她录了一长段，取消，重录成一句"这周怎么样？"
 3. **又一个周日**：市集上选香草，厨房里他从背后搂着她试味道，说"下周日酱我来做"。
 4. **周五**：酒吧里，Maya 当面约她周日。Emma 刚举起手机，Maya 就替她说出了那句"这周日见吗"。Theo 的语音在两人之间响起。Emma 把手机扣下："我去。"回到家，她把冰箱里那盒没人动过的剩菜扔了。
@@ -51,16 +53,19 @@ Love & Other Uncertainties · Script V6 · 约 57 秒（含 1 秒片尾卡）· 
 
 ### S1 · 周日 / 周一 · Sunday / Monday　｜0–5.5s
 
-**节拍 B1 · 异常事件：** 同一个手部构图，周日是他的手在她身上，周一是她的手在替他留东西。
-**Beat B1 · Anomaly:** the same hand framing twice. On Sunday his hand is on her; on Monday her hand is saving something for him.
+**节拍 B1 · 异常事件：** 同一个手部构图，周日是他的手握着她的手，周一是她的手在替他留东西。
+**Beat B1 · Anomaly:** the same hand framing twice. On Sunday his hand is holding hers; on Monday her hand is saving something for him.
 
 **s1.1** (2.5s)
 
-画面：周日傍晚，暖光，沙发。她的脚搭在 Theo 腿上，他的拇指无意识地摩挲她的脚踝。镜头上移到两人的侧脸，她闭着眼在笑。
-Picture: Sunday dusk, warm light, the couch. Emma's feet across Theo's lap, his thumb moving absently over her ankle. Tilt up to their profiles; her eyes are closed, she's smiling.
+画面：周日傍晚，暖光，沙发。她靠在 Theo 肩上，闭着眼在笑，她的手放在他手里，他的拇指无意识地摩挲她的手背。台词在第一秒就出来，然后镜头才从两人的手上移到侧脸。
+Picture: Sunday dusk, warm light, the couch. Emma leans on Theo's shoulder, eyes closed, smiling; her hand rests in his, his thumb moving absently over the back of it. The line lands in the first second; only then does the camera tilt up from their hands to their profiles.
 
-Theo（对白，低声）：我最喜欢周日了。
-THEO (dialogue, murmured): I love Sundays.
+Theo（对白，低声，第一秒）：我最喜欢周日了。
+THEO (dialogue, murmured, in the first second): I love Sundays.
+
+剪辑提示：s1.2 的语音前半句可以提前压进 s1.1 的尾巴，让反差在 3 秒内落地。
+Editing note: the first half of the s1.2 voice message can start over the tail of s1.1, so the contrast lands inside 3 seconds.
 
 **s1.2** (3s)
 
@@ -126,13 +131,13 @@ EMMA (dialogue): Bold.
 **节拍 B4 · 即时目标、致命规则、信息反转、选择**
 - 即时目标：Maya 就坐在对面等答案，Emma 要现在从 Theo 那里拿到一句准话。
 - 致命规则：Maya 不接受"到时候告诉你"。答应她，这个周日就不再留给他。
-- 信息反转（s4.2）：Maya 一字不差地替她说出了那句话。这句话她问过太多次，连朋友都会背了。
+- 信息反转（s4.2a）：Maya 一字不差地替她说出了那句话。这句话她问过太多次，连朋友都会背了。
 - 选择（s4.4）：整集只做一次决定，是当着一个人的面说的。
 
 **Beat B4 · Goal, rule, reversal, decision**
 - Goal: Maya is sitting right there waiting, so Emma needs a straight answer from Theo now.
 - Rule: Maya won't take "I'll let you know". Saying yes to her means this Sunday is no longer held for him.
-- Reversal (s4.2): Maya says Emma's line for her, word for word. Emma has asked it so many times her friend knows it by heart.
+- Reversal (s4.2a): Maya says Emma's line for her, word for word. Emma has asked it so many times her friend knows it by heart.
 - Decision (s4.4): the only decision in the episode, said to someone's face.
 
 **s4.1** (4s)
@@ -146,13 +151,18 @@ MAYA (dialogue): My birthday. Sunday at eleven. And don't say you'll let me know
 Emma（对白）：等我一下。
 EMMA (dialogue): One sec.
 
-**s4.2** (5s)
+**s4.2a** (2s)
 
-画面：双人镜头。Emma 把手机举向嘴边，还没开口。Maya 看着自己的酒杯，头也不抬，用 Emma 的语气把那句话先说了出来。Emma 僵住，手机停在半空。然后她还是说了，声音比平时小，松手发送。
-Picture: Two-shot. Emma lifts the phone toward her mouth; before she can speak, Maya, eyes on her own glass, not looking up, says the line first in Emma's exact cadence. Emma freezes, phone in mid-air. Then she says it anyway, smaller than usual, and releases to send.
+画面：Maya 的单人镜头。她看着自己的酒杯，头也不抬，用 Emma 的语气把那句话先说了出来，嘴角微微一翘。画面边缘能看到 Emma 举起手机的手。
+Picture: Single on Maya. Eyes on her own glass, not looking up, she says the line first in Emma's exact cadence, the corner of her mouth lifting. Emma's hand lifting the phone is visible at the edge of frame.
 
 Maya（对白，平平地，学她）：嘿。这周日见吗？
 MAYA (dialogue, flat, doing her voice): Hey. Are we doing Sunday?
+
+**s4.2b** (3s)
+
+画面：Emma 的反应镜头。手机停在嘴边半空，她僵住，脸上的笑收了一点。然后她还是说了，声音比平时小，松手发送，把手机放低。
+Picture: Emma's reaction. The phone stops in mid-air by her mouth; she freezes, her smile dropping a little. Then she says it anyway, smaller than usual, releases to send and lowers the phone.
 
 Emma（语音，声音变小）：嘿。这周日见吗？
 EMMA (voice message, quieter): Hey. Are we doing Sunday?
@@ -228,7 +238,7 @@ Performance note: she still likes him. The pull she feels at the video has to be
 | s1.2 周一厨房 | 在远处台面上，她在放饭盒 |
 | s2.1 浴室 | 在洗手台边，她在刷牙 |
 | s4.1 酒吧 | 躺在桌上，她的手刚伸过去，重点是 Maya 在提条件 |
-| s4.2 酒吧 | 她举起来一下，重点是 Maya 抢先说出那句话 |
+| s4.2a / s4.2b 酒吧 | 她举起来一下，重点是 Maya 抢先说出那句话，然后是她的反应 |
 | s4.3 酒吧 | 躺在两只酒杯中间，重点是两个人在听 |
 | s4.4 酒吧 | 被翻过去扣下，是一个决定的动作 |
 | s5.1, s5.3 露台 | 拿起、拍照、扣下，重点是那桌人 |
@@ -237,7 +247,7 @@ Performance note: she still likes him. The pull she feels at the video has to be
 
 ## 制作清单
 
-**14 个镜头，9 组画面，全部不含文字：**
+**15 个镜头，9 组画面，全部不含文字：**
 
 | 场景 | 镜头 | 备注 |
 |---|---|---|
@@ -247,7 +257,7 @@ Performance note: she still likes him. The pull she feels at the video has to be
 | 浴室 | s2.1 | 新场景，替换了原来的床 |
 | 公交车 | s2.2 | 一组 |
 | 市集 | s3.1 | 一组 |
-| 酒吧 | s4.1, s4.2, s4.3, s4.4 | 新场景，同一张桌子的四个镜头 |
+| 酒吧 | s4.1, s4.2a, s4.2b, s4.3, s4.4 | 新场景，同一张桌子的五个镜头 |
 | 咖啡馆露台 | s5.1, s5.3 | 中景和全景 |
 | 门口的 Theo | s5.2 | 自拍角度，他直接对镜头说话 |
 
@@ -259,9 +269,9 @@ Performance note: she still likes him. The pull she feels at the video has to be
 
 ## 剧本医生：还需要注意的地方
 
-- **s4.2 是全片的反转，也是最难生成的镜头。** Maya 先说，Emma 僵住，Emma 再说，一个镜头里有两句台词和一个停顿。如果一次生成不稳，可以拆成两个镜头：Maya 说话的单人镜头，然后切 Emma 的反应和她那句。
-- **s4.2 里 Maya 的语气决定这场戏的温度。** 她是在逗朋友，不是在讽刺。念得太尖，她就成了审判者。
+- **s4.2 是全片的反转，已拆成两镜（Jackie，2026-12-15）。** s4.2a 是 Maya 说话的单人镜头，s4.2b 是 Emma 的反应和她那句。接点在 Maya 话音落下、Emma 僵住的那一瞬。
+- **s4.2a 里 Maya 的语气决定这场戏的温度。** 她是在逗朋友，不是在讽刺。念得太尖，她就成了审判者。
 - **s4.1 和 s4.3 之间的巧合不要强调。** Maya 说"别跟我说到时候告诉你"，几秒后 Theo 说了同样的话。Maya 只抬一下眉毛，让观众自己接上。
 - **s2.1 的配音。** "Ha, nice. Thank you." 念冷了他就成了反派，念太热了观众感觉不到落差。要的是真心但随手。
 - **s5.3 她用照片回复，没有说话。** 这个动作必须清楚：举起手机、对准桌子、朋友挥手、放下。如果成片里看不懂她是在回复他，退路是让她小声说一句"我在 Maya 的生日早午餐"再拍。
-- **时长。** 现在 57 秒，离 60 秒上限有 3 秒余量。朗读计时如果超了，先砍 s3.1 的市集，把选香草的对话挪进厨房，能省 4 秒。
+- **时长。** 现在 57 秒，离 60 秒上限有 3 秒余量。Jackie 决定不压时长（2026-12-15）。s3.1 的市集保留，它是 s5.2 袋口那把香草的来处。

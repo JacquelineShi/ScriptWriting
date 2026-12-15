@@ -1,6 +1,6 @@
 # EP. 03 · 周日男友 / The Sunday Boyfriend · V6 分镜 Prompt（TapNow 用）
 
-来源：Jackie 的 Script V6（`episodes/ep03/script-v6.md`）。14 个镜头，约 57 秒含片尾卡。
+来源：Jackie 的 Script V6（`episodes/ep03/script-v6.md`，2026-12-15 修订版）。15 个镜头，约 57 秒含片尾卡。
 每个镜头：先中文说明，再 Image prompt（生成静帧），再 Motion prompt（图生视频）。配音台词附在后面供参考，不进画面。
 
 ## 粘贴用的公共前缀
@@ -24,17 +24,18 @@ character design sheet, Maya, Emma's closest friend, early thirties, New York, w
 
 ## S1 · 周日 / 周一　0–5.5s
 
-**s1.1**（2.5s）周日傍晚的沙发，她的脚搭在他腿上，他的拇指摩挲着她的脚踝，镜头上移到两人的侧脸。
+**s1.1**（2.5s）周日傍晚的沙发，她靠在他肩上闭着眼笑，她的手放在他手里，他的拇指摩挲她的手背。台词第一秒就出来，然后镜头才从手上移到侧脸。
 
 Image:
 ```
-hand-painted gouache animation still, vintage editorial illustration meets European indie 2D animation, soft painted shapes without ink outlines, subtle paper texture, refined palette, cinematic light, 9:16 vertical, characters per approved designs. Sunday dusk, warm amber light in a small living room. Emma's bare feet rest across Theo's lap on the couch, his hand loosely around her ankle. Hands and ankle in the foreground, their faces behind: Emma's eyes closed, a faint smile; Theo looking at her. Low angle from the end of the couch, intimate and still.
+hand-painted gouache animation still, vintage editorial illustration meets European indie 2D animation, soft painted shapes without ink outlines, subtle paper texture, refined palette, cinematic light, 9:16 vertical, characters per approved designs. Sunday dusk, warm amber light in a small living room. Emma leans against Theo's shoulder on the couch, eyes closed, a faint smile. Her hand rests in his on his knee, his thumb on the back of her hand. Their joined hands in the foreground, their faces soft behind. Intimate and still.
 ```
 Motion:
 ```
-His thumb moves slowly over her ankle. Camera tilts up from the hands to their profiles. He murmurs a few words; she smiles wider without opening her eyes.
+He murmurs a few words right away; she smiles wider without opening her eyes. His thumb moves slowly over the back of her hand. Then the camera tilts up from their hands to their profiles.
 ```
-配音：Theo（低声）：我最喜欢周日了。 / THEO (murmured): I love Sundays.
+配音：Theo（低声，第一秒）：我最喜欢周日了。 / THEO (murmured, in the first second): I love Sundays.
+剪辑：s1.2 的语音前半句可以提前压进这个镜头的尾巴。
 
 **s1.2**（3s）周一清晨的厨房，冷光，她穿着上班的衣服，把一个蓝盖子饭盒推进冰箱上层，边放边留语音，手机在远处台面上。
 
@@ -122,25 +123,28 @@ Maya talks and taps the table to make her point. Emma laughs, says a word, and p
 配音：Maya：我生日。周日十一点。别跟我说"到时候告诉你"。 / MAYA: My birthday. Sunday at eleven. And don't say you'll let me know.
 配音：Emma：等我一下。 / EMMA: One sec.
 
-**s4.2**（5s）双人镜头。Emma 把手机举向嘴边，Maya 看着酒杯头也不抬，先用 Emma 的语气把那句话说了。Emma 僵住，然后还是说了，声音变小。如果一次生成不稳，拆成 a Maya 单人、b Emma 反应加她那句。
+**s4.2a**（2s）Maya 的单人镜头。她看着自己的酒杯头也不抬，用 Emma 的语气把那句话先说了，嘴角微微一翘。画面边缘是 Emma 举起手机的手。
 
 Image:
 ```
-hand-painted gouache animation still, vintage editorial illustration meets European indie 2D animation, soft painted shapes without ink outlines, subtle paper texture, refined palette, cinematic light, 9:16 vertical, characters per approved designs. Same wine bar table, same warm light. Emma holds her phone up near her mouth, about to record, lips parted. Maya looks down into her own glass, not at Emma, mid-sentence with a flat, teasing expression. Balanced two-shot, both faces clear.
+hand-painted gouache animation still, vintage editorial illustration meets European indie 2D animation, soft painted shapes without ink outlines, subtle paper texture, refined palette, cinematic light, 9:16 vertical, characters per approved designs. Same wine bar table, same warm light. Close single on Maya, eyes down on her own glass of red wine, mid-sentence, flat teasing expression, the corner of her mouth lifting. At the edge of frame, Emma's hand lifting a phone, out of focus.
 ```
 Motion:
 ```
-Maya speaks first without looking up, flat and teasing. Emma freezes, phone held in mid-air, her face falling a little. Then she speaks into the phone anyway, quieter, and lowers it. Static camera.
-```
-Motion (a, Maya alone):
-```
-Close on Maya: she speaks without looking up from her glass, flat and teasing, the corner of her mouth lifting. Static.
-```
-Motion (b, Emma alone):
-```
-Close on Emma: she freezes with the phone near her mouth, her face falls a little, then she speaks into it anyway, quieter, and lowers the phone. Static.
+Maya speaks without looking up from her glass, flat and teasing, the corner of her mouth lifting. Static camera.
 ```
 配音：Maya（平平地，学她）：嘿。这周日见吗？ / MAYA (flat, doing her voice): Hey. Are we doing Sunday?
+
+**s4.2b**（3s）Emma 的反应镜头。手机停在嘴边半空，她僵住，笑收了一点，然后还是说了，声音变小，发送，放低手机。
+
+Image:
+```
+hand-painted gouache animation still, vintage editorial illustration meets European indie 2D animation, soft painted shapes without ink outlines, subtle paper texture, refined palette, cinematic light, 9:16 vertical, characters per approved designs. Same wine bar table, same warm light. Close single on Emma, phone held up near her mouth, frozen mid-motion, her smile faltering, eyes on Maya just out of frame. Maya's shoulder soft at the edge of frame.
+```
+Motion:
+```
+She stays frozen for a beat, the phone in mid-air, her face falling a little. Then she speaks into the phone anyway, quieter, releases, and lowers it. Static camera.
+```
 配音：Emma（语音，声音变小）：嘿。这周日见吗？ / EMMA (voice message, quieter): Hey. Are we doing Sunday?
 
 **s4.3**（5s）手机放在两只酒杯中间亮了，Emma 点了一下，他的声音在桌上响起，两人都听着。Maya 抬了一下眉毛，什么也没说，慢慢喝了一口。
@@ -232,7 +236,7 @@ Slow pull back to take in the whole table. The face-down phone buzzes once and a
 
 - 同一个厨房出现三次：s1.2 清晨冷光，s3.2 傍晚暖光，s4.5 只有冰箱光。先出 s3.2，再用它当另外两个的参考图。
 - 蓝盖子饭盒：s1.2 放进上层，s4.5 从同一位置拿出。两张图里盒子的颜色和位置要对上。
-- 酒吧四个镜头（s4.1 到 s4.4）同一张桌子、同一盏灯，先出 s4.1 定场，其余三张用它做参考。
+- 酒吧五个镜头（s4.1 到 s4.4）同一张桌子、同一盏灯，先出 s4.1 定场，其余四张用它做参考。
 - 露台两个镜头（s5.1、s5.3b）同一张桌子。
 - 市集的香草和 s5.2 袋口露出的香草是同一种，颜色形状一致。
 - 所有手机屏幕空白发光，画面里不出现任何文字。
