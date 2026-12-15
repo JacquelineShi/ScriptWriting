@@ -26,7 +26,7 @@
 | 接点 | 画面怎么接 | 声音怎么接 |
 |---|---|---|
 | 开场 → S1.1 | 冷开场，不淡入。第一帧就是对视，台词第一秒出来。 | 无前奏，直接是他的声音。 |
-| S1.1 → S1.2 | 手势接手势：他的手在她肩上轻轻一握，切到她的指尖把饭盒推到位。金色暖光切冷蓝晨光。 | “Happy Monday.” 提前 1 秒压在沙发镜头的尾巴上，反差在 3 秒内落地。 |
+| S1.1 → S1.2 | 手势接手势：他的手在她肩上轻轻一握，切到她的指尖把饭盒推到位。金色暖光切冷蓝晨光。 | 不做声音提前。S1.1 只有 2.5 秒，“Happy Monday.” 在第 2.5 秒就响了，反差已经在 3 秒内。 |
 | S1.2 → S2.1 | 冰箱门从右边关上，奶白门板扫满画面，等于一次画面内的划像。切到浴室暖白灯下的镜子。 | 关门的闷响落在切点上，然后只剩刷牙声。 |
 | S2.1 → S2.2 | 手机的光灭掉是出点。镜子里的她切到车窗上的她，这一场两个镜头里她都对着自己的倒影。 | 浴室的安静直接切进雨声和引擎声。这里不做声音提前，那一秒安静要留着。 |
 | S2.2 → S3.1 | 光接光：她看向玻璃上的倒影，窗里那团橙色的路灯光晕涨开、扫过，画面提亮，切进阳光下的市集。 | 雨声骤停，市集的人声第一帧就是满音量。 |
@@ -77,14 +77,14 @@ Sound: Theo's murmured line (warm, easy baritone, natural American English, clos
 
 ### S1.2 · 上层的蓝盖饭盒　｜0:02.5–0:05.5
 
-周一清晨的冷光。只拍她的手把蓝盖饭盒推到位，语音是画外音。冰箱门关上，奶白门板扫满画面。
+周一清晨的冷光。只拍她的手把蓝盖饭盒推到位，语音是画外音，她边说边关上冰箱门，奶白门板慢慢扫满画面。
 
-剪辑：声音从头用，画面用 0:01 到 0:04：把这条的音轨往前拖 1 秒，压在 S1.1 的尾巴上。切点落在关门声上。
+剪辑：成片用前 3 秒，切在关门的闷响上。不用把声音提前：S1.1 只有 2.5 秒，“Happy Monday.” 在第 2.5 秒就响了。
 
 ```
 S1.2 · Emma's Kitchen, Monday Morning · 0:02.5–0:05.5
 
-Length: 5 s (final cut uses 3 s of picture, 0:01 to 0:04) · Format: vertical 9:16
+Length: 5 s (final cut uses the first 3 s) · Format: vertical 9:16
 Storyboard frame: [插入 S1.2 分镜图] (first frame)
 References: Emma [插入 Emma 角色图]
 
@@ -93,14 +93,14 @@ Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft waterco
 
 Setting held throughout: the fridge in Emma's kitchen on a Monday morning, cool pale daylight. Close on a cream retro fridge: the freezer door on top is closed, the lower door stands open along the right edge of the frame, and the inside is lit cold white. A clear glass food box with a blue lid, spaghetti in red sauce inside, sits alone on the upper shelf. Emma's hand reaches in from the lower left in a light-blue shirt sleeve, index finger touching the near corner of the box. Back left, out of focus: a wooden counter, white tiles and her phone propped upright on the counter.
 
-Transition in: no fade. The clip opens on action: her fingertip is already nudging the box into place.
+Transition in: no fade. The clip opens on action: her fingertip is already nudging the box into place, and she is already talking.
 
 [0:00–0:01] Close-up, static. Her fingertip nudges the box a little further back on the shelf and squares it. Off screen, Emma speaks toward the phone while she does it, bright and brisk, half her mind elsewhere: "Happy Monday."
-[0:01–0:03] Her hand opens and rests flat on the blue lid for a moment, one light pat, as she keeps talking: "You forgot your leftovers, so I'm saving you a box." Her hand withdraws and leaves the frame on the left.
-[0:03–0:04] Transition out: the cream fridge door swings shut from the right and sweeps across the frame until its flat cream surface fills it. It seals with a soft thud.
-[0:04–0:05] Hold on the closed cream door. Off screen, a bag is picked up and quick footsteps walk away.
+[0:01–0:02] Her hand opens and rests flat on the blue lid, one light pat, as she keeps talking without a pause: "You forgot your leftovers,"
+[0:02–0:03] Transition out: "so I'm saving you a box." Her hand slides back out of the frame on the left and, in the same easy motion, the cream fridge door swings shut from the right, sweeping unhurried across the frame until its flat cream surface fills it. It seals with a soft thud on her last word.
+[0:03–0:05] Hold on the closed cream door. Off screen, a bag is picked up and quick footsteps walk away.
 
-Sound: Emma's off-screen voice (warm, mid-low, natural American English), fridge hum, the glass box sliding on the shelf, the door thud, footsteps leaving. No music, no narration. The phone on the counter stays dark and out of focus.
+Sound: Emma's off-screen voice (warm, mid-low, natural American English, one unbroken sentence over the whole action), fridge hum, the glass box sliding on the shelf, the soft door thud, footsteps leaving. No music, no narration. The phone on the counter stays dark and out of focus.
 ```
 
 ## S2 · 其余六天
@@ -516,7 +516,7 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 ## 实际分镜图和剧本对不上的地方，我是这样处理的
 
 - **S1.1 沙发。** 图是搂肩对视，他摩挲的是她的肩膀。剧本的 s1.1 已同步成这个动作（2026-12-15）。和 S1.2 的呼应是“他的手在她肩上一握，切到她的指尖推饭盒”。
-- **S1.2 冰箱。** 图里她是伸着食指碰饭盒的一角，背景台面上立着手机。动作写成指尖把饭盒推到位，再把手掌放平在盖子上轻轻一拍。
+- **S1.2 冰箱。** 图里她是伸着食指碰饭盒的一角，背景台面上立着手机。动作写成指尖把饭盒推到位，手掌在盖子上轻轻一拍，最后半句话是边说边关门。整条动作压在前 3 秒，和其他条一样“用前 N 秒”，不再有声音提前的剪法。
 - **S2.1 浴室。** 图里手机一开始就亮着，开头是“手机刚亮，她的手停住”。
 - **S2.2 公交车。** 图里车窗上的倒影很大很清楚，还有一团橙色路灯光，出点的光晕就用它。
 - **S3.1 市集。** 图里有三把香草：罗勒在她自己手里，他一手一把，中间那把带叶子，右边才是红绳迷迭香。视频里他第一秒就把中间那把放下出画，只举着红绳那把问她，她再用指尖点它。

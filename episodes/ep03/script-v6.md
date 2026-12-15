@@ -68,13 +68,10 @@ Picture: Sunday dusk, warm light, the couch, a two-shot. Emma leans on Theo's sh
 Theo（对白，低声，第一秒）：我最喜欢周日了。
 THEO (dialogue, murmured, in the first second): I love Sundays.
 
-剪辑提示：s1.2 的语音前半句可以提前压进 s1.1 的尾巴，让反差在 3 秒内落地。
-Editing note: the first half of the s1.2 voice message can start over the tail of s1.1, so the contrast lands inside 3 seconds.
-
 **s1.2** (3s)
 
-画面：手的特写，接上一镜他放在她肩上的那只手。清晨的厨房，冷光，她穿着上班的衣服。她的手把一个蓝盖子的饭盒推进冰箱上层，单独放着。她边放边说话，手机立在远处的台面上，不是画面的重点。关上冰箱门，她拎起包就走。
-Picture: Close on a hand, picking up from his hand on her shoulder in the last shot. Early morning kitchen, cool light; she's dressed for work. Her hand slides a blue-lidded food box onto the top shelf of the fridge, set apart. She talks as she does it; her phone stands on the far counter, not the focus of the shot. She shuts the fridge, grabs her bag and goes.
+画面：手的特写，接上一镜他放在她肩上的那只手。清晨的厨房，冷光，她穿着上班的衣服。她的手把一个蓝盖子的饭盒推进冰箱上层，单独放着。她边放边说话，手机立在远处的台面上，不是画面的重点。最后半句话是边说边关上冰箱门，奶白的门板扫满画面。画外，她拎起包就走。
+Picture: Close on a hand, picking up from his hand on her shoulder in the last shot. Early morning kitchen, cool light; she's dressed for work. Her hand slides a blue-lidded food box onto the top shelf of the fridge, set apart. She talks as she does it; her phone stands on the far counter, not the focus of the shot. She shuts the fridge on her last words and the cream door fills the frame. Off screen, she grabs her bag and goes.
 
 Emma（语音，边忙边说）：周一快乐。你忘了拿剩菜，我给你留了一盒。
 EMMA (voice message, said while busy): Happy Monday. You forgot your leftovers, so I'm saving you a box.
