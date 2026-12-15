@@ -168,12 +168,12 @@ The Sunday Boyfriend | Love & Other Uncertainties Ep. 3
 
 Description:
 ```
-this is what it looks like when he only has time for you on sundays.
+this is what it looks like when you keep your whole week open for one good day with him.
 
-Love & Other Uncertainties is an animated series about modern love, dating and everything in between.
+Love & Other Uncertainties is an animated series about modern love, dating and everything in between, from the team behind Bondary.
 ```
 
 Hashtags:
 ```
-#situationship #datingstories #modernlove #animatedseries #datingadvice
+#situationship #datinginyour30s #datingstories #dating #animatedseries
 ```

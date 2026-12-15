@@ -107,7 +107,8 @@ Change only that target.
 ## Product rules
 
 - Default: no product in the episode. No app on screen, no character mentions it, nothing in
-  the description or hashtags. The story ends on the story.
+  the description or hashtags. The story ends on the story. The one exception is the credit
+  that closes the description, "from the team behind Bondary" (Jackie, 2026-12-15).
 - Only when Jackie asks for an ad version of an episode: add a last scene `s_reveal`
   (`product: true`) in the brief's format (her chat history turns into the Bondary analysis,
   then **The Read**, one calm hedged sentence, then "Stop guessing. Start knowing."), and fill
