@@ -1,18 +1,19 @@
 # EP. 03 · 周日男友 / The Sunday Boyfriend · 图生视频 Prompt（TapNow）
 
 依据：`episodes/ep03/script-v6.md`（2026-12-15 修订版）和你发来的 12 张实际分镜图，每一张都对照过。
-一共 15 条视频，全部用现有的 12 张图，**不需要再出任何分镜图**。
+一共 16 条视频，14 张图：现有的 12 张，加酒吧两张单人补帧 S4.2A、S4.2B（从 S4.1 图生图，prompt 在 `bar-singles-image-prompts.md`）。
 
 | 分镜图 | 用在哪 |
 |---|---|
 | S1.1、S1.2、S2.1、S2.2、S3.1、S3.2、S4.5、S5.1、S5.2、S5.3B | 各一条视频 |
-| S4.1 | 酒吧整场三段。第 1 段用它做首帧，第 2、3 段的首帧是上一段视频的最后一帧 |
+| S4.1 | 酒吧第 1 段用它做首帧；第 2 段的首帧是第 1 段视频的最后一帧 |
+| S4.2A、S4.2B（新） | 各一条：Maya 单人、Emma 单人 |
 | S5.3A | 两条：S5.3A，和结尾的 S5.3C |
 
 ## 怎么用
 
 - 格式照 EP. 02 那条 Scene 1 写：标题、Length、Format、Storyboard frame、References，然后是 Prompt。方括号里的「插入…」换成 TapNow 里对应的图片节点。
-- 分镜图都当**首帧**用。酒吧第 2、3 段的首帧不是分镜图，是上一段视频的最后一帧，导出或截图就行。TapNow 里如果有续写、延长视频的功能，用它也一样。
+- 分镜图都当**首帧**用。酒吧第 2 段的首帧不是分镜图，是第 1 段视频的最后一帧，导出或截图就行。TapNow 里如果有续写、延长视频的功能，用它也一样。
 - 时间码是单条视频内部的时间。每条的最后一段都是 hold，生成时长比成片多 1 到 2 秒，剪的时候有余量。模型没有这个时长档位就选更长的一档，多出来的时间会落在 hold 上。
 - 每条里的 `Transition in` 写的是这条视频第一帧起画面上已经在发生什么，`Transition out` 写的是切走之前画面上最后发生什么。接点怎么剪、声音怎么接，看下面的转场总表。
 - 台词按模型原生配音加口型写。你如果单独配音，在 Sound 那行加一句 `No spoken audio; lips move as written.`，口型时间不变。括号里的音色描述（warm, mid-low 之类）是我按角色写的，你有前两集定下的音色描述就替换掉。
@@ -20,7 +21,7 @@
 
 ## 转场总表
 
-全片 16 个接点（含开场和片尾卡）：酒吧内部两处是无缝续接，其余都是硬切，没有叠化和特效。靠动作接动作、光接光、视线接画面，以及声音提前或拖后来接。
+全片 18 个接点（含开场和片尾卡），都是硬切，没有叠化和特效。靠动作接动作、光接光、视线接画面，以及声音提前或拖后来接。
 
 | 接点 | 画面怎么接 | 声音怎么接 |
 |---|---|---|
@@ -31,9 +32,10 @@
 | S2.2 → S3.1 | 光接光：她看向玻璃上的倒影，窗里那团橙色的路灯光晕涨开、扫过，画面提亮，切进阳光下的市集。 | 雨声骤停，市集的人声第一帧就是满音量。 |
 | S3.1 → S3.2 | 方向相反的动作：迷迭香向下落进纸袋，切到她把木勺向上、向后递到他嘴边，锅里的蒸汽在升。她选的那把香草进了锅。 | 他的笑声拖过切点半秒，叠在酱汁的咕嘟声上。 |
 | S3.2 → S4 第 1 段 | 停在他下巴搁在她肩上、两人不动的笑上，午后的白光切进酒吧的琥珀色吊灯。酒吧开在 Maya 指尖点桌面的那一下。 | 可选：Maya 的 “My birthday.” 提前半秒压在厨房上，紧跟 “Next Sunday”。同一个周日被两个人约了。 |
-| S4 第 1 段 → 第 2 段 | 无缝续接，不是切。接点是 Emma 僵住、手机停在半空的静止姿势，第 2 段的首帧就是第 1 段的最后一帧。 | 不断开。 |
-| S4 第 2 段 → 第 3 段 | 无缝续接。接点是语音放完、手机暗下去、两人都不动的那一刻。 | 不断开。 |
-| S4 第 3 段 → S4.5 | 切在碰杯上。琥珀色的暖光切进深夜的厨房，只有冰箱透出冷白的光。双人镜头切到她一个人的全身远景。 | 碰杯的“叮”拖进厨房半秒，下面是冰箱的嗡嗡声。 |
+| S4 第 1 段 → S4.2a | 动作接动作：Emma 的手机举到下巴前停住，切到 Maya 单人，画面左缘就是那只停住的手机。 | 酒吧底噪连续。 |
+| S4.2a → S4.2b | 切在静止上：Maya 话音落下、嘴角一翘，切到 Emma 僵住的近景。 | Maya 说完留两三帧空白再切，僵住才有分量。 |
+| S4.2b → S4 第 2 段 | 位置接位置：单人里手机在她下巴前、眼睛落向手机，切回双人，手机在同一个位置，她把它放到桌上。 | 发送的轻响接手机放到木桌上的声音。 |
+| S4 第 2 段 → S4.5 | 切在碰杯上。琥珀色的暖光切进深夜的厨房，只有冰箱透出冷白的光。双人镜头切到她一个人的全身远景。 | 碰杯的“叮”拖进厨房半秒，下面是冰箱的嗡嗡声。 |
 | S4.5 → S5.1 | 冰箱门关上，冷光消失，厨房暗成一片蓝。饭盒落进垃圾桶，切点就在那一下。深夜的暗蓝直接切到早晨的太阳，蜡烛正被吹灭。 | 垃圾桶里的那声闷响落在切点上，紧接着是吹蜡烛和掌声。 |
 | S5.1 → S5.2 | 视线接画面：她举着拍蜡烛的手机在手里震了，她把屏幕转向自己低头看，镜头慢慢推向她和手机。下一个画面全屏就是她看到的视频。 | 露台的环境声压低，继续垫在他的视频下面，观众才知道这是她在桌边看的。 |
 | S5.2 → S5.3A | 脸接脸：他笑着等回应，切到她的近景，她正低头看着这段视频，笑是软的。他看镜头，她看手机，视线是对上的。 | 他的声音一停，露台的笑声回到正常音量。 |
@@ -222,16 +224,16 @@ Sound: sauce simmering, the spoon against the pan, their lines (Theo: warm, easy
 
 ## S4 · 周五
 
-### S4 第 1 段 · 生日邀请，台词被抢（剧本 s4.1、s4.2 前半）　｜0:23.5–0:29.5
+### S4 第 1 段 · 生日邀请（剧本 s4.1）　｜0:23.5–0:27.5
 
-酒吧整场是一个不切的双人镜头，分三段接力生成，只用 S4.1 这一张分镜图。这一段：Maya 一条一条提条件，Emma 说“等我一下”举起手机，Maya 看着酒杯先把那句话说了，Emma 僵住。
+双人镜头。Maya 一只手指着 Emma、另一只手点着桌面提条件。Emma 说“等我一下”，把手机举到下巴前。Maya 坐回去，垂眼看自己的酒杯。
 
-剪辑：首帧挂 S4.1 分镜图。整段用完，然后导出最后一帧。结尾 Emma 僵住的姿势是和第 2 段的接点。Maya 学她那一句是逗朋友，不是讽刺。
+剪辑：首帧挂 S4.1 分镜图。成片用前 4 秒，切在手机到下巴前停住的那一刻。整条生成完后导出最后一帧，给第 2 段做首帧。
 
 ```
-S4 part 1 · Wine Bar, Friday Night · 0:23.5–0:29.5
+S4 part 1 · Wine Bar, Friday Night · 0:23.5–0:27.5
 
-Length: 6 s (use the whole clip; part 2 starts from its last frame) · Format: vertical 9:16
+Length: 5 s (final cut uses the first 4 s; part 2 starts from the last frame) · Format: vertical 9:16
 Storyboard frame: [插入 S4.1 分镜图] (first frame)
 References: Emma [插入 Emma 角色图] · Maya [插入 Maya 角色图]
 
@@ -243,70 +245,96 @@ Setting held throughout: a small New York wine bar on a Friday night, a round wo
 Transition in: the clip opens on a beat: Maya's fingertip taps the table on the very first frame.
 
 [0:00–0:03] Static two-shot. Maya lists her terms, quick and dry, her raised finger marking each one in the air while her other fingertip taps the table, eyes locked on Emma: "My birthday. Sunday at eleven. And don't say you'll let me know." Emma laughs without a sound, her fingers closing around the phone.
-[0:03–0:04] Emma, light: "One sec." She lifts the phone off the table and brings it upright in front of her chin, screen toward herself. Maya sits back, drops her hand to the stem of her glass and lowers her eyes to her wine.
-[0:04–0:05.5] Emma draws a breath to speak. Before she can, Maya says it first without looking up from her glass, flat and easy, in a soft imitation of Emma's own cadence: "Hey. Are we doing Sunday?" She is teasing a friend she loves, never mocking. Emma stops dead.
-[0:05.5–0:06] Transition out: both hold still. Emma is frozen with the phone in mid-air, eyes on Maya, her smile slipping. Maya's eyes stay on her glass, the corner of her mouth lifted.
+[0:03–0:04] Emma, light: "One sec." Transition out: she lifts the phone off the table and brings it upright in front of her chin, screen toward herself, and it stops there. Maya sits back, drops her hand to the stem of her glass and lowers her eyes to her wine.
+[0:04–0:05] Hold. Both are still: Emma with the phone at her chin, drawing a breath to speak; Maya looking down at her glass.
 
-Sound: low bar murmur, glasses, fingertip taps on wood, their lines (Maya: bright, dry, quick, then deliberately soft and flat for the imitation; Emma: warm, mid-low). No music, no narration. The phone screen is never visible.
+Sound: low bar murmur, glasses, fingertip taps on wood, their lines (Maya: bright, dry, quick; Emma: warm, mid-low). No music, no narration. The phone screen is never visible.
 ```
 
-### S4 第 2 段 · 她还是问了，他的语音（剧本 s4.2 后半、s4.3）　｜0:29.5–0:37.5
+### S4.2a · 她的台词被抢了 · Maya 单人　｜0:27.5–0:29.5
 
-接着上一段的最后一帧。Emma 僵了一下，还是小声说了那句话，发送，把手机放回桌上。手机震动亮起，Theo 的语音在桌上响。Maya 只抬了一下眉毛，慢慢喝了一口。
+Maya 的单人近景。她看着酒杯头也不抬，用 Emma 的语气先把那句话说了，嘴角微微一翘。画面左缘是 Emma 举到下巴前、停住的手机。
 
-剪辑：首帧挂第 1 段视频的最后一帧，不是分镜图。整段用完，再导出最后一帧给第 3 段。
+剪辑：首帧挂 S4.2A 单人图（从 S4.1 图生图得到，prompt 在 bar-singles-image-prompts.md）。成片用前 2 秒，切在她话音落下、嘴角一翘的静止上。她是逗朋友，不是讽刺。
 
 ```
-S4 part 2 · Wine Bar, the Voice Message · 0:29.5–0:37.5
+S4.2a · Wine Bar, Maya · 0:27.5–0:29.5
 
-Length: 8 s (use the whole clip; part 3 starts from its last frame) · Format: vertical 9:16
+Length: 4 s (final cut uses the first 2 s) · Format: vertical 9:16
+Storyboard frame: [插入 S4.2A Maya 单人图] (first frame)
+References: Maya [插入 Maya 角色图]
+
+Prompt
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style, palette and outfits. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Maya must match her character reference exactly: about 31, round face, short dark brown curls to the jawline, small gold hoop earrings, same face. Here she wears a navy blazer over a rust-red top.
+
+Setting held throughout: the same wine bar table, same amber pendant light, blue evening street blurred in the window. Close single on Maya from the chest up, on the right side of the table, sitting back in her chair. Her eyes are lowered to her own glass of red wine, one hand on the stem, lips just parted, a smile hidden at the corner of her mouth. At the left edge of the frame, out of focus: Emma's hand in a wine-red sleeve holding her phone upright at chin height, its back to the camera. Emma's face is not in the frame.
+
+Transition in: the clip opens on stillness: the phone at the left edge is already up and frozen, Maya already looking down at her glass.
+
+[0:00–0:02] Static. Without looking up from her glass, Maya says it first, flat and easy, in a soft imitation of Emma's own cadence: "Hey. Are we doing Sunday?" She is teasing a friend she loves, never mocking. The phone at the edge of the frame does not move. Transition out: on her last word the corner of her mouth lifts and she goes still, eyes still on her glass.
+[0:02–0:04] Hold. Maya still doesn't look up; she turns the stem of her glass a quarter turn. Nothing else moves.
+
+Sound: low bar murmur, Maya's line (bright, dry voice, here deliberately soft and flat). No reaction sound from Emma. No music, no narration.
+```
+
+### S4.2b · 她的台词被抢了 · Emma 单人　｜0:29.5–0:32.5
+
+Emma 的反应近景。手机停在下巴前，她僵住，笑收了一点。然后她还是说了，声音比平时小，拇指一松发送。手机留在下巴前不放下，眼睛落向手机。
+
+剪辑：首帧挂 S4.2B 单人图（从 S4.1 图生图得到）。成片用前 3 秒，切在她的眼睛从 Maya 落向手机的那一下。注意手机不放下，第 2 段从同一个位置接。
+
+```
+S4.2b · Wine Bar, Emma · 0:29.5–0:32.5
+
+Length: 4 s (final cut uses the first 3 s) · Format: vertical 9:16
+Storyboard frame: [插入 S4.2B Emma 单人图] (first frame)
+References: Emma [插入 Emma 角色图]
+
+Prompt
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style, palette and outfits. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Emma must match her character reference exactly: early 30s, dark shoulder-length wavy hair, same face. Here she wears a deep wine-red top, her cream coat over the chair behind her.
+
+Setting held throughout: the same wine bar table, same amber light. Close single on Emma from the chest up, three-quarter view, turned toward Maya on the right. She holds her phone upright in her right hand just in front of her chin, thumb hovering off the screen; the screen faces her and is never visible. Her lips are closed, her eyes on Maya, the last of a smile still on her face. Maya's navy shoulder sits soft at the right edge of the frame; Maya's face is not in the frame.
+
+Transition in: the clip opens on stillness: Emma is already frozen, phone at her chin.
+
+[0:00–0:01] Static. She doesn't move. The smile slips a little. One blink.
+[0:01–0:02.5] She brings the phone the last few centimetres to her mouth, presses her thumb down and says it anyway, smaller and quieter than usual: "Hey. Are we doing Sunday?" Her thumb lifts: sent. The phone stays up at her chin.
+[0:02.5–0:03] Transition out: her eyes drop from Maya to the phone in her hand. The phone does not move.
+[0:03–0:04] Hold on her face, eyes on the phone, the phone still at her chin.
+
+Sound: low bar murmur, her quiet line close to the phone (Emma: warm, mid-low, smaller than usual), one soft sent tick. No music, no narration.
+```
+
+### S4 第 2 段 · 他的语音，她的回答（剧本 s4.3、s4.4）　｜0:32.5–0:41.5
+
+回到双人镜头，接第 1 段的最后一帧：手机还在她下巴前。她把它平放到两只酒杯中间，手机震动亮起，Theo 的语音在桌上响，镜头慢推。Maya 抬眉、喝一口。手机暗下去，她把它翻过去扣下，镜头拉回：“十一点。我去。”“你终于来了。”碰杯。
+
+剪辑：首帧挂第 1 段视频的最后一帧，不是分镜图。成片用前 9 秒，切在碰杯的“叮”上。模型到不了 10 秒就在 0:05.5 处拆成两条：后一条用前一条的最后一帧做首帧，prompt 只留 0:05.5 之后的几行。
+
+```
+S4 part 2 · Wine Bar, the Voice Message and the Answer · 0:32.5–0:41.5
+
+Length: 10 s (final cut uses the first 9 s) · Format: vertical 9:16
 First frame: [插入 S4 第 1 段视频的最后一帧]
 References: Emma [插入 Emma 角色图] · Maya [插入 Maya 角色图]
 
 Prompt
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The first frame is the last frame of the previous clip: continue from it with the same framing, painting style, palette and outfits. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Emma must match her character reference exactly: early 30s, dark shoulder-length wavy hair, same face. Maya must match her character reference exactly: about 31, round face, short dark brown curls to the jawline, small gold hoop earrings, same face. Emma wears a deep wine-red top, with her cream coat over the back of her chair; Maya wears a navy blazer over a rust-red top. Theo is never seen.
 
-Setting held throughout: the same wine bar table and the same side-on two-shot, continuing from the first frame. Emma on the left holds her phone upright just in front of her chin, frozen, eyes on Maya. Maya on the right has her eyes lowered to her glass of red wine, the corner of her mouth lifted. Amber pendant lamp above, the blue evening street blurred in the window.
+Setting held throughout: the same wine bar table and the same side-on two-shot, continuing from the first frame. Emma on the left holds her phone upright at her chin, eyes down on it. Maya on the right sits back with her eyes on her glass of red wine. Amber pendant lamp above, the blue evening street blurred in the window.
 
-Transition in: the clip carries straight on from its first frame with no change of framing: Emma is still frozen, phone in mid-air.
+Transition in: the clip carries straight on from its first frame with no change of framing: the phone is at Emma's chin and she is looking at it.
 
-[0:00–0:01] Emma doesn't move. The smile slips a little more. One blink. Maya still doesn't look up.
-[0:01–0:02.5] Emma brings the phone the last few centimetres to her mouth, presses her thumb down and says it anyway, smaller and quieter than usual: "Hey. Are we doing Sunday?" Her thumb lifts: sent.
-[0:02.5–0:03.5] She lays the phone flat on the table between the two glasses, screen up and dark. Maya finally glances up at her, fond and amused, and lifts her glass to just under her lips.
-[0:03.5–0:04] The phone buzzes against the wood and its screen lights up with a soft blank glow. Emma taps it once.
-[0:04–0:07] Very slow push-in, keeping the table and the phone in the frame. Theo's voice message plays out across the table from the phone, upbeat and rushed, street noise behind him: "Probably! Crazy week. I'll let you know tomorrow, okay?" Both women listen without moving. On "let you know", one of Maya's eyebrows goes up a touch. Nothing else in her face changes: no eye-roll, no smirk.
-[0:07–0:08] The message ends and the phone's glow fades to dark. Maya says nothing and takes one slow sip. Transition out: both hold still, Emma looking down at the dark phone, Maya lowering her glass.
+[0:00–0:01] Emma lowers the phone and lays it flat on the table between the two glasses, screen up and dark. Maya glances up at her, fond and amused, and lifts her glass to just under her lips.
+[0:01–0:01.5] The phone buzzes against the wood and its screen lights up with a soft blank glow. Emma taps it once.
+[0:01.5–0:04.5] Very slow push-in, keeping the table and the phone in the frame. Theo's voice message plays out across the table from the phone, upbeat and rushed, street noise behind him: "Probably! Crazy week. I'll let you know tomorrow, okay?" Both women listen without moving. On "let you know", one of Maya's eyebrows goes up a touch. Nothing else in her face changes: no eye-roll, no smirk.
+[0:04.5–0:05.5] The message ends and the phone's glow fades to dark. Maya says nothing and takes one slow sip. Emma's eyes stay on the dark phone.
+[0:05.5–0:07] Emma's hand goes to the phone, hovers over it for one beat, then turns it face-down on the table, dark back cover up. A slow pull-back begins, easing out to the full two-shot.
+[0:07–0:08] She looks up at Maya. Her shoulders drop; she is sure. "Eleven. I'm in."
+[0:08–0:09] Maya's whole face lights up: "Finally." Both lift their glasses. Transition out: the two glasses meet in the centre of the frame, below their chins, with one bright clink, the face-down phone alone on the table at the bottom of the frame.
+[0:09–0:10] Hold on that composition, both smiling at each other, the clink ringing out.
 
-Sound: low bar murmur, Emma's quiet line close to the phone (warm, mid-low, smaller than usual), one soft sent tick, the phone set down on wood, a buzz on the table, the voice message through a small phone speaker (Theo: warm, easy baritone, cheerful), one sip. No music, no narration. The lit screen is a blank glow: no text, no interface.
-```
-
-### S4 第 3 段 · 答应朋友（剧本 s4.4）　｜0:37.5–0:41.5
-
-接着上一段的最后一帧。她的手伸向手机，悬了一下，翻过去扣下。抬头：“十一点。我去。”Maya 整张脸亮了：“你终于来了。”碰杯。
-
-剪辑：首帧挂第 2 段视频的最后一帧。成片用前 4 秒，切在碰杯的“叮”上。
-
-```
-S4 part 3 · Wine Bar, the Answer · 0:37.5–0:41.5
-
-Length: 5 s (final cut uses the first 4 s) · Format: vertical 9:16
-First frame: [插入 S4 第 2 段视频的最后一帧]
-References: Emma [插入 Emma 角色图] · Maya [插入 Maya 角色图]
-
-Prompt
-Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The first frame is the last frame of the previous clip: continue from it with the same framing, painting style, palette and outfits. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Emma must match her character reference exactly: early 30s, dark shoulder-length wavy hair, same face. Maya must match her character reference exactly: about 31, round face, short dark brown curls to the jawline, small gold hoop earrings, same face. Emma wears a deep wine-red top, with her cream coat over the back of her chair; Maya wears a navy blazer over a rust-red top.
-
-Setting held throughout: the same wine bar table and the same two-shot, continuing from the first frame: Emma on the left, Maya on the right, a glass of red wine in front of each, Emma's phone lying dark and screen-up on the table between them. Amber pendant lamp above, the blue evening street blurred in the window.
-
-Transition in: the clip carries straight on from its first frame with no change of framing: Emma's eyes are on the dark phone.
-
-[0:00–0:01.5] Emma's hand goes to the phone, hovers over it for one beat, then turns it face-down on the table, dark back cover up. A slow pull-back begins, easing out to the full two-shot.
-[0:01.5–0:02.5] She looks up at Maya. Her shoulders drop; she is sure. "Eleven. I'm in."
-[0:02.5–0:03.5] Maya's whole face lights up: "Finally." Both lift their glasses.
-[0:03.5–0:04] Transition out: the two glasses meet in the centre of the frame, below their chins, with one bright clink. The face-down phone sits alone on the table at the bottom of the frame.
-[0:04–0:05] Hold on that composition, both smiling at each other, the clink ringing out.
-
-Sound: the phone turned over on wood, their lines (Emma: warm, mid-low, settled; Maya: bright, delighted), one bright clink that rings out, bar murmur. No music, no narration.
+Sound: low bar murmur, the phone set down on wood, a buzz on the table, the voice message through a small phone speaker (Theo: warm, easy baritone, cheerful), one sip, the phone turned over, their lines (Emma: warm, mid-low, settled; Maya: bright, delighted), one bright clink that rings out. No music, no narration. The lit screen is a blank glow: no text, no interface.
 ```
 
 ### S4.5 · 还在原位　｜0:41.5–0:44
@@ -480,9 +508,9 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 
 ---
 
-## 为了少出图做的两个取舍
+## 两个取舍
 
-- **酒吧整场不切镜头。** 原来的设计是双人、Maya 单人、Emma 单人、再回双人，要多出四张图。现在整场是一个双人镜头，三段接力，只用 S4.1。代价是没有 Emma 僵住的近景。好处是 Maya 头也不抬地说出那句话、Emma 同时僵住，两个反应在一个画面里一起发生，这个包袱在双人镜头里是成立的。第 2 段语音响起时有一个很慢的推镜，第 3 段碰杯时拉回来，18 秒不会是死的。不建议一次生成 18 秒：大多数模型到不了这个长度，中间任何一句出错整条都要重来。
+- **酒吧补两张单人图。** 一度打算整场用 S4.1 一张图不切镜头，Jackie 觉得 18 秒的双人镜头在短剧里撑不住注意力（2026-12-15），所以回到双人、Maya 单人、Emma 单人、再双人的切法。两张单人图都从 S4.1 图生图得到，机位、光、衣服不变，是最便宜的一种图。反转落在两刀上：Maya 单人说出那句话，切到 Emma 僵住。语音和碰杯仍在双人镜头里，接第 1 段的最后一帧。
 - **结尾不出 S5.3C 的图。** 文字分镜里的 S5.3C 是整张桌子的全景：手机扣在杯子旁，Emma 叉着一口蛋糕。现在结尾回到 S5.3A 那张近景，手机被她翻过去放下、出画，震动只留在声音里，片子停在她抬头看向朋友的脸上。少了“扣着的手机留在画面里”这个画面，换来的是收在女主的脸上，而且画里没有别人，不会有座位和蛋糕对不上的问题。吃蛋糕的动作去掉了，“Cake?” “Obviously.” 两句台词保留。
 
 ## 实际分镜图和剧本对不上的地方，我是这样处理的
@@ -501,7 +529,7 @@ Sound: one send swoosh, the phone set down on the table, one phone buzz on wood 
 
 ## 和剧本的关系
 
-台词一句没改。`script-v6.md` 已同步成这里的拍法（2026-12-15）：酒吧是 s4.1–s4.4 一个镜头里的四个节拍，结尾是 s5.3a、s5.3b、s5.3c。
+台词一句没改。`script-v6.md` 已同步成这里的拍法（2026-12-15）：酒吧是 s4.1 双人、s4.2a Maya 单人、s4.2b Emma 单人、s4.3 和 s4.4 回双人；结尾是 s5.3a、s5.3b、s5.3c。
 
 ## 时长
 
