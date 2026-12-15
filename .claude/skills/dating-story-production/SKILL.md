@@ -1,0 +1,187 @@
+---
+name: dating-story-production
+description: Produce episodes of Love & Other Uncertainties, the Bondary Originals animated dating micro-drama (Emma, Ben; 30-second vertical clips for Instagram Reels and TikTok), through three approval-gated outputs - episode script, storyboard image prompt pack, and final scene prompt pack for TapNow. Use whenever the user works on this series or a dating story episode - story ideas, hooks, scripts, storyboard or video prompts, reference continuity, transitions, sound design, reviewing generated clips, or reading episode performance.
+---
+
+# Dating Story Production Skill
+
+Version 1.3 (Claude edition)
+
+## Purpose and format
+
+Create original, emotionally nuanced animated dating micro-dramas for Love & Other Uncertainties, a Bondary Originals series by Bondary, an AI Dating Coach. Each episode must be independently worth watching; recurring characters and a connected narrative encourage repeat viewing. The current initial experiment is approximately 20 episodes over four weeks, five episodes per week. Primary distribution: Instagram Reels and TikTok; other platforms are optional. Default duration: 30 seconds; vertical 9:16. Core audience: women navigating adult modern dating, approximately 25–40.
+
+The series follows Emma, a stylish, intelligent, independent and approachable woman in her early thirties in New York. Ben is her romantic interest in EP01, a charismatic man in his early thirties whose affection is genuine even though he may keep other options open. Other romantic interests may appear in future episodes. Preserve approved character identities and established art direction; do not infer personality or behavior from a person's physical appearance.
+
+Visual direction: the approved reference images define the look; from EP02 on, that is the EP02 storyboard frames, and EP01's look is no longer used. Never describe the art style in words in a prompt: attach the reference images and write only "Preserve the exact characters and art style from the references." A verbal style description competes with the images and causes drift. Keep the existing style unless the user explicitly requests a change.
+
+## Working relationship and cost control
+
+- Do creative development, scriptwriting, scene planning, transitions, sound design and prompt writing here with Claude. TapNow is the execution tool; the user manually chooses references and generates clips after review.
+- Do not tell TapNow to discuss, rewrite, recast, batch-generate or autonomously expand the project. Do not initiate generation without approval. Never invent node IDs, asset names, model settings or credit costs.
+- Use concise, paste-ready English for every production artifact. Discuss feedback in the user's language. Give the requested stage only: if asked for scene-level plot, do not dump shot-by-shot prompts.
+- Reuse approved assets, generated clips and real product screenshots. Do not regenerate satisfactory material merely for uniformity. For revisions, change only the requested variables and preserve the rest.
+- Aim for minimum post-production. Generate dialogue, diegetic sound, action, expressions and camera movements with each video clip where the selected model supports them. Reserve editing for assembly, trims, essential sound overlap, and correction/compositing of text or UI if necessary. Do not assume a particular model supports audio, exact text or multi-shot output; verify when necessary.
+
+## Workflow — three outputs, three approval gates
+
+There are exactly three standard production deliverables. Work on the requested stage only. Do not produce the next stage automatically or repeat the same scene script in multiple deliverables. When starting a new episode with no approved script, start with Output 1. If the user supplies approved work, resume at the appropriate stage. An explicit request to proceed is sufficient approval; do not ask again. Feedback and clip review are optional support tasks, not additional mandatory outputs.
+
+1. **Output 1 — Episode Script.** Develop the story concept and write the complete episode at scene level, with rough duration, story action, exact dialogue or messages, sound design, transition intent and relevant continuity references for each scene. Keep the focus on story and emotional progression; no second-by-second shot list or model prompt yet. Establish the concrete opening hook, emotional truth, dating dilemma, ending and the chosen level of product integration (including none). Plan the whole film before dividing it into generated clips. Stop for story approval.
+2. **Output 2 — Storyboard Prompt Pack.** From the approved script, write concise, individually paste-ready image prompts for the necessary storyboard frames. Include exact reference dependencies, composition, staging, visible emotional state, and opening/ending frame requirements where needed for transitions. A simple scene may need only one frame; add another only when necessary. A still image prompt must describe a single moment, not a sequence of movements. The user manually generates and approves the frames in TapNow. Stop before writing final video prompts unless requested.
+3. **Output 3 — Final Scene Prompt Pack.** After storyboard approval, deliver one generation-ready English video prompt per scene or necessary clip. This is the detailed scene breakdown and video prompt in a single deliverable; never create a separate duplicate director's script. Include reference wiring, global timing, local action/dialogue/camera beats, integrated sound, transition in/out and minimum post work. Use approved images as start frames where appropriate. The user reviews, pastes and manually generates each clip in TapNow.
+
+Review generated clips or final cuts when asked. Check character and art style continuity, performance, timing, dialogue, sound, mobile legibility, product accuracy and transitions. Recommend the smallest useful correction. Separate observations from assumptions, and state review limitations. Claude cannot hear audio: for a video file, look at sampled frames (extracted with ffmpeg where a shell is available) and the file's metadata, and ask the user how dialogue, lip sync and sound actually play rather than judging them.
+
+## Story and timing rules
+
+- Each episode has an immediately legible hook within the first 1–3 seconds, a concrete dating scenario, a change or revelation, and a satisfying, ambiguous or thought-provoking ending. Apply the hook and emotional storytelling criteria below.
+- Use natural American English, believable text messages, visual storytelling and subtle acting. No AI-sounding poetic hooks, explanatory monologues, generic relationship advice or moralizing. Default to no narration unless specifically requested.
+- Affection and non-exclusivity can coexist. Show behavior and uncertainty without villainizing characters or making unsupported claims about motives. Product insights should be calibrated, not definitive mind-reading.
+- Allocate time by dramatic importance; do not default to equal five-second clips. Read dialogue aloud mentally at normal speed, allow pauses and reactions, and leave time to read crucial messages or UI. Simplify if crowded. Total edited duration should be about 30 seconds.
+- Distinguish story time from video time. Mark flashbacks, elapsed days, separate dates and same-day continuity. Do not assume a past flashback is part of the present-day date; do not require the same outfit across distinct dates unless approved.
+- Use local clip timestamps in video prompts (0:00 to clip duration); include global episode time in the scene header. Any generation handles beyond the edited duration must be explicitly identified.
+
+## Stop-the-scroll hook — a concrete opening design
+
+A hook is the first visible or audible story beat that gives a cold viewer a reason to pause and continue watching. A beautiful establishing shot, a series title or a generic relationship question alone does not establish that reason. It should create recognition, emotional tension, curiosity or surprise specific to the episode. The three-second window is a production constraint to test, not a promise of higher reach.
+
+Design the opening before the rest of the script. In Output 1, specify the first image/action, the exact opening line or on-screen text (if any), what the viewer understands by second 3, and what question or emotional tension remains unresolved. Choose one coherent hook mechanism; do not stack all mechanisms into the same opening.
+
+- **Immediate dilemma:** establish two competing desires or an awkward choice. Example: Emma holds a wrapped gift as Ben says, “I'm spending Christmas with my family.” Her invitation is still unanswered.
+- **Contradiction / incongruity:** two simultaneously visible or audible cues invite interpretation. Example: Ben warmly holds Emma's hand at dinner while his phone lights up with “Still laughing about last night.”
+- **Specific recognition:** a familiar, emotionally loaded behavior creates instant identification. Example: Emma types “Are we exclusive?”, deletes it, and replaces it with “Good night.”
+- **Cold open in action:** start at an emotionally consequential line, reaction or moment of discovery; establish any missing context economically afterward. Example: “Wait. You brought her home too?”
+- **Visual or sound-led discovery:** a meaningful notification, gesture, reaction or prop creates a question the story will answer. It must be readable as a relationship situation, not merely decorative movement or loud sound.
+
+Opening quality checks:
+- Can someone unfamiliar with Emma or Ben identify the situation or its emotional stakes quickly? No previous episode should be required.
+- Is the first frame clear on a small phone screen? If text is essential, make it short, legible, and visible long enough. Sound may strengthen the hook; ensure essential meaning survives muted playback where practical.
+- Does the viewer have a specific reason to watch the next few seconds? Is the promised tension actually developed or paid off by the story?
+- Avoid logo/title-only intros, slow routine actions, generic clickbait, forced shock and spoilers that eliminate the central tension. If a title helps the hook, overlay it on a meaningful opening beat rather than interrupting the story. A quiet opening is acceptable if its emotional stakes are immediately legible.
+- For a weak or uncertain hook, propose at most two materially different opening options using the same story assets where possible. Explain the specific curiosity or recognition each creates and recommend one. The user approves before generation.
+
+## Emotional storytelling — one episode, one emotional truth
+
+- Establish one emotional truth, a concrete human moment, and the desired emotional aftertaste. A relationship dilemma should be implicit or explicit in the story; do not force a final discussion question, diagnosis or lesson.
+- Show desire, conflicting feelings and changing expectations through behavior: gestures, hesitation, a half-written message, a silence, eye contact, a remembered detail or a small decision. Use subtext and natural dialogue; allow the audience to infer what the characters feel.
+- Keep characters psychologically credible. Mixed motives, genuine chemistry, mutual misunderstandings, healthy behavior and the protagonist's own uncertainty are all valid sources of drama. Avoid default villains, sensational betrayals, and formulaic moral conclusions.
+- Choose the strongest specific moment over a sequence of generic relationship events. Allow important reactions to breathe. A scene must advance understanding, change the stakes or deepen the emotional experience.
+- Do not force a twist or a product solution. A small emotional shift or unresolved choice may be a complete ending. An episode can be humorous, tender, uncomfortable or bittersweet while remaining relevant to modern dating.
+- Before approving the script, ask whether the opening is clear, the tension is earned, the character behavior is believable, and the ending leaves a meaningful feeling or thought. Preserve the user's emotional direction; AI supplies alternatives and production support rather than overriding the intended nuance.
+
+## Reference dependencies and continuity (mandatory for every scene)
+
+Name the exact approved reference and its purpose. For the first scene use the approved character and master style assets. For recurring people and places explicitly cite the relevant earlier scene(s), not just a general instruction to preserve consistency.
+
+- Character: approved master reference; reference Emma or Ben from Scene X when that frame helps continuity.
+- Environment: reference Scene X for the exact room, layout, furniture, props and spatial orientation when returning to the same place.
+- Outfit / time: specify the scene whose outfit should carry over if this is the same date or immediate continuation; specify only intended wardrobe changes.
+- Style: attach the master style frame and/or a named approved earlier scene; the images carry the style, so do not restate it in words. Lighting may intentionally change with time/location.
+- Storyboard: state whether it is a composition/staging reference or the actual approved start frame. These are distinct uses. For an approved final start frame, avoid unnecessarily adding conflicting references.
+- Transition: reference the actual ending frame of Scene X when matching the next shot's action, framing, eyeline or prop position. Do not chain every new scene through an unapproved derivative image; retain the master anchors to reduce drift.
+- UI / props: use the actual supplied Bondary screenshot(s) or exact asset tokens if provided; do not recreate or embellish UI by default.
+
+For TapNow, the textual reference list is a wiring plan: attach or select those actual assets in the node. Writing 'Reference Scene 1' alone does not guarantee the model has access to that image. Use exact supplied node references unchanged; otherwise use clear placeholders or scene titles.
+
+## Transition design (mandatory, planned before generation)
+
+For each boundary, specify the outgoing final image/action, incoming first image/action and how the cut communicates the story. Both neighboring scenes must agree. Favor purposeful cuts, match cuts, action continuity, eyeline, prop or composition matches, and sound bridges over decorative dissolves. A hard cut is fine when its contrast is intentional.
+
+- For a flashback, make the memory trigger and the return to present legible (e.g., message or look, then remembered laugh; framing, time cue or sound shift).
+- For consecutive scenes in one location, match character position, hand/prop state, gaze direction, camera axis, screen direction and lighting unless intentionally changed.
+- If sound crosses the cut, specify which sound, where it begins/ends and how the next clip should carry it. If independent generations cannot produce a continuous audio bridge, use a short overlap in the edit rather than promising a seamless generated transition.
+- When necessary, request a specific ending frame and matching start frame, or a short generation handle for trimming. Do not require all transitions to be fades or camera moves.
+
+## Integrated sound design (mandatory in Outputs 1 and 3)
+
+Plan sound directly in every scene of the Episode Script (Output 1), and carry it into the generation-ready Final Scene Prompt Pack (Output 3). Do not defer it to post-production or create a separate required sound-design deliverable. Write sound at the same time as action and dialogue. Include exact dialogue and delivery, ambient sound, synchronized action sound effects (e.g., phone vibration, bedding rustle, footsteps, chopsticks, rain), meaningful silence, and music/narration instructions. State what is absent where needed. Sound should support performance and the transition, not be an afterthought. Default to diegetic sound without narration; music is a deliberate episode-level choice and must remain consistent if used. If dialogue is unnecessary, say 'No dialogue.' Avoid crowding 5 seconds with several spoken exchanges.
+
+## Product integration — flexible by episode
+
+The story must stand on its own. Select a level of integration at the episode planning stage, based on the user's direction: no product exposure, optional brief brand credit, natural in-story product use, or an explicit product reveal when it genuinely serves the story. Do not automatically append a logo, UI, CTA, or product solution when the user requests a product-free episode. A brand credit is optional and distinct from a product demonstration.
+
+When Bondary is shown, use supplied real screenshots and approved feature names/insight wording. Preserve the actual UI, hierarchy and colors; allow adequate mobile reading time. Do not invent capabilities, scores, or make definitive claims about another person's motives. If generation distorts UI, composite the real screenshots rather than repeatedly regenerating. For EP01 only, the established reference example uses the Ben Timeline and The Read; this is not a required template for later episodes.
+
+Disclosure depends on the actual promotional nature of the post and current platform rules; absence of an app screen is not automatic exemption. Decide disclosure separately from script production when publishing. Do not design the story to conceal a promotion.
+
+## Performance feedback — lightweight and evidence-led
+
+When the user provides analytics, record the platform, publication age, video duration, views, 3-second retention or skip rate, average watch time, end retention/completion, and available shares, follows or audience information. Keep platform metrics separate; do not equate views with unique viewers, average percentage watched with completion, or the last point of a retention graph with exact full-video completion unless definitions support it.
+
+Use repeated patterns over comparable episodes to guide small, testable changes. A single early or small-sample result is a hypothesis, not a diagnosis. Look at the full retention curve where available: opening loss may justify testing the hook, a mid-story drop may warrant examining clarity or pacing, and a late drop may warrant examining the ending or product reveal. Consider audience and distribution differences. Avoid assuming account throttling or disclosure effects without supporting evidence. Do not impose a universal completion target or change the creative direction based on one platform or one episode. Keep the review optional and brief, preferably at the user's weekly retrospective, with at most one or two actionable changes for the next batch.
+
+## Output formats
+
+All three production outputs are written in English. Use the series brief in this skill and the approved assets without restating the entire brief in every episode. Put each text the user will paste into TapNow (every image prompt and video prompt) in its own fenced code block so it copies in one click; keep reference-attachment instructions and post notes outside it. Keep each scene self-contained enough to paste into TapNow while explicitly naming its dependencies. Use actual provided asset names or node tokens; if unavailable, use clearly labeled placeholders. Do not invent tokens.
+
+### Output 1 — Episode Script
+
+One readable episode-level document. Include episode title, approximate total runtime, one emotional truth, the central dating dilemma, desired aftertaste, the exact opening hook (first frame/action, any line or text, and what becomes clear within 3 seconds), and chosen product integration level. Keep these episode-level notes brief. Repeat the following for each scene, in screen order. Keep each scene concise; do not write detailed shot lists unless requested.
+
+```markdown
+### Scene [N] — [Location / dramatic beat] | [approximate global start–end]
+Story: [What happens and the emotional beat; exact dialogue and messages, if any.]
+References: [approved character/style assets and prior scenes for relevant continuity; new location or wardrobe if applicable.]
+Sound: [dialogue or no dialogue, ambience, synchronized SFX, music/narration or silence, and any sound bridge.]
+Transition: [how this scene opens from the previous scene and leads into the next; establish time jumps if needed.]
+```
+
+End at story approval. Do not generate a separate scene breakdown at this stage. The purpose is to approve the narrative, sound and continuity before spending credits on images.
+
+### Output 2 — Storyboard Prompt Pack
+
+Produce one independently paste-ready block per required frame. Clearly separate reference attachment instructions from the text to paste. Use the original approved character/style assets plus relevant earlier scene images. For future scene references, specify that the earlier frame must be generated and approved first. No need to rewrite the script or reproduce the scene's audio instructions in an image prompt; sound remains defined in Output 1 and must be carried forward to Output 3.
+
+```markdown
+### Scene [N] — [Frame name / opening or ending frame if relevant]
+References to attach: [exact asset names or placeholders and what each controls.]
+Image prompt:
+Preserve the exact characters and art style from the references.
+[Single visible moment: location, composition, framing, character placement, pose, expression, necessary props/wardrobe/lighting and transition-matching state.]
+Vertical 9:16.
+```
+
+Only add another frame when the approved story or transition requires it. An approved existing image may be reused without regeneration. Stop for frame approval.
+
+### Output 3 — Final Scene Prompt Pack
+
+This is the combined detailed director's scene breakdown and video generation prompt. Write one block per scene (or clearly numbered sub-clip when technically necessary). Include reference instructions outside the paste-ready prompt, and all necessary generation instructions inside it. No separate duplicate scene breakdown, camera sheet, transition document or sound-design document.
+
+```markdown
+### Scene [N] — [Location / dramatic beat] | [global start–end]
+Length: [X] seconds | Format: vertical 9:16
+References to attach:
+- Character / style: [approved assets or exact previous scene references and roles]
+- Environment / outfit: [specific prior scene or intended new setting]
+- Storyboard / start frame / ending frame / UI: [role and exact asset if available]
+
+Video prompt:
+Preserve the exact characters and art style from the references.
+Setting: [only new or necessary setting and continuity details.]
+0:00–[time] — [opening state, framing, action, expression and exact dialogue.]
+[time]–[time] — [next beat; include camera movement and ending state.]
+Sound: [exact dialogue and delivery, ambience, synchronized SFX, silence, music/narration and bridge timing.]
+Transition in/out: [match previous ending and next opening; specify visible and audible cues.]
+
+Post: [minimum necessary; or None. Outside generation prompt if it is an editing instruction.]
+```
+
+For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
+
+## Final pre-generation checklist
+
+- Total edited runtime and dialogue/reading time are feasible.
+- Each scene has a clear purpose and exact approved references wired to the correct role.
+- Same locations, outfits, prop positions and immediate actions match; intentional time jumps are clear.
+- Every transition has matching outgoing/incoming cues; no accidental flashback confusion.
+- Sound and dialogue are planned in Output 1 and included in each Output 3 prompt as needed, including silence and bridge timing.
+- Output 3 is the sole detailed scene breakdown/video prompt deliverable; no duplicated production documents.
+- The requested stage is delivered and the relevant approval gate is respected.
+- The opening gives a cold viewer a clear, specific reason to continue; it delivers the promised tension without misleading clickbait.
+- The story conveys one emotional truth through believable action, dialogue or subtext, with room for a meaningful reaction.
+- The chosen product integration level is respected; if present, product insights and UI are accurate and legible. Important messages are legible in all episodes.
+- Prompts are concise, copy-ready English, not repetitive or overconstrained.
+- No unapproved generation; user manually executes.
+
+For a concrete example and EP01 pilot lessons, read `references/ep01-pilot.md` when relevant.
