@@ -81,13 +81,16 @@ const stillTitle = (labelTop, l1Top, l2Top, size) => `
 <div class="c" style="top:214px;font:500 40px/1.2 'Playfair Display';letter-spacing:-.005em;color:#fff">${esc(lb.text)}</div></div>` });
     }
     // Subtitles: white Satoshi with a dark edge so they stay readable on white tablecloths and bedsheets.
+    // "inner": true sets the line in italics (inner voice, a voice heard through a phone, a sound or action caption).
+    // "tag" adds a small letter-spaced line above it ("Theo · voice message"); the subtitle's bottom edge stays at 945.
     const cuesFile = path.join(work, 'cues.json');
     const cues = fs.existsSync(cuesFile) ? JSON.parse(fs.readFileSync(cuesFile, 'utf8')) : [];
     for (const [i, c] of cues.entries()) {
+      const tag = c.tag ? `<div style="font:500 16px/1.2 'Satoshi';font-style:normal;letter-spacing:.22em;padding-left:.22em;text-transform:uppercase;color:rgba(255,255,255,.92);margin-bottom:7px;-webkit-text-stroke:2px rgba(20,14,10,.45);paint-order:stroke fill">${esc(c.tag)}</div>` : '';
       await shot(browser, { ...base, out: path.join(dir, `cue_${i}.png`), html: `
-<div style="position:absolute;left:50%;bottom:${1280 - 945}px;transform:translateX(-50%);width:max-content;max-width:540px;text-align:center;text-wrap:balance;
-font:500 35px/1.24 'Satoshi';color:#fff;${c.inner ? 'font-style:italic;' : ''}letter-spacing:.005em;-webkit-text-stroke:3px rgba(20,14,10,.55);paint-order:stroke fill;
-text-shadow:0 0 4px rgba(15,10,8,.85),0 0 10px rgba(15,10,8,.7),0 2px 18px rgba(15,10,8,.55),0 0 28px rgba(15,10,8,.35)">${esc(c.text)}</div>` });
+<div style="position:absolute;left:50%;bottom:${1280 - 945}px;transform:translateX(-50%);width:max-content;max-width:540px;text-align:center;
+text-shadow:0 0 4px rgba(15,10,8,.85),0 0 10px rgba(15,10,8,.7),0 2px 18px rgba(15,10,8,.55),0 0 28px rgba(15,10,8,.35)">${tag}<div style="text-wrap:balance;
+font:500 35px/1.24 'Satoshi';color:#fff;${c.inner ? 'font-style:italic;' : ''}letter-spacing:.005em;-webkit-text-stroke:3px rgba(20,14,10,.55);paint-order:stroke fill">${esc(c.text)}</div></div>` });
     }
   }
 

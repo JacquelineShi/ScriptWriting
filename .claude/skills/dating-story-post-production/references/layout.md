@@ -34,4 +34,5 @@ The pearl-pink block runs from `#fef5f8` to `#fbeff5`. `top_scrim` adds a brown-
 | Opening title | label 19 px at top 672, title 56 px at tops 692 / 754; visible from frame 1, fades out from 2.1 to 2.6 s. Placed above the subtitle line so the first spoken line can appear under it. |
 | On-screen text | Playfair 500, 40 px, white, top 214, soft dark shadow; fades in 0.25 s, out 0.45 s, about 2.4 s in all. Text that starts at 0 s leaves with the title. |
 | Subtitles | Satoshi 500, 35 px, white, max width 540 px, balanced line breaks, bottom edge at y 945; 3 px dark stroke plus a layered dark shadow. Inner voice in italics. |
+| Subtitle tag | Satoshi 500, 16 px, upper case, letter-spacing 0.22em, white at 92%, 2 px dark stroke, same shadow, 7 px above the subtitle; the subtitle's bottom edge stays at 945. Used for `Name · voice message` and `Name · video message` (EP03). |
 | Dissolve | the previous clip's last frame over the next clip's first frames, fading out over 0.25 s |

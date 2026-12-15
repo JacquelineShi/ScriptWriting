@@ -301,7 +301,10 @@ def write_srt(ep, work, cues):
         return "%02d:%02d:%02d,%03d" % (t // 3600, t % 3600 // 60, int(t % 60), int(round((t - int(t)) * 1000)) % 1000)
     with open(os.path.join(work, "out", tag(ep) + "_subtitles.srt"), "w") as f:
         for i, c in enumerate(cues, 1):
-            f.write("%d\n%s --> %s\n%s\n\n" % (i, ts(c["t0"]), ts(c["t1"]), c["text"]))
+            text = ("<i>%s</i>" % c["text"]) if c.get("inner") else c["text"]
+            if c.get("tag"):                          # the tag goes on its own line above, as on screen
+                text = "[%s]\n%s" % (c["tag"], text)
+            f.write("%d\n%s --> %s\n%s\n\n" % (i, ts(c["t0"]), ts(c["t1"]), text))
 
 
 # ---------- render ----------

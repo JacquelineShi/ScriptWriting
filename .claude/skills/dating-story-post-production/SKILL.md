@@ -103,10 +103,30 @@ python3 $S/post.py transcribe episode.json --work work
 This recognises the dialogue with word timings, splits it into one sentence per subtitle, and times each line so it never appears on the shot before a cut. It writes `work/cues.json` and the `.srt`. Then edit `cues.json` by hand against the approved script:
 
 - fix misheard words and punctuation (the recogniser sometimes turns a statement into a question); words it was unsure of are listed under `unsure_words`
-- set `"inner": true` on inner-voice lines
+- set `"inner": true` on inner-voice lines, and apply the subtitle rules below (tags for messages, italics for voices through a phone, captions for story sounds)
 - keep lines the clips contain even if the script does not (the generator sometimes adds dialogue), and tell the user which ones
 
 You cannot hear the audio. Say so, and ask the user to watch once and confirm that the subtitles match the voices and lips. If the speech model cannot be downloaded, write `cues.json` yourself from the script, using the times where each line's sound starts (the probe and the audio join tell you where clips start).
+
+### Subtitle rules: who is speaking, and what a muted viewer would miss
+
+Many people watch with the sound off. Every line has to say not only what is said but where the voice comes from, and story sounds have to be written out. The user set these rules on EP03 (2026-12-15).
+
+| What is heard | How it is set | Example cue |
+|---|---|---|
+| A character speaking in the scene | upright, no tag | `{"text": "One sec."}` |
+| A character recording a voice message on screen | upright, tag above | `{"text": "Hey. How's your week?", "tag": "Emma · voice message"}` |
+| A voice heard through a phone (a voice message playing, a video message, a call) | italic, tag above | `{"text": "Ha, nice. Thank you.", "inner": true, "tag": "Theo · voice message"}` |
+| A character's inner voice | italic, no tag | `{"text": "...", "inner": true}` |
+| A sound or an action the story depends on | italic, in parentheses | `{"text": "(phone buzzing)", "inner": true, "sfx": true}`, `"(deleted)"`, `"(sent)"` |
+
+- **Italic means "not said aloud in the scene"**: a voice through a phone, a thought, a sound. A character on screen recording a message speaks aloud, so that line stays upright and only gets the tag.
+- **Tags** are `Name · voice message` or `Name · video message` (rendered in small letter-spaced capitals above the line). They let a muted viewer tell a message from a spoken line, and make a later line that repeats it (someone imitating it) read as a repeat.
+- **One message, one tag.** When a message runs over two cues only because of length, keep both tagged; when it is short enough, merge it into one cue so the tag appears once.
+- **Sound and action captions** only where a muted viewer would otherwise miss a story beat: a phone buzzing that a character ignores, a voice message deleted before it is sent and the shorter one that is sent instead. Not for every sound, and not for a send that the tag already makes clear. Keep them short and lowercase: `(phone buzzing)`, `(deleted)`, `(sent)`.
+- **Captions must match the clip.** Write a sound caption only where the sound is in the audio. A phone vibration is a steady tone of about 170 to 180 Hz whose pitch hardly moves (speech moves by tens of Hz); find it in the audio rather than in the script, because generated clips add buzzes the script does not have and leave out ones it does. Speech recognition sometimes transcribes a buzz as "Hm…": delete that cue.
+- **Timing.** A sound caption starts with the sound and stays at least about 1.2 s. An action caption follows its action (`(deleted)` once the thumb has cancelled, `(sent)` as the phone comes down). No cue overlaps the next one.
+- The `.srt` keeps the tag as a `[Name · voice message]` line and italics as `<i>…</i>`, so the user can restyle it in CapCut/剪映.
 
 ## Step 4: text, end card and cover
 
