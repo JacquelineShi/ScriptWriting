@@ -29,7 +29,7 @@ Jackie 发现剩菜在冰箱里放了十一天左右，又一个周日 Theo 就�
 
 片尾卡 1 秒，全片 85.6 秒。
 
-**字幕。** 从声音识别（faster-whisper small.en），再对照剧本修正。Theo 从手机里传出来的声音用斜体，上面一行小字标 "THEO · VOICE MESSAGE" 或 "THEO · VIDEO MESSAGE"（Jackie）。三处手机震动加了斜体音效字幕 "(phone buzzing)"：S5.4 一次，S5.5 两次。 Emma 自己录的语音（周一冰箱前、公交车两段、酒吧那句）用正体，上方标 "EMMA · VOICE MESSAGE"；公交车上删掉第一段后标斜体 "(deleted)"，发出短的那句后标 "(sent)"。这些规则已写进 dating-story-post-production 的 SKILL.md，标注由 skill 的 render.js 直接渲染。"Bold." 识别模型没听出，按剧本补在那一刻的女声上。
+**字幕。** 从声音识别（faster-whisper small.en），再对照剧本修正。Theo 从手机里传出来的声音用斜体，上面一行小字标 "THEO · VOICE MESSAGE" 或 "THEO · VIDEO MESSAGE"（Jackie）。三处手机震动加了斜体音效字幕 "(phone buzzing)"：S5.4 一次，S5.5 两次。 Emma 自己录的语音（周一冰箱前、公交车两段、酒吧那句）用正体，上方标 "EMMA · VOICE MESSAGE"；公交车上删掉第一段后标斜体 "(deleted)"，发出短的那句后标 "(sent)"。 露台上她给朋友拍照时标 "(camera click)"（S5.3b 第 0.75 秒的快门声），发出照片时标 "(photo sent)"（S5.4 第 0.5 秒），紧接着是 "(phone buzzing)"。这些规则已写进 dating-story-post-production 的 SKILL.md，标注由 skill 的 render.js 直接渲染。"Bold." 识别模型没听出，按剧本补在那一刻的女声上。
 
 **声音。** 拼接后响度归一到 -14 LUFS，限幅 -2.5 dBFS；skill 的渲染用 192k AAC 会把峰值顶到 0 dB 附近，所以成片音频用 256k 重新编码。
 

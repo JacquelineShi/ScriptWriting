@@ -148,6 +148,20 @@
   "tag": "Theo · video message"
  },
  {
+  "t0": 71.29,
+  "t1": 72.55,
+  "text": "(camera click)",
+  "inner": true,
+  "sfx": true
+ },
+ {
+  "t0": 74.56,
+  "t1": 75.49,
+  "text": "(photo sent)",
+  "inner": true,
+  "sfx": true
+ },
+ {
   "t0": 75.542,
   "t1": 76.642,
   "text": "(phone buzzing)",
