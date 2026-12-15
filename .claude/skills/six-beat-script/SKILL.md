@@ -23,7 +23,7 @@ description: 为 Bondary 的动画短剧系列 "Love & Other Uncertainties"（Bo
 - 男主每集不同，各有各的样子。Ben（EP. 01）是真心喜欢 Emma 但不收手的人，这是他一个人的设定，不是所有男主的模板。Emma 在约会里可能遇到好人，也可能遇到渣男；是不是反派、温暖是真是假，按这一集的故事定。
 - 全片有配音：对白和消息都是说出来的。
 - 不出现 Bondary 产品，不提 app。故事结束在故事上。
-- 片尾 CTA 固定为 "follow for more thoughts on love and dating"。
+- 片尾 CTA 固定为 "follow for more stories of love and its uncertainties"（Jackie，2026-12-15）。
 - 已有的集：EP. 01《When You're Not His Only Option》（Ben），EP. 02《The Man Who Always Comes Back》，EP. 03《The Sunday Boyfriend》（Theo）。
 
 ## 六拍公式

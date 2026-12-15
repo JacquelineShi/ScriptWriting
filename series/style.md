@@ -32,5 +32,5 @@ below win where they differ. Ask before changing.
   dark slate Playfair, second line pink gradient italic) and the lavender logo. Uploaded as
   the thumbnail only, never placed at the start of the video. A face with an expression.
 - End card: pearl-pink background, large logo, episode label and title, CTA line
-  "follow for more thoughts on love and dating". 1 second.
+  "follow for more stories of love and its uncertainties". 1 second.
 - Fonts: Playfair Display + Satoshi. Logo: lavender `bondary-logo.png`.

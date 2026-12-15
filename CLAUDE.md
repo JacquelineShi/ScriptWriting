@@ -122,7 +122,7 @@ Change only that target.
 - Do not state the same idea twice in different words.
 - No fabricated statistics and no absolute claims about men or women in general.
 - No moralising or inspirational tails. The end card CTA is
-  "follow for more thoughts on love and dating".
+  "follow for more stories of love and its uncertainties" (Jackie, 2026-12-15).
 - Descriptions name the feeling, describe the series broadly as stories about modern love
   and dating, never recap the plot, and never open with a detail from inside the video.
 - Titles are literary, never pattern labels.
