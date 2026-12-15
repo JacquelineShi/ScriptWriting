@@ -6,6 +6,9 @@ import subprocess, json, sys
 FPS = 24
 COLORMATCH_S43 = "curves=r='0.000/0.000 0.075/0.078 0.118/0.110 0.145/0.125 0.173/0.137 0.200/0.161 0.227/0.184 0.247/0.208 0.282/0.231 0.310/0.255 0.337/0.290 0.369/0.322 0.404/0.353 0.443/0.396 0.498/0.439 0.565/0.490 0.635/0.576 0.714/0.655 0.812/0.757 0.871/0.867 1.000/1.000':g='0.000/0.000 0.051/0.059 0.078/0.075 0.106/0.094 0.125/0.106 0.145/0.122 0.165/0.137 0.200/0.165 0.231/0.188 0.263/0.212 0.298/0.235 0.341/0.267 0.384/0.314 0.412/0.349 0.443/0.384 0.486/0.420 0.522/0.463 0.565/0.498 0.624/0.553 0.706/0.651 0.984/0.976 1.000/0.992':b='0.000/0.000 0.051/0.059 0.071/0.071 0.090/0.078 0.106/0.094 0.129/0.110 0.165/0.129 0.208/0.157 0.247/0.192 0.286/0.227 0.318/0.259 0.349/0.286 0.376/0.314 0.404/0.337 0.439/0.365 0.471/0.396 0.498/0.427 0.537/0.467 0.576/0.514 0.651/0.580 1.000/0.933',eq=saturation=0.98"   # S4.3-4.4 histogram-matched to S4.1
 CROP_S42A = "crop=520:924:200:220,scale=720:1280:flags=lanczos"   # push in on Maya; Emma's mis-drawn phone goes out of frame
+PUSHIN_S51 = ("scale=2160:3840:flags=lanczos,zoompan=z='1+0.5*pow(clip((in-24)/30,0,1),2)*(3-2*clip((in-24)/30,0,1))'"
+              ":x='max(0,min(iw-iw/zoom,600-iw/zoom/2))':y='max(0,min(ih-ih/zoom,2520-ih/zoom/2))':d=1:s=720x1280:fps=24")
+# digital push-in on Emma and the phone (1.0 s to 2.25 s, to 1.5x): the generated push-in after frame 55 redraws her sweater as a cardigan over a white top
 PHONE_SPEAKER = "highpass=f=250,lowpass=f=5000"                   # his selfie video, heard from her phone at the table
 
 def clip(name, a, b, vf=None, af=None, tone=False, bed=None):
@@ -27,8 +30,8 @@ PART2 = [                              # version A (Jackie, 2026-12-15): Emma sa
   clip("S4.3-4.4", 0, 238, vf=COLORMATCH_S43),  # 0.000-9.917  phone down, voice message, flip, "I'm in", clink at 9.35
 ]
 PART3 = [                              # S4.5 not delivered yet; it goes between the clink and S5.1
-  clip("S5.1", 0, 97),                 # 0.000-4.042  candle out, applause, she picks up the phone at 1.75, push in
-  clip("S5.2", 0, 90, af=PHONE_SPEAKER, bed=("S5.1", 3.0, 4.0, -12)),  # 0.000-3.750  "Surprise. I'm making the sauce." then his waiting grin
+  clip("S5.1", 0, 55, vf=PUSHIN_S51),  # 0.000-2.292  candle out, applause, she picks up the phone, digital push-in; cut before her top changes
+  clip("S5.2", 0, 90, af=PHONE_SPEAKER, bed=("S5.1", 2.292, 4.04, -12)),  # 0.000-3.750  "Surprise. I'm making the sauce." then his waiting grin; the party carries on under it
 ]
 PARTS = {"part1": PART1, "part2": PART2, "part3": PART3, "full": PART1 + PART2 + PART3}
 cuts = PARTS[sys.argv[1]]; out = sys.argv[2]
