@@ -9,7 +9,8 @@
   "t0": 3.92,
   "t1": 7.91,
   "text": "Happy Monday. You forgot your leftovers, so I’m saving you a box.",
-  "inner": false
+  "inner": false,
+  "tag": "Emma · voice message"
  },
  {
   "t0": 8.92,
@@ -22,19 +23,36 @@
   "t0": 13.92,
   "t1": 16.1,
   "text": "I walked past that Italian place you told me about.",
-  "inner": false
+  "inner": false,
+  "tag": "Emma · voice message"
  },
  {
   "t0": 16.4,
   "t1": 17.93,
   "text": "Maybe this week we could…",
-  "inner": false
+  "inner": false,
+  "tag": "Emma · voice message"
+ },
+ {
+  "t0": 18.0,
+  "t1": 19.05,
+  "text": "(deleted)",
+  "inner": true,
+  "sfx": true
  },
  {
   "t0": 19.14,
-  "t1": 21.17,
+  "t1": 20.55,
   "text": "Hey. How’s your week?",
-  "inner": false
+  "inner": false,
+  "tag": "Emma · voice message"
+ },
+ {
+  "t0": 20.6,
+  "t1": 21.85,
+  "text": "(sent)",
+  "inner": true,
+  "sfx": true
  },
  {
   "t0": 26.24,
@@ -88,7 +106,8 @@
   "t0": 42.74,
   "t1": 44.61,
   "text": "Hey. Are we doing Sunday?",
-  "inner": false
+  "inner": false,
+  "tag": "Emma · voice message"
  },
  {
   "t0": 45.8,

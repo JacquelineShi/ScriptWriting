@@ -4,101 +4,117 @@ I love Sundays.
 
 2
 00:00:03,920 --> 00:00:07,910
+[Emma · voice message]
 Happy Monday. You forgot your leftovers, so I’m saving you a box.
 
 3
 00:00:08,920 --> 00:00:12,110
-Ha, nice. Thank you.
+[Theo · voice message]
+<i>Ha, nice. Thank you.</i>
 
 4
 00:00:13,920 --> 00:00:16,100
+[Emma · voice message]
 I walked past that Italian place you told me about.
 
 5
 00:00:16,400 --> 00:00:17,930
+[Emma · voice message]
 Maybe this week we could…
 
 6
-00:00:19,140 --> 00:00:21,170
-Hey. How’s your week?
+00:00:18,000 --> 00:00:19,050
+<i>(deleted)</i>
 
 7
+00:00:19,140 --> 00:00:20,550
+[Emma · voice message]
+Hey. How’s your week?
+
+8
+00:00:20,600 --> 00:00:21,850
+<i>(sent)</i>
+
+9
 00:00:26,240 --> 00:00:27,900
 Basil or the other one?
 
-8
+10
 00:00:28,000 --> 00:00:29,790
 The other one. Obviously.
 
-9
+11
 00:00:30,820 --> 00:00:32,790
 Okay, you win.
 
-10
+12
 00:00:32,920 --> 00:00:34,270
 Next Sunday I’m doing the sauce.
 
-11
+13
 00:00:34,320 --> 00:00:35,600
 Bold.
 
-12
+14
 00:00:36,792 --> 00:00:37,642
 My birthday.
 
-13
+15
 00:00:37,720 --> 00:00:40,040
 Sunday at eleven. And don’t say you’ll let me know.
 
-14
+16
 00:00:40,120 --> 00:00:41,420
 One sec.
 
-15
+17
 00:00:42,740 --> 00:00:44,610
+[Emma · voice message]
 Hey. Are we doing Sunday?
 
-16
+18
 00:00:45,800 --> 00:00:47,910
 Hey. Are we doing Sunday?
 
-17
+19
 00:00:50,840 --> 00:00:53,460
-Probably! Crazy week. I’ll let you know tomorrow, okay?
+[Theo · voice message]
+<i>Probably! Crazy week. I’ll let you know tomorrow, okay?</i>
 
-18
+20
 00:00:55,600 --> 00:00:57,300
 Eleven. I’m in.
 
-19
+21
 00:00:57,350 --> 00:00:58,620
 Finally.
 
-20
+22
 00:00:58,710 --> 00:01:00,470
 Make it a good one!
 
-21
-00:01:02,760 --> 00:01:06,190
-Surprise. I’m making the sauce.
-
-22
-00:01:15,542 --> 00:01:16,642
-(phone buzzing)
-
 23
+00:01:02,760 --> 00:01:06,190
+[Theo · video message]
+<i>Surprise. I’m making the sauce.</i>
+
+24
+00:01:15,542 --> 00:01:16,642
+<i>(phone buzzing)</i>
+
+25
 00:01:16,740 --> 00:01:18,040
 Cake?
 
-24
+26
 00:01:18,160 --> 00:01:19,460
 Obviously.
 
-25
+27
 00:01:20,583 --> 00:01:21,883
-(phone buzzing)
+<i>(phone buzzing)</i>
 
-26
+28
 00:01:22,683 --> 00:01:23,883
-(phone buzzing)
+<i>(phone buzzing)</i>
 
