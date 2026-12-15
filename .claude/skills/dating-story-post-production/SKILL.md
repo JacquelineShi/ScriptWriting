@@ -26,9 +26,8 @@ These were decided with the user; keep them unless she changes them.
 - **Subtitles.** White Satoshi with a dark edge, low in the frame. Plain white text disappears on white tablecloths and bedsheets, so the edge stays. A character's inner voice is set in italics, so someone watching muted can tell a thought from a spoken line.
 - **On-screen text is optional.** Months ("March", "Late April"), places, "Three weeks later": white Playfair Display at the top of the frame, about 2.4 s, only when the script calls for it. The default is none.
 - **End card.** 1 second, after the last shot, silent.
-- **Cover.** Uses the same layout as every episode's cover, with a character's face and a clear expression: the user found that a thumbnail of only graphics and letters does not make people tap. The cover is never shown at the start of the video: playback starts on Scene 1. It reaches the profile grid in one of two ways:
-  - uploaded as a custom thumbnail where the platform allows it (Instagram does; TikTok's custom image needs a Business account), or
-  - `"cover_first_frame": true` in `episode.json`: `render` puts the cover on frame 0 only (one frame, about 40 ms). Platforms that default to the first frame as the thumbnail then show the cover in the grid, and a viewer scrolling sees nothing but a flicker too short to read. The user chose this on EP03 (2026-12-15) because adding the cover in CapCut/剪映 makes it blurry; this keeps it at full quality. Set the cover frame in the app to 0:00 if the app asks.
+- **Cover.** Uses the same layout as every episode's cover, with a character's face and a clear expression: the user found that a thumbnail of only graphics and letters does not make people tap. The cover is never shown in the video, not even for one frame: playback starts on Scene 1. The user uploads it as a separate image when scheduling, in Metricool's post editor: the three dots on the attached video, then **Upload video thumbnail** (a separate image file). **Select cover** next to it only picks a frame from inside the video. Metricool's help page says TikTok uses an uploaded image only for Business accounts; Instagram Reels take it on any account. Adding the cover in CapCut/剪映 instead makes it blurry.
+  - `"cover_first_frame": true` in `episode.json` puts the cover on frame 0 of the video (one frame, about 40 ms) for platforms where only a frame can be chosen. The user turned this down on EP03 (2026-12-15): she notices the flash at the start and on every loop. Leave it off unless she asks for it.
 - **Style.** Never describe or change the art style; the clips are the style.
 
 ## Before you start
@@ -56,12 +55,12 @@ Write `episode.json` next to the work folder. Clip paths may be absolute or rela
   "dissolve_into": [],
   "pop_fix": "auto",
   "end_card_seconds": 1.0,
-  "cover_first_frame": true,
+  "cover_first_frame": false,
   "cover": {"art": "cover_art.png", "zoom": 1.2, "x": -196, "y": -400, "top_scrim": 0.45}
 }
 ```
 
-- `cover_first_frame`: put the cover on frame 0 of both finished videos (see "Cover" above). It needs the cover rendered first (step 4).
+- `cover_first_frame`: off by default and off for this user (see "Cover" above). When on, it puts the cover on frame 0 of both finished videos and needs the cover rendered first (step 4).
 
 - `labels`: leave empty unless the script has on-screen text. `"clip": N` shows it when clip N starts; use `"at": seconds` for any other moment, and `"seconds"` to change how long it stays.
 - `dissolve_into`: clip numbers that should dissolve in (about 0.25 s) instead of cutting; see step 1.
@@ -160,7 +159,7 @@ python3 $S/post.py verify episode.json --work work
 Send the five files from `work/out/`. Then mention, briefly:
 
 - that the user should watch it once with sound, since you cannot hear it
-- that the cover goes in as the thumbnail, not into the video. In Metricool it is set on the video in the post editor (three-dots menu, upload a thumbnail); on TikTok a custom image may need a Business account, otherwise a frame of the video is chosen. Platforms change these options, so check current help pages rather than relying on this.
+- that the cover goes in as the thumbnail, not into the video. In Metricool: the three dots on the attached video, then **Upload video thumbnail** (not Select cover, which only picks a frame). On TikTok a custom image may need a Business account, otherwise a frame of the video is used. Platforms change these options, so check current help pages rather than relying on this.
 - for captions and hashtags, use the `bondary-content-writing` skill
 
 ## When something goes wrong
