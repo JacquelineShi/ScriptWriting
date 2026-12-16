@@ -1,0 +1,119 @@
+# Storyboard and video prompt formats (Jackie's TapNow pipeline)
+
+Rules Jackie set while making EP. 02, EP. 03 and DU. 01 (2026-12-12 to 2026-12-16). Follow them for every
+episode of either series without being told again. A worked example of the whole pack is
+`episodes/du01/` (script.md, storyboard-prompts.md, video-prompts.md).
+
+Pipeline: Claude writes the script, then the storyboard keyframe prompts (Seedream, text-to-image or
+image-to-image in TapNow), then one image-to-video prompt per clip (Seedance in TapNow). Jackie
+generates everything by hand and sends back the frames and clips.
+
+## 1. Storyboard keyframe prompts (Output 2)
+
+Language: Chinese, the way Jackie writes them. One fenced code block per frame so it copies in one
+click. Reference wiring goes above the block, in a line starting "挂图：".
+
+Shape of each prompt, in this order:
+
+1. 开头一句：`竖屏 9:16，单幅静态画面，沿用系列细腻手绘 2D 画风【系列画风参考】。` For a later frame:
+   `整幅画严格沿用【S1.1 定稿图】的画风、笔触、色调、环境、两人的长相、发型、服装和道具。`
+2. 参考图的用途写死：
+   - 角色图只管长相：`【Emma Front】只用于参考 Emma 的五官、发型和身材比例，不要沿用图中的衣服。`
+     The character sheets wear different clothes from the episode and the models copy clothing from
+     any attached person image. Only when a sheet's outfit is the episode outfit may it be referenced
+     for clothes too (Adam in DU. 01).
+3. 场景段：时间、地点、天气、机位（在哪一侧、平视、取到哪里：腰部以上双人中景 / 胸部以上单人中近景）、光、
+   前景和背景里有什么、什么是虚化的。
+4. 每个人物一段：在画面左还是右，穿什么（写出每一件），发型状态，手和身体在做什么，眼睛看向哪里，
+   表情是什么，表情不是什么。
+5. 结尾一句：画面聚焦什么，几张脸要清晰，哪个道具要和人一样清楚，`无手机、文字或拼格。`
+
+Content rules:
+
+- A still describes one moment. Each keyframe is the first frame of its video, so draw the state just
+  before the action starts (he is already smoothing the plastic; she is already waiting), not the
+  climax and not a sequence.
+- No readable text anywhere: signs, price tags, screens. Information goes into dialogue.
+- The first frame of an episode sets the location, the new character and the props. Generate it
+  first. Later frames attach the approved previous frame as the main reference; character sheets
+  are optional and face-only, added only if a face drifts.
+- One frame per setup. A new angle in the same place is image-to-image from the approved frame.
+- Screen direction: decide which way the characters walk and keep it. A character who leaves frame
+  left comes back from frame left. Swap left/right between two-shots only when the action justifies
+  it (he came back from the left, so he now stands on the left), and say so in the prompt.
+- The prop the reversal depends on must be as clear as the faces in the first frame, so the viewer
+  can look back and find it.
+- Write wet/dry, day/night and other state changes explicitly per frame.
+
+After Jackie sends a generated frame: look at it, then adapt the later prompts and the script to what
+the model actually drew (DU. 01: the backpack came out as a crossbody satchel, which was better, so
+the script and the later frames switched to it). Do not fight a good accident.
+
+## 2. Image-to-video prompts (Output 3)
+
+Language: English. Exactly this layout per clip; the prompt itself in one fenced code block:
+
+    ### S1.2 · [Location, beat] · [global start]–[global end]
+
+    Length: 5 s (final cut uses the first 4.5 s) · Format: vertical 9:16
+
+    Storyboard frame: {{Image N}} (first frame)
+
+    References: none. The storyboard frame is the only reference for the characters.
+
+    ```
+    Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on
+    cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no
+    glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting
+    style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces,
+    hair, body proportions, outfits and [props]. Take all of it from the image. Do not redesign,
+    recolor or restyle anything about them. One continuous shot, camera [static / tracking ...]: no
+    cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions.
+
+    Setting held throughout: [place, weather, exactly as framed in the storyboard. Who is on which
+    side, pose, what is in their hands, expression. Nothing about faces, hair or clothes.]
+
+    Transition in: no fade. The clip opens on action: [what is already moving in frame one].
+
+    [0:00–0:01.5] [action, eyeline, expression change]
+    [0:01.5–0:02.5] [delivery note]: "[exact line]"
+    ...
+    [x–y] Transition out: [the last thing that happens before the cut]
+    [y–end] Hold. End on that.
+
+    Sound: [ambience, synced effects, each voice with a delivery note (natural American English),
+    what is absent]. No music, no narration.
+    ```
+
+Rules:
+
+- The storyboard frame is the only reference. Do not attach character sheets to video prompts: it
+  made the model copy the sheets' outfits (EP. 03). Do not describe faces, hair, clothes or colours
+  in words either: once the frame is right, text only competes with it. Keep only what motion needs
+  as its starting point: positions, poses, hands, props held, expressions.
+- Exception: a character who is not in the frame but enters. Describe the minimum (an arm in the
+  same wet navy sleeve he wears in the earlier frames) and keep the face out of frame if possible.
+- Local timecodes in square brackets; global position in the title. Generate 1 to 2 s longer than
+  the final cut and make the last beat a hold, so the editor has room.
+- Every clip states Transition in and Transition out. After the prompts, give one cut table: each
+  cut, the outgoing last image, the incoming first image. The two sides must match in position,
+  hand and prop state, eyeline and screen direction.
+- Prefer an elliptical cut over a hard action: cut from the reach to the result (the poncho already
+  on the bag) rather than generating fiddly hand work with transparent plastic.
+- Dialogue is voiced by the video model. Use common words the model can pronounce. Seedance said
+  "ponomas" for "ponchos" (DU. 01, 2026-12-16); the line became "raincoats". Avoid rare nouns,
+  brand names and unusual proper names in spoken lines, or test them first.
+- Every line gets a delivery note in the beat where it is spoken, and a voice note in the Sound line.
+
+## 3. Reviewing generated clips
+
+Claude cannot hear. To check what a clip actually says, transcribe it:
+
+```bash
+python3 -m venv "$SCRATCH/venv" && "$SCRATCH/venv/bin/pip" install -q faster-whisper
+ffmpeg -v error -y -i clip.mp4 -ac 1 -ar 16000 clip.wav
+```
+
+Load the wav into a numpy float array and pass the array to `WhisperModel("small.en").transcribe(...,
+word_timestamps=True)`; passing the file path failed on an `av` version mismatch. Report each line as
+heard, with timings, and flag mispronounced words. For picture, sample frames with ffmpeg.

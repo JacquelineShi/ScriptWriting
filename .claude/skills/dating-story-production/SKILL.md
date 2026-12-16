@@ -1,6 +1,6 @@
 ---
 name: dating-story-production
-description: Produce episodes of Love & Other Uncertainties, the Bondary Originals animated dating micro-drama (Emma, Ben; 30-second vertical clips for Instagram Reels and TikTok), through three approval-gated outputs - episode script, storyboard image prompt pack, and final scene prompt pack for TapNow. Use whenever the user works on this series or a dating story episode - story ideas, hooks, scripts, storyboard or video prompts, reference continuity, transitions, sound design, reviewing generated clips, or reading episode performance.
+description: Produce episodes of Bondary's animated series (Love & Other Uncertainties, the dating micro-drama; Dating, Unfortunately., the deadpan dating satire) with Emma, through three outputs - episode script, storyboard keyframe prompts (Seedream, text-to-image or image-to-image) and image-to-video prompts (Seedance in TapNow). Use whenever the user works on either series or a dating story episode - story ideas, hooks, scripts, storyboard or keyframe prompts, video prompts, reference continuity, transitions, sound design, reviewing generated frames or clips, or reading episode performance.
 ---
 
 # Dating Story Production Skill
@@ -13,7 +13,11 @@ Create original, emotionally nuanced animated dating micro-dramas for Love & Oth
 
 The series follows Emma, a stylish, intelligent, independent and approachable woman in her early thirties in New York. Ben is her romantic interest in EP01, a charismatic man in his early thirties whose affection is genuine even though he may keep other options open. Other romantic interests may appear in future episodes. Preserve approved character identities and established art direction; do not infer personality or behavior from a person's physical appearance.
 
-Visual direction: the approved reference images define the look; from EP02 on, that is the EP02 storyboard frames, and EP01's look is no longer used. Never describe the art style in words in a prompt: attach the reference images and write only "Preserve the exact characters and art style from the references." A verbal style description competes with the images and causes drift. Keep the existing style unless the user explicitly requests a change.
+Visual direction: the approved reference images define the look; from EP02 on, that is the EP02 storyboard frames, and EP01's look is no longer used. Keep the existing style unless the user explicitly requests a change.
+
+**Prompt formats are fixed: read `references/prompt-formats.md` before writing any storyboard or video prompt.** It holds Jackie's exact layouts (Chinese keyframe prompts for Seedream, English TapNow image-to-video prompts), how each reference image is worded (character sheets set the face, hair and body only, never the clothes; in video prompts the storyboard frame is the only reference and appearance is not described in words), screen direction, cut tables, pronunciation limits of the voice model, and how to transcribe a generated clip. Those rules win over the generic templates further down this file.
+
+Second series: **Dating, Unfortunately.** (from 2026-12-16) is a deadpan relationship satire about the bad men Emma dates. 15 to 25 s, 1 scene (2 at most), about 3 to 4 shots, 1 to 2 characters, Setup / Escalation / Punchline instead of a full six-beat arc, no laugh track, no narration, no product, ends on Emma's silent reaction and the card "DATING, UNFORTUNATELY.". The men believe they are being reasonable. Episodes live in `episodes/duNN/`; DU. 01 "The Raincoat" (The Cheap Boyfriend, Part 1) is the reference episode.
 
 ## Working relationship and cost control
 
@@ -113,7 +117,7 @@ Use repeated patterns over comparable episodes to guide small, testable changes.
 
 ## Output formats
 
-All three production outputs are written in English. Use the series brief in this skill and the approved assets without restating the entire brief in every episode. Put each text the user will paste into TapNow (every image prompt and video prompt) in its own fenced code block so it copies in one click; keep reference-attachment instructions and post notes outside it. Keep each scene self-contained enough to paste into TapNow while explicitly naming its dependencies. Use actual provided asset names or node tokens; if unavailable, use clearly labeled placeholders. Do not invent tokens.
+The script is bilingual (Chinese first, then English, line by line). Storyboard keyframe prompts are in Chinese; video prompts are in English; both follow `references/prompt-formats.md`. Use the series brief in this skill and the approved assets without restating the entire brief in every episode. Put each text the user will paste into TapNow (every image prompt and video prompt) in its own fenced code block so it copies in one click; keep reference-attachment instructions and post notes outside it. Keep each scene self-contained enough to paste into TapNow while explicitly naming its dependencies. Use actual provided asset names or node tokens; if unavailable, use clearly labeled placeholders. Do not invent tokens.
 
 ### Output 1 — Episode Script
 
