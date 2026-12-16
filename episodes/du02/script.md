@@ -2,7 +2,7 @@
 
 **DATING, UNFORTUNATELY.** · The Cheap Man · Part 2 · A Bondary Original
 
-状态：2026-12-16 V5（Jackie：四个镜头机位要有变化；S1.2、S1.3 改单人，S1.4 改宽景），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
+状态：2026-12-16 V5（Jackie：四个镜头机位要有变化；S1.1、S1.2 保持双人中景，S1.3 改 Adam 单人，S1.4 改宽景），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
 
 ## 01. Episode Overview
 
@@ -54,7 +54,7 @@ Sound: heavy rain, tyres through puddles in the street.
 
 ### S1.2 · Hand in Hand
 
-**6 到 11 秒 · Emma 单人中近景，四分之三正面，Adam 的手从画右伸进来，他的脸不入画**
+**6 到 11 秒 · 双人中景，跟拍**
 
 画面：继续走。Emma 从大衣口袋里掏出自己的手机，举到胸前，拇指按在屏幕上。
 They walk on. Emma takes her own phone out of her coat pocket and holds it up at chest height, thumb on the screen.
@@ -62,14 +62,14 @@ They walk on. Emma takes her own phone out of her coat pocket and holds it up at
 **对白** Emma（不等他同意）：行，那我来叫。
 EMMA (not waiting for him): "Okay. I'm getting an Uber."
 
-画面：Adam 的一只手从画面右边伸进来，掌心向上，温柔地停在她面前。
-Adam's hand enters from the right edge of frame, palm up, and waits gently in front of her.
+画面：Adam 没有停，温柔地朝她伸出一只手，掌心向上。
+Adam does not stop. He holds a hand out to her, palm up, gently.
 
-**对白** Adam（画外，温柔，一个词）：宝贝。
-ADAM (off screen, soft, one word): "Babe."
+**对白** Adam（温柔，一个词）：宝贝。
+ADAM (soft, one word): "Babe."
 
-画面：Emma 犹豫了一下，把手机收回口袋，牵住那只手。她看了看牵着的手，又抬眼看向画外的他，他显然已经在看自己的手机了。雨开始变小。
-Emma hesitates, puts the phone back in her pocket and takes the hand. She looks at their joined hands, then up at him off frame; he is plainly already looking at his own phone. The rain begins to ease.
+画面：Emma 犹豫了一下，把手机收回口袋，牵住他的手。Adam 立刻低头看自己另一只手里的手机。Emma 看了看牵着的手，又看了看他低着的头。雨开始变小。
+Emma hesitates, puts the phone back in her pocket and takes his hand. Adam immediately looks down at the phone in his other hand. Emma looks at their joined hands, then at his lowered head. The rain begins to ease.
 
 声音：雨声渐弱，脚步声，远处车声。
 Sound: rain thinning, footsteps, distant traffic.
@@ -143,7 +143,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 ## 06. Production Assets
 
 - 公园边的人行道，一个核心环境，从大雨到雨停三个状态：大雨（S1.1）、小雨（S1.2）、雨停有阳光（S1.3、S1.4）。
-- 景别：侧面双人中景（S1.1）、Emma 单人中近景（S1.2）、Adam 单人中近景（S1.3）、正面偏低的双人全景（S1.4）。两张单人图从 S1.1 图生图。
+- 景别：侧面双人中景（S1.1、S1.2）、Adam 单人中近景（S1.3）、正面偏低的双人全景（S1.4）。S1.3 从 S1.1 图生图。
 - Emma、Adam：和 Part 1 的湿透版完全一致，不换衣服。
 - 裹着透明雨衣的皮质斜挎包：Part 1 S1.4 定稿图可以做图生图的参考。
 - 两部手机，屏幕都不朝镜头，只有一点光。
