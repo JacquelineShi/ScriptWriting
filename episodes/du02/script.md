@@ -2,7 +2,7 @@
 
 **DATING, UNFORTUNATELY.** · The Cheap Man · Part 2 · A Bondary Original
 
-状态：2026-12-16 V4（ChatGPT 三条意见：S1.2 简化、放到 25 秒、Caption 不剧透），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
+状态：2026-12-16 V5（Jackie：四个镜头机位要有变化；S1.2、S1.3 改单人，S1.4 改宽景），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
 
 ## 01. Episode Overview
 
@@ -54,7 +54,7 @@ Sound: heavy rain, tyres through puddles in the street.
 
 ### S1.2 · Hand in Hand
 
-**6 到 11 秒 · 双人中景，跟拍**
+**6 到 11 秒 · Emma 单人中近景，四分之三正面，Adam 的手从画右伸进来，他的脸不入画**
 
 画面：继续走。Emma 从大衣口袋里掏出自己的手机，举到胸前，拇指按在屏幕上。
 They walk on. Emma takes her own phone out of her coat pocket and holds it up at chest height, thumb on the screen.
@@ -62,24 +62,24 @@ They walk on. Emma takes her own phone out of her coat pocket and holds it up at
 **对白** Emma（不等他同意）：行，那我来叫。
 EMMA (not waiting for him): "Okay. I'm getting an Uber."
 
-画面：Adam 没有停，温柔地朝她伸出一只手，掌心向上。
-Adam does not stop. He holds a hand out to her, palm up, gently.
+画面：Adam 的一只手从画面右边伸进来，掌心向上，温柔地停在她面前。
+Adam's hand enters from the right edge of frame, palm up, and waits gently in front of her.
 
-**对白** Adam（温柔，一个词）：宝贝。
-ADAM (soft, one word): "Babe."
+**对白** Adam（画外，温柔，一个词）：宝贝。
+ADAM (off screen, soft, one word): "Babe."
 
-画面：Emma 犹豫了一下，把手机收回口袋，牵住他的手。Adam 立刻低头看自己另一只手里的手机。Emma 看了看牵着的手，又看了看他低着的头。雨开始变小。
-Emma hesitates, puts the phone back in her pocket and takes his hand. Adam immediately looks down at the phone in his other hand. Emma looks at their joined hands, then at his lowered head. The rain begins to ease.
+画面：Emma 犹豫了一下，把手机收回口袋，牵住那只手。她看了看牵着的手，又抬眼看向画外的他，他显然已经在看自己的手机了。雨开始变小。
+Emma hesitates, puts the phone back in her pocket and takes the hand. She looks at their joined hands, then up at him off frame; he is plainly already looking at his own phone. The rain begins to ease.
 
 声音：雨声渐弱，脚步声，远处车声。
 Sound: rain thinning, footsteps, distant traffic.
 
 ### S1.3 · Surge
 
-**11 到 16 秒 · 双人中景，机位固定**
+**11 到 16 秒 · Adam 单人中近景，机位固定**
 
-画面：雨停了。树叶还在滴水，人行道反着天光，云开了一道缝。Emma 松开手，把湿头发从脸上捋到脑后，抬头看天，松了一口气。Adam 看手机，整个人亮起来。
-The rain stops. Leaves still drip, the sidewalk reflects the sky, a gap opens in the clouds. Emma lets go of his hand, pushes the wet hair back off her face and looks up, relieved. Adam looks at his phone and lights up.
+画面：雨停了。Adam 的湿发还在滴水，天光亮起来，落在他脸上。他低头看手机，整个人亮起来。
+The rain stops. Adam's wet hair still drips, the light brightens on his face. He looks down at his phone and lights up.
 
 **对白** Adam（真心高兴，像在宣布好消息）：哦！高峰价没了。你现在可以叫 Uber 了。
 ADAM (genuinely delighted, announcing good news): "Oh! Surge is gone. You can get an Uber now."
@@ -89,10 +89,10 @@ He slides his own phone into his pocket. Done.
 
 ### S1.4 · Before the Surge Comes Back
 
-**16 到 24 秒 · 双人中景，机位固定**
+**16 到 24 秒 · 正面偏低的双人全景，人行道向远处延伸，机位固定**
 
-画面：Emma 停下脚步，看着他。停一拍。
-Emma stops walking and looks at him. A beat.
+画面：宽景。两人站在人行道上，Emma 在左、Adam 在右，身后的人行道和公园栏杆向远处延伸，云缝里的阳光落在两人身上。Emma 看着他。停一拍。
+Wide shot. The two of them on the sidewalk, Emma left, Adam right, the path and the park railing running away behind them, sun from the gap in the clouds on them both. Emma looks at him. A beat.
 
 **对白** Emma（干巴巴的，一点讽刺，一点无奈）：我还以为你喜欢我们的浪漫散步呢。
 EMMA (dry, a little sarcasm, a little resignation): "I thought you liked our romantic walk?"
@@ -103,8 +103,8 @@ Adam glances up at the sky, then at her, as if reminding her of something practi
 **对白** Adam（好心地）：宝贝，趁高峰价还没回来。
 ADAM (helpfully): "Babe. Before the surge comes back."
 
-画面：Emma 看着他，一拍。然后低头，掏出自己的手机，拇指在屏幕上点了几下。镜头留在她身上：浑身湿透，头发还在滴水，一道阳光正好照在她脸上，她在叫车。Adam 已经走到路边，踮脚往街口张望，裹着雨衣的皮包在他背后晃。停 1.5 秒以上。切黑。
-Emma looks at him. A beat. Then she looks down, takes out her own phone and taps the screen a few times. The camera stays on her: soaked, hair still dripping, a shaft of sun landing on her face, ordering the car. Adam has already stepped to the kerb and is craning up the street, the raincoat-wrapped satchel swinging at his back. Hold 1.5 s or longer. Cut to black.
+画面：Emma 看着他，一拍。然后低头，掏出自己的手机，拇指在屏幕上点了几下。Adam 走向路边，从画面右边出画，裹着雨衣的皮包在他背后晃。镜头不动。宽画面里只剩 Emma 一个人站在人行道中间，浑身湿透，阳光照在她身上，她在叫车。停 1.5 秒以上。切黑。
+Emma looks at him. A beat. Then she looks down, takes out her own phone and taps the screen a few times. Adam walks to the kerb and out of the right edge of frame, the raincoat-wrapped satchel swinging at his back. The camera holds. In the wide frame only Emma is left, in the middle of the sidewalk, soaked, sun on her, ordering the car. Hold 1.5 s or longer. Cut to black.
 
 **DATING, UNFORTUNATELY.**（24 到 25 秒，片尾卡）
 
@@ -143,6 +143,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 ## 06. Production Assets
 
 - 公园边的人行道，一个核心环境，从大雨到雨停三个状态：大雨（S1.1）、小雨（S1.2）、雨停有阳光（S1.3、S1.4）。
+- 景别：侧面双人中景（S1.1）、Emma 单人中近景（S1.2）、Adam 单人中近景（S1.3）、正面偏低的双人全景（S1.4）。两张单人图从 S1.1 图生图。
 - Emma、Adam：和 Part 1 的湿透版完全一致，不换衣服。
 - 裹着透明雨衣的皮质斜挎包：Part 1 S1.4 定稿图可以做图生图的参考。
 - 两部手机，屏幕都不朝镜头，只有一点光。
