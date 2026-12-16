@@ -21,18 +21,22 @@ Dating, Unfortunately. is an animated comedy series about the absurd things peop
 ## Hashtags（5 个）
 
 ```
-#datinghumor #relationshiphumor #datinginyour30s #dating #datingunfortunately
+#datingstorytime #datinglife #boyfriendproblems #datinghorrorstory #datingfail
 ```
 
-| 标签 | 类型 | 核实情况 |
-|---|---|---|
-| #datinghumor | 窄，对口喜剧 | 本次没查到数据（TikTok 标签页和 Creative Center 都只返回空壳，搜索结果没有这个标签的数字）。按常识是约会喜剧的常用标签 |
-| #relationshiphumor | 窄，对口喜剧 | 同上，没查到数据；相邻的 #marriedlifehumour 有报道称 30 亿播放，说明关系喜剧类标签有量 |
-| #datinginyour30s | 窄，对口 Emma 的年龄 | EP. 03 那次查过，TikTok 标签页约 7.26 亿播放 |
-| #dating | 宽 | 约会类核心标签 |
-| #datingunfortunately | 系列标签 | 新标签，现在没有量。作用是把这个系列的集串起来，不指望它带流量 |
+数据是 2026-12-16 从搜索引擎收录的 TikTok 标签页快照和第三方统计站查到的，不是实时数，但量级可靠。
 
-去掉了 brief 草稿里的 #Bondary（系列规则：标签里不出现产品）和 #datingstories（EP. 03 查过只有约 3.87 万条帖子，这一集更适合喜剧类标签）。
+| 标签 | 类型 | 播放量（TikTok 标签页快照） |
+|---|---|---|
+| #datingstorytime | 宽，故事类 | 约 64 亿；第三方统计约 47.7 万条帖子 |
+| #datinglife | 宽 | 约 26 亿 |
+| #boyfriendproblems | 窄，正对 The Cheap Boyfriend | 约 2.2 亿 |
+| #datinghorrorstory | 窄，吐槽前任 | 约 1.2 亿（单数拼法有标签页；复数没查到） |
+| #datingfail | 窄，喜剧 | 约 4.4 亿 |
+
+查过但没用的：#datinghumor 美式拼法没有标签页，英式 #datinghumour 只有约 3200 万，量太小；#relationshiphumor 查不到标签总量；#datingstories 约 2.9 亿，比 #datingfail 小，而且 #datingstorytime 已经覆盖故事类；#datingadvice 有 230 亿以上但会把找建议的人带来；#datingtok（Jackie：太 TikTok）；#cheapskate 只有约 1.7 万条帖子；#Bondary（标签里不出现产品）。
+
+系列标签 #datingunfortunately 现在没有量，先不占位。要开始攒的话，用它换掉 #datingfail。
 
 ## 封面
 
