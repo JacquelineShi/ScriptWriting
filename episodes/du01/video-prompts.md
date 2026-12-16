@@ -22,7 +22,7 @@ S1.3 到 S1.4 是省略式剪辑：她伸手，切，雨衣已经在包上。反
 
 ---
 
-### S1.1 · Central Park, the Poncho Cart · 0:00–0:04
+### S1.1 · Central Park, the Raincoat Cart · 0:00–0:04
 
 Length: 5 s (final cut uses the first 4 s) · Format: vertical 9:16
 
@@ -33,13 +33,13 @@ References: none. The storyboard frame is the only reference for the characters.
 ```
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, outfits and bag. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions, no readable signs or price tags.
 
-Setting held throughout: the Central Park path and vendor cart exactly as framed in the storyboard, light rain just starting, thin rain streaks on the wet stone path. Emma on the left, her right hand raised and pointing at the hanging ponchos, face turned to Adam with a light hopeful smile. Adam on the right, half turned to walk on, head toward the cart, a slight frown, the satchel on his shoulder between them.
+Setting held throughout: the Central Park path and vendor cart exactly as framed in the storyboard, light rain just starting, thin rain streaks on the wet stone path. Emma on the left, her right hand raised and pointing at the hanging raincoats, face turned to Adam with a light hopeful smile. Adam on the right, half turned to walk on, head toward the cart, a slight frown, the satchel on his shoulder between them.
 
-Transition in: no fade. The clip opens on action: Emma's finger taps once toward the ponchos.
+Transition in: no fade. The clip opens on action: Emma's finger taps once toward the raincoats.
 
-[0:00–0:01.2] Emma glances at the ponchos, then at him, light and hopeful: "Should we get raincoats?"
+[0:00–0:01.2] Emma glances at the raincoats, then at him, light and hopeful: "Should we get raincoats?"
 
-[0:01.2–0:01.8] Adam's eyes go to the ponchos. His frown deepens a touch, lips pressed.
+[0:01.2–0:01.8] Adam's eyes go to the raincoats. His frown deepens a touch, lips pressed.
 
 [0:01.8–0:03] Looking back at her, mild and matter-of-fact, as if stating the obvious: "Three bucks? It's just water." The satchel stays on his shoulder.
 
