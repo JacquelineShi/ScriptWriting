@@ -1,0 +1,139 @@
+# DU. 02 · The Romantic Walk · 图生视频 Prompt（TapNow / Seedance）
+
+2026-12-16。依据 `script.md` V5 和四张已确认的分镜图。四条视频，四张图，每张图是对应那条的首帧。写法规则见 `.claude/skills/dating-story-production/references/prompt-formats.md`。
+
+## 怎么用
+
+- 每条只挂对应的分镜图，不挂角色图。画风、长相、衣服、包全部以图为准，prompt 里只写位置、姿势、表情和手里的东西。
+- 标题后的时间是成片里的位置，方括号里是单条内部的时间。每条最后一段是 hold，生成时长比成片多 1 到 2 秒。模型没有 7 秒档位就选 10 秒。
+- 图里的手机屏幕是空白的光，视频里也保持空白，不要出现任何可读的界面。
+- S1.4 的图里 Emma 的表情偏担忧，视频里让她说话时收成干巴巴的、带一点讽刺的样子。
+
+## 剪辑点
+
+| 切 | 上一条结尾 | 下一条开头 |
+|---|---|---|
+| S1.1 → S1.2 | Emma 松开抱着的手臂，手伸向大衣口袋 | Emma 已经把手机举在胸前 |
+| S1.2 → S1.3 | 两人牵着手走，Adam 低头看自己的手机，雨变小 | Adam 单人，看手机，雨刚停 |
+| S1.3 → S1.4 | 他把手机收进口袋，抬头看天 | 宽景，他正看着天，双手空着 |
+| S1.4 → 片尾 | Emma 一个人在阳光里叫车 | 切黑，DATING, UNFORTUNATELY. |
+
+---
+
+### S1.1 · The Sidewalk, Heavy Rain · 0:00–0:06
+
+Length: 7 s (final cut uses the first 6 s) · Format: vertical 9:16
+
+Storyboard frame: {{Image 1}} (first frame)
+
+References: none. The storyboard frame is the only reference for the characters.
+
+```
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and the phone. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. The phone screen stays a blank glow, never readable.
+
+Setting held throughout: the sidewalk along the park railing in heavy rain, exactly as framed in the storyboard, a yellow cab passing in the wet street behind. Emma on the left, arms folded, soaked, her head turned to Adam. Adam on the right, eyes on the path ahead, the wrapped satchel hanging between them, his phone in his right hand at his side, screen toward him. Both walk toward the right. The camera tracks right with them at walking pace so the framing holds.
+
+Transition in: no fade. The clip opens on action: both already mid-stride, rain pouring.
+
+[0:00–0:01.5] Walking. Emma, pleading more than complaining: "Can we just get an Uber?"
+
+[0:01.5–0:02.5] Adam glances down at the phone in his right hand. His eyebrows twitch once. He tilts the phone away from her.
+
+[0:02.5–0:04.5] He looks at her, soft and coaxing, as if offering her something nice: "Come on, babe. Walking in the rain is romantic."
+
+[0:04.5–0:06] Transition out: he faces front and keeps walking, untouched by the rain. Emma looks at him a moment longer, says nothing, then unfolds her arms and her right hand goes toward her coat pocket.
+
+[0:06–0:07] Hold: they walk on, her hand at the pocket.
+
+Sound: heavy rain, tyres through puddles, footsteps on wet pavement, Emma's voice (warm, mid-low, natural American English, asking), Adam's voice (calm, warm, pleased with himself). No music, no narration.
+```
+
+---
+
+### S1.2 · Hand in Hand · 0:06–0:11
+
+Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
+
+Storyboard frame: {{Image 2}} (first frame)
+
+References: none. The storyboard frame is the only reference for the characters.
+
+```
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and both phones. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Both phone screens stay a blank glow, never readable.
+
+Setting held throughout: the same sidewalk a little further on, exactly as framed in the storyboard, the rain lighter than before. Emma on the left holds her phone up at chest height, looking down at it. Adam on the right, still walking, head turned to her, his left hand held out toward her palm up, his own phone in his right hand at his side. Both walk toward the right. The camera tracks right with them, then slows as they do.
+
+Transition in: no fade. The clip opens on action: Emma's thumb moves on her screen.
+
+[0:00–0:01.2] Eyes on her phone, decided, not asking: "Okay. I'm getting an Uber."
+
+[0:01.2–0:02] Adam's open hand waits in front of her. Soft, one word, almost a smile: "Babe."
+
+[0:02–0:03.5] Emma hesitates: a glance at his hand, a glance at him. Then she lowers the phone, slides it into her coat pocket and puts her hand in his. Their fingers close.
+
+[0:03.5–0:05] Transition out: the moment her hand is in his, Adam looks down at the phone in his other hand, not at her. Emma looks at their joined hands, then at his lowered head. They walk on. The rain thins.
+
+[0:05–0:06] Hold: walking, hand in hand, his eyes on his phone.
+
+Sound: lighter rain, footsteps, distant traffic, Emma's voice (warm, mid-low, natural American English, firm), Adam's voice (soft, warm). No music, no narration.
+```
+
+---
+
+### S1.3 · Surge · 0:11–0:16
+
+Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
+
+Storyboard frame: {{Image 3}} (first frame)
+
+References: none. The storyboard frame is the only reference for Adam.
+
+```
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Adam is exactly the person in the storyboard frame: same face, hair, body proportions, soaked outfit, the satchel wrapped in a clear raincoat and the phone. Take all of it from the image. Do not redesign, recolor or restyle anything about him. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. The phone screen stays a blank glow, never readable. Emma does not appear in this shot.
+
+Setting held throughout: medium close-up of Adam alone, exactly as framed in the storyboard, the rain just stopping, the sky opening behind him, light brightening on his wet face. He holds his phone in his right hand, looking down at it, a smile starting.
+
+Transition in: no fade. The clip opens on the last few raindrops and a drip from his hair.
+
+[0:00–0:01] The rain stops. The light on his face warms. His eyes move over the screen and his smile widens into real delight.
+
+[0:01–0:03] Looking at the phone, then up and off to the left, to Emma, announcing good news: "Oh! Surge is gone. You can get an Uber now."
+
+[0:03–0:04.5] Transition out: he slides the phone into his jacket pocket, done, and tips his head back to look up at the sky, pleased, the wrapped satchel settling at his hip.
+
+[0:04.5–0:06] Hold: face up to the sky, a small satisfied smile, drops falling from the leaves behind him.
+
+Sound: the rain fading out to dripping, distant traffic, Adam's voice (bright, genuinely delighted, natural American English). No music, no narration.
+```
+
+---
+
+### S1.4 · Before the Surge Comes Back · 0:16–0:24
+
+Length: 10 s (final cut uses the first 8 s) · Format: vertical 9:16
+
+Storyboard frame: {{Image 4}} (first frame)
+
+References: none. The storyboard frame is the only reference for the characters.
+
+```
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits and the satchel wrapped in a clear raincoat. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static for the whole clip: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. When a phone appears, its screen stays a blank glow, never readable.
+
+Setting held throughout: wide shot from the front, slightly low, exactly as framed in the storyboard: the sidewalk and park railing running away behind them, sun breaking through the clouds, the last drops falling. Emma on the left faces Adam, hands at her sides, soaked, looking at him. Adam on the right, hands empty, head tipped back, looking up at the sky with a satisfied smile, the wrapped satchel on his shoulder.
+
+Transition in: no fade. The clip opens on action: Adam is still looking up; Emma's eyes are already on him.
+
+[0:00–0:01] A beat. Emma's face settles from worry into something drier.
+
+[0:01–0:03] Dry, a little sarcasm, a little tired, not angry: "I thought you liked our romantic walk?"
+
+[0:03–0:04.5] Adam glances from the sky to her, friendly, as if reminding her of something practical: "Babe. Before the surge comes back."
+
+[0:04.5–0:06] Emma looks at him one beat longer. Then she looks down, takes her phone out of her coat pocket and taps the screen a few times. Adam turns and walks toward the kerb, out of the right edge of frame, the wrapped satchel swinging at his back.
+
+[0:06–0:08] Transition out: the camera holds. Emma is alone in the wide frame, in the middle of the sidewalk, soaked, sun on her, thumb on the phone. She does not look up.
+
+[0:08–0:10] Hold on her, unmoving but for the thumb, drops falling from the trees. End on that.
+
+Sound: dripping after rain, distant traffic, Emma's voice (warm, mid-low, natural American English, dry), Adam's voice (helpful, easy), his footsteps walking away on wet pavement, then one soft phone tap. No music, no narration.
+```
