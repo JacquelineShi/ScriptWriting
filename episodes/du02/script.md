@@ -2,7 +2,7 @@
 
 **DATING, UNFORTUNATELY.** · The Cheap Man · Part 2 · A Bondary Original
 
-状态：2026-12-16 V2（按 Jackie 对 S1.2 和结尾问句的意见修改），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
+状态：2026-12-16 V3（Jackie：surge 过后让她叫车），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
 
 ## 01. Episode Overview
 
@@ -22,11 +22,11 @@
 
 ## 02. Emotional Truth
 
-他把省钱说成浪漫。雨一停、价格一降，浪漫立刻结束。
-He calls saving money romance. The moment the rain stops and the price drops, the romance is over.
+他把省钱说成浪漫。雨一停、价格一降，浪漫立刻结束，而且车还是她叫的。
+He calls saving money romance. The moment the rain stops and the price drops, the romance is over, and the car is still on her.
 
-和上一集一样，他不觉得自己在撒谎。在他看来，等 surge 过去是常识，散步只是顺便。
-As in Part 1, he does not think he is lying. Waiting out the surge is common sense to him; the walk is just what you do meanwhile.
+和上一集一样，他不觉得自己在撒谎。在他看来，等 surge 过去是常识，连她的钱也不该浪费；散步只是顺便。
+As in Part 1, he does not think he is lying. Waiting out the surge is common sense to him, and her money should not be wasted either; the walk is just what you do meanwhile.
 
 ## 03. Script
 
@@ -81,13 +81,13 @@ Sound: rain thinning, footsteps, distant traffic.
 画面：雨停了。树叶还在滴水，人行道反着天光，云开了一道缝。Emma 松开手，把湿头发从脸上捋到脑后，抬头看天，松了一口气。Adam 看手机，整个人亮起来。
 The rain stops. Leaves still drip, the sidewalk reflects the sky, a gap opens in the clouds. Emma lets go of his hand, pushes the wet hair back off her face and looks up, relieved. Adam looks at his phone and lights up.
 
-**对白** Adam（真心高兴）：哦！高峰价没了。叫 Uber 吧。
-ADAM (genuinely delighted): "Oh! Surge is gone. Let's get an Uber."
+**对白** Adam（真心高兴，像在宣布好消息）：哦！高峰价没了。你现在可以叫 Uber 了。
+ADAM (genuinely delighted, announcing good news): "Oh! Surge is gone. You can get an Uber now."
 
-画面：他已经开始在屏幕上点。
-He is already tapping the screen.
+画面：他把自己的手机收进口袋，事情办完了。
+He slides his own phone into his pocket. Done.
 
-### S1.4 · Three Minutes
+### S1.4 · Before It Comes Back
 
 **15 到 23 秒 · 双人中景，机位固定**
 
@@ -97,14 +97,14 @@ Emma stops walking and looks at him. A beat.
 **对白** Emma（干巴巴的，一点讽刺，一点无奈）：我还以为你喜欢我们的浪漫散步呢。
 EMMA (dry, a little sarcasm, a little resignation): "I thought you liked our romantic walk?"
 
-画面：Adam 没有抬头，手指还在屏幕上。
-Adam does not look up. His thumb is still on the screen.
+画面：Adam 抬头看了看天，又看看她，像在提醒她一件实际的事。
+Adam glances up at the sky, then at her, as if reminding her of something practical.
 
-**对白** Adam（看着手机，开心）：三分钟。完美。
-ADAM (to the phone, pleased): "Three minutes. Perfect."
+**对白** Adam（好心地）：宝贝，趁它还没回来。
+ADAM (helpfully): "Babe. Before it comes back."
 
-画面：他走到路边，踮脚往街口张望，等车。裹着雨衣的皮包在他背后晃。Emma 留在人行道中间，浑身湿透，头发还在滴水，一道阳光正好照在她身上。她看着他的背影，面无表情。停 1.5 秒以上。切黑。
-He steps to the kerb and cranes up the street for the car, the raincoat-wrapped satchel swinging at his back. Emma stays in the middle of the sidewalk, soaked, hair still dripping, a shaft of sun landing on her. She watches his back. No expression. Hold 1.5 s or longer. Cut to black.
+画面：Emma 看着他，一拍。然后低头，掏出自己的手机，拇指在屏幕上点了几下。镜头留在她身上：浑身湿透，头发还在滴水，一道阳光正好照在她脸上，她在叫车。Adam 已经走到路边，踮脚往街口张望，裹着雨衣的皮包在他背后晃。停 1.5 秒以上。切黑。
+Emma looks at him. A beat. Then she looks down, takes out her own phone and taps the screen a few times. The camera stays on her: soaked, hair still dripping, a shaft of sun landing on her face, ordering the car. Adam has already stepped to the kerb and is craning up the street, the raincoat-wrapped satchel swinging at his back. Hold 1.5 s or longer. Cut to black.
 
 **DATING, UNFORTUNATELY.**（22 到 23 秒，片尾卡）
 
@@ -118,9 +118,9 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 | Hook | S1.1 | 异常事件 | 湿透的女人身边走着一个男人，他的包穿着雨衣；她要叫车，他看一眼手机说"浪漫" | 这人怎么回事 |
 | Setup | S1.1 | 即时目标 | Emma 要离开这场雨 | 代入 |
 | Escalation | S1.2 | 现实阻力 | 她说"那我来叫"，他把那只手牵住，一句"Babe"，变成"散步"；他自己的手机一直亮着 | 察觉不对，还不知道为什么 |
-| Turn | S1.3 | 信息反转 | 雨停了，他说"Surge is gone"，前面所有的"浪漫"一句话解释清楚 | 恍然，好笑 |
-| Punchline | S1.4 | 未完成的答案 | 她问浪漫散步呢，他答"三分钟，完美" | 荒诞 |
-| Reaction | S1.4 | | 车到的时候雨已经停了，阳光落在湿透的她身上 | 共鸣，想吐槽 |
+| Turn | S1.3 | 信息反转 | 雨停了，他说"Surge is gone. You can get an Uber now."，前面所有的"浪漫"一句话解释清楚，而且车让她叫 | 恍然，好笑，再加一层 |
+| Punchline | S1.4 | 未完成的答案 | 她说还以为你喜欢浪漫散步，他说"趁它还没回来" | 荒诞 |
+| Reaction | S1.4 | | 她在阳光里湿着头发叫车，他在路边等 | 共鸣，想吐槽 |
 
 "致命规则"是雨本身：每多走一分钟她就更湿一分，而他在等的东西和她在等的东西不是同一个。
 
@@ -130,15 +130,15 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 
 - "Walking in the rain is romantic" 要说得真心实意，带点哄人的甜。他觉得自己在营造气氛。
 - S1.2 的 "Babe." 和牵手是一回事：温柔、顺手，不是阻止她，是"把散步做完整"。牵完手立刻低头看自己的手机。
-- "Surge is gone" 是全片他最高兴的一刻，像中了小奖。
-- "Three minutes. Perfect." 不是回答她，是在对手机说。他没听出她话里的意思。
+- "Surge is gone. You can get an Uber now." 是全片他最高兴的一刻，像替她争取到了好价钱。说完收起自己的手机，这个动作说明车不是他叫。
+- "Babe. Before it comes back." 是好心提醒，不是催，他真的觉得自己在帮她省钱。
 
 ### Emma
 
 - 第一句是请求，不是抱怨。
 - S1.2 看被牵住的手和他低着的头，这一眼是她察觉的时刻，不用表情放大。
 - "I thought you liked our romantic walk?" 带一点讽刺和无奈，但是轻的，说给他听也说给自己听，不是质问。
-- 结尾不翻白眼，不叹气，站着就行。
+- 结尾看他一拍，然后掏手机叫车。不翻白眼，不叹气。她叫车这个动作就是这一集的"unfortunately"。
 
 ## 06. Production Assets
 
@@ -147,6 +147,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 - 裹着透明雨衣的皮质斜挎包：Part 1 S1.4 定稿图可以做图生图的参考。
 - 两部手机，屏幕都不朝镜头，只有一点光。
 - 配音 7 句：Emma 3 句，Adam 4 句。
+- Emma 结尾用自己的手机叫车，屏幕不朝镜头。
 
 ## 07. Social Media Copy（草稿）
 
@@ -157,7 +158,7 @@ Part 2: The Romantic Walk
 
 **Caption**
 
-He said walking in the rain was romantic. Then the rain stopped.
+He said walking in the rain was romantic. Then the surge ended.
 
 What did someone you dated call "romantic" to avoid paying for something?
 
@@ -170,4 +171,5 @@ Jackie 的大纲（EP5 The Romantic Walk）改了四处：
 - 中段"他不时刷新手机"改成只看一眼，加上她掏手机说"我来叫"、他牵手说"Babe"：回答了"她为什么不自己叫车"，也把"浪漫"的谎言变成一个画面。（Jackie：动作要配台词，不然动画里看不懂她在干什么。）
 - Emma 的结尾问句按 Jackie 的意思改成 "I thought you liked our romantic walk?"，带一点讽刺和无奈。
 - "Surge pricing is gone" 改成 "Surge is gone"，更口语。
-- 结尾在 Emma 的问句后面加了 Adam 一句 "Three minutes. Perfect."，让最后一句话还是他的，Emma 的沉默收尾，和 Part 1 的结构一致。
+- 结尾在 Emma 的问句后面加了 Adam 一句，让最后一句话还是他的，和 Part 1 的结构一致。
+- V3（Jackie 的提议，更过分）：surge 一过，他说的是 "You can get an Uber now"，车让她叫，他收起手机；她问完浪漫散步，他答 "Before it comes back."；结尾是她在阳光里掏手机叫车。
