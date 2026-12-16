@@ -91,7 +91,7 @@ Storyboard frame: {{Image 3}} (first frame)
 References: none. The storyboard frame is the only reference for Emma.
 
 ```
-Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma is exactly the person in the storyboard frame: same face, hair, body proportions and outfit, already soaked as shown. Take all of it from the image. Do not redesign, recolor or restyle anything about her. Only Adam's left arm enters the frame, in the same wet dark navy sleeve he wears in the earlier frames, holding one clear plastic poncho. His face never appears. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions.
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma is exactly the person in the storyboard frame: same face, hair, body proportions and outfit, already soaked as shown. Take all of it from the image. Do not redesign, recolor or restyle anything about her. Only Adam's left arm enters the frame, in the same wet dark navy sleeve he wears in the earlier frames, holding one clear plastic raincoat. His face never appears. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions.
 
 Setting held throughout: medium close-up of Emma alone on the Central Park path in steady rain, exactly as framed in the storyboard, arms folded tight against the cold, looking toward the left edge of frame, the way he ran, waiting: calm, a little unsure what he will come back with.
 
@@ -99,11 +99,11 @@ Transition in: no fade. The clip opens on her small shiver.
 
 [0:00–0:01.5] She waits, eyes on the left edge of frame. A drop runs down her temple. She shifts her weight once.
 
-[0:01.5–0:02.5] Hurried footsteps on wet stone from the left. Her eyes lift. An arm enters from the left edge of frame in a wet dark navy sleeve, a man's hand holding one folded clear plastic poncho. His face and body stay outside the frame.
+[0:01.5–0:02.5] Hurried footsteps on wet stone from the left. Her eyes lift. An arm enters from the left edge of frame in a wet dark navy sleeve, a man's hand holding one folded clear plastic raincoat. His face and body stay outside the frame.
 
 [0:02.5–0:03.5] Her whole face loosens into a small relieved smile. Soft, to herself as much as to him: "Oh, thank God."
 
-[0:03.5–0:04.5] Transition out: she unfolds her arms and reaches her right hand toward the poncho, palm up. At the left edge the hand shakes the poncho open, clear plastic crackling, the open poncho dropping below the frame line.
+[0:03.5–0:04.5] Transition out: she unfolds her arms and reaches her right hand toward the raincoat, palm up. At the left edge the hand shakes the raincoat open, clear plastic crackling, the open raincoat dropping below the frame line.
 
 [0:04.5–0:05] Her hand stays out, open, waiting. The smile holds. End on that.
 
@@ -121,13 +121,13 @@ Storyboard frame: {{Image 4}} (first frame)
 References: none. The storyboard frame is the only reference for the characters.
 
 ```
-Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, outfits, satchel and poncho, already soaked as shown. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static for the whole clip: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions.
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, outfits, satchel and raincoat, already soaked as shown. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static for the whole clip: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions.
 
-Setting held throughout: the same Central Park path in steady rain, two-shot from the waist up, exactly as framed in the storyboard. Adam on the left holds the satchel against his chest with both hands, the clear poncho draped over the whole bag, looking down at it with a small satisfied smile. Emma on the right, her right hand held out between them at waist height, palm up, fingers open, the reach for the poncho stopped in mid-air, face turned to him, brows up, lips slightly parted.
+Setting held throughout: the same Central Park path in steady rain, two-shot from the waist up, exactly as framed in the storyboard. Adam on the left holds the satchel against his chest with both hands, the clear raincoat draped over the whole bag, looking down at it with a small satisfied smile. Emma on the right, her right hand held out between them at waist height, palm up, fingers open, the reach for the raincoat stopped in mid-air, face turned to him, brows up, lips slightly parted.
 
 Transition in: no fade. The clip opens on action: his hands are already smoothing the plastic down over the top of the bag.
 
-[0:00–0:01.5] Adam smooths the poncho over the satchel with both hands, careful, pressing the plastic flat over the flap and buckle, pleased. Emma's hand stays out. Her lips close.
+[0:00–0:01.5] Adam smooths the raincoat over the satchel with both hands, careful, pressing the plastic flat over the flap and buckle, pleased. Emma's hand stays out. Her lips close.
 
 [0:01.5–0:03] He looks up at her and sees the open hand. The smallest pause. His expression does not change: easy, friendly, nothing to apologise for.
 
