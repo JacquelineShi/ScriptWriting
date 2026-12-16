@@ -4,6 +4,7 @@
 
 ## 怎么用
 
+- 每条的标题、Length、Storyboard frame、References 都在复制框里，整块粘进 TapNow。每个节点只挂一张图，就是它自己的分镜图，所以都写 {{Image 1}}。
 - 每条只挂对应的分镜图，不挂角色图。画风、长相、衣服、包全部以图为准，prompt 里只写位置、姿势、表情和手里的东西。
 - 标题后的时间是成片里的位置，方括号里是单条内部的时间。每条最后一段是 hold，生成时长比成片多 1 到 2 秒。模型没有 7 秒档位就选 10 秒。
 - 图里的手机屏幕是空白的光，视频里也保持空白，不要出现任何可读的界面。
@@ -22,13 +23,15 @@
 
 ### S1.1 · The Sidewalk, Heavy Rain · 0:00–0:06
 
+```
+S1.1 · The Sidewalk, Heavy Rain · 0:00–0:06
+
 Length: 7 s (final cut uses the first 6 s) · Format: vertical 9:16
 
 Storyboard frame: {{Image 1}} (first frame)
 
 References: none. The storyboard frame is the only reference for the characters.
 
-```
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and the phone. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. The phone screen stays a blank glow, never readable.
 
 Setting held throughout: the sidewalk along the park railing in heavy rain, exactly as framed in the storyboard, a yellow cab passing in the wet street behind. Emma on the left, arms folded, soaked, her head turned to Adam. Adam on the right, eyes on the path ahead, the wrapped satchel hanging between them, his phone in his right hand at his side, screen toward him. Both walk toward the right. The camera tracks right with them at walking pace so the framing holds.
@@ -52,13 +55,15 @@ Sound: heavy rain, tyres through puddles, footsteps on wet pavement, Emma's voic
 
 ### S1.2 · Hand in Hand · 0:06–0:11
 
+```
+S1.2 · Hand in Hand · 0:06–0:11
+
 Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
 
-Storyboard frame: {{Image 2}} (first frame)
+Storyboard frame: {{Image 1}} (first frame)
 
 References: none. The storyboard frame is the only reference for the characters.
 
-```
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and both phones. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Both phone screens stay a blank glow, never readable.
 
 Setting held throughout: the same sidewalk a little further on, exactly as framed in the storyboard, the rain lighter than before. Emma on the left holds her phone up at chest height, looking down at it. Adam on the right, still walking, head turned to her, his left hand held out toward her palm up, his own phone in his right hand at his side. Both walk toward the right. The camera tracks right with them, then slows as they do.
@@ -82,13 +87,15 @@ Sound: lighter rain, footsteps, distant traffic, Emma's voice (warm, mid-low, na
 
 ### S1.3 · Surge · 0:11–0:16
 
+```
+S1.3 · Surge · 0:11–0:16
+
 Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
 
-Storyboard frame: {{Image 3}} (first frame)
+Storyboard frame: {{Image 1}} (first frame)
 
 References: none. The storyboard frame is the only reference for Adam.
 
-```
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Adam is exactly the person in the storyboard frame: same face, hair, body proportions, soaked outfit, the satchel wrapped in a clear raincoat and the phone. Take all of it from the image. Do not redesign, recolor or restyle anything about him. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. The phone screen stays a blank glow, never readable. Emma does not appear in this shot.
 
 Setting held throughout: medium close-up of Adam alone, exactly as framed in the storyboard, the rain just stopping, the sky opening behind him, light brightening on his wet face. He holds his phone in his right hand, looking down at it, a smile starting.
@@ -110,13 +117,15 @@ Sound: the rain fading out to dripping, distant traffic, Adam's voice (bright, g
 
 ### S1.4 · Before the Surge Comes Back · 0:16–0:24
 
+```
+S1.4 · Before the Surge Comes Back · 0:16–0:24
+
 Length: 10 s (final cut uses the first 8 s) · Format: vertical 9:16
 
-Storyboard frame: {{Image 4}} (first frame)
+Storyboard frame: {{Image 1}} (first frame)
 
 References: none. The storyboard frame is the only reference for the characters.
 
-```
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits and the satchel wrapped in a clear raincoat. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static for the whole clip: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. When a phone appears, its screen stays a blank glow, never readable.
 
 Setting held throughout: wide shot from the front, slightly low, exactly as framed in the storyboard: the sidewalk and park railing running away behind them, sun breaking through the clouds, the last drops falling. Emma on the left faces Adam, hands at her sides, soaked, looking at him. Adam on the right, hands empty, head tipped back, looking up at the sky with a satisfied smile, the wrapped satchel on his shoulder.

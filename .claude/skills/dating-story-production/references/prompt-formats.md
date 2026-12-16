@@ -51,17 +51,23 @@ the script and the later frames switched to it). Do not fight a good accident.
 
 ## 2. Image-to-video prompts (Output 3)
 
-Language: English. Exactly this layout per clip; the prompt itself in one fenced code block:
+Language: English. Exactly this layout per clip. **Everything from the clip title down to the Sound
+line goes inside one fenced code block**, so Jackie copies the whole clip in one click (Jackie,
+2026-12-16). Outside the block, above it, only a markdown heading with the clip name for
+navigation. Each TapNow node has one image attached, its own storyboard frame, so it is always
+`{{Image 1}}`.
 
     ### S1.2 · [Location, beat] · [global start]–[global end]
 
+    ```
+    S1.2 · [Location, beat] · [global start]–[global end]
+
     Length: 5 s (final cut uses the first 4.5 s) · Format: vertical 9:16
 
-    Storyboard frame: {{Image N}} (first frame)
+    Storyboard frame: {{Image 1}} (first frame)
 
     References: none. The storyboard frame is the only reference for the characters.
 
-    ```
     Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on
     cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no
     glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting
@@ -84,6 +90,9 @@ Language: English. Exactly this layout per clip; the prompt itself in one fenced
     Sound: [ambience, synced effects, each voice with a delivery note (natural American English),
     what is absent]. No music, no narration.
     ```
+
+The same applies to storyboard keyframe prompts: the text Jackie pastes is one block; reference
+wiring that she does by hand (which image to attach) stays outside it as a "挂图：" line.
 
 Rules:
 
