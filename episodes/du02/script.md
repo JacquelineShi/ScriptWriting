@@ -11,7 +11,7 @@
 | Series | Dating, Unfortunately. |
 | Mini-series | The Cheap Man · Part 2 |
 | Genre | Relationship Satire / Deadpan Comedy |
-| Duration | 约 25 秒（含 1 秒片尾卡） |
+| Duration | 约 26.5 秒（含 1 秒片尾卡） |
 | Format | 9:16 |
 | Location | 纽约中央公园边缘的人行道，雨中到雨停，秋天 |
 | Characters | Emma、Adam |
@@ -56,8 +56,8 @@ Sound: heavy rain, tyres through puddles in the street.
 
 **6 到 11 秒 · 双人中景，跟拍**
 
-画面：继续走。Emma 从大衣口袋里掏出自己的手机，举到胸前，拇指按在屏幕上。
-They walk on. Emma takes her own phone out of her coat pocket and holds it up at chest height, thumb on the screen.
+画面：两人走到街角，停在人行道边上，一辆黄色出租车从面前溅水驶过。Emma 从大衣口袋里掏出自己的手机，举到胸前，拇指按在屏幕上。
+They reach the street corner and stop at the kerb; a yellow cab splashes past. Emma takes her own phone out of her coat pocket and holds it up at chest height, thumb on the screen.
 
 **对白** Emma（不等他同意）：行，那我来叫。
 EMMA (not waiting for him): "Okay. I'm getting an Uber."
@@ -68,8 +68,8 @@ Adam does not stop. He holds a hand out to her, palm up, gently.
 **对白** Adam（温柔，一个词）：宝贝。
 ADAM (soft, one word): "Babe."
 
-画面：Emma 犹豫了一下，把手机收回口袋，牵住他的手。Adam 立刻低头看自己另一只手里的手机。Emma 看了看牵着的手，又看了看他低着的头。雨开始变小。
-Emma hesitates, puts the phone back in her pocket and takes his hand. Adam immediately looks down at the phone in his other hand. Emma looks at their joined hands, then at his lowered head. The rain begins to ease.
+画面：Emma 犹豫了一下，把手机收回口袋，牵住他的手。Adam 立刻低头看自己另一只手里的手机。两人牵着手站在路边。Emma 看了看牵着的手，又看了看他低着的头。雨开始变小。
+Emma hesitates, puts the phone back in her pocket and takes his hand. Adam immediately looks down at the phone in his other hand. They stand at the kerb, hand in hand. Emma looks at their joined hands, then at his lowered head. The rain begins to ease.
 
 声音：雨声渐弱，脚步声，远处车声。
 Sound: rain thinning, footsteps, distant traffic.

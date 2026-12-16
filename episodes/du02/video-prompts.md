@@ -10,6 +10,10 @@
 - 图里的手机屏幕是空白的光，视频里也保持空白，不要出现任何可读的界面。
 - S1.4 的图里 Emma 的表情偏担忧，视频里让她说话时收成干巴巴的、带一点讽刺的样子。
 
+## S1.2 改用 S1.1 的最后一帧（2026-12-16）
+
+S1.1 生成出来后，两人边走边说，到结尾已经走到街角人行道边上，前面是斑马线和出租车。原来的 S1.2 分镜图是从 S1.1 首帧图生图的，背景位置对不上，而且再往前走就进马路了。所以 S1.2 的首帧改用 S1.1 视频的最后一帧（`S1.2_first_frame_from_S1.1.png`），两人走两步停在路边等，其余动作照旧。S1.1 成片用满 7 秒，全片变成约 26.5 秒（含片尾卡）。原来的 S1.2 分镜图不用了。
+
 ## 剪辑点
 
 | 切 | 上一条结尾 | 下一条开头 |
@@ -24,9 +28,9 @@
 ### S1.1 · The Sidewalk, Heavy Rain · 0:00–0:06
 
 ```
-S1.1 · The Sidewalk, Heavy Rain · 0:00–0:06
+S1.1 · The Sidewalk, Heavy Rain · 0:00–0:07
 
-Length: 7 s (final cut uses the first 6 s) · Format: vertical 9:16
+Length: 7 s (final cut uses all 7 s) · Format: vertical 9:16
 
 Storyboard frame: {{Image 1}} (first frame)
 
@@ -53,42 +57,42 @@ Sound: heavy rain, tyres through puddles, footsteps on wet pavement, Emma's voic
 
 ---
 
-### S1.2 · Hand in Hand · 0:06–0:11
+### S1.2 · Hand in Hand
 
 ```
-S1.2 · Hand in Hand · 0:06–0:11
+S1.2 · Hand in Hand, at the Corner · 0:07–0:12.5
 
-Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
+Length: 7 s (final cut uses the first 5.5 s) · Format: vertical 9:16
 
-Storyboard frame: {{Image 1}} (first frame)
+Storyboard frame: {{Image 1}} (first frame: the last frame of the generated S1.1 clip)
 
-References: none. The storyboard frame is the only reference for the characters.
+References: none. The first frame is the only reference for the characters.
 
-Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and both phones. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Both phone screens stay a blank glow, never readable.
+Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The first frame is the last frame of the previous clip: keep its exact composition, painting style and palette, and continue straight on from it. Emma and Adam are exactly the people in the first frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and his phone. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Both phone screens stay a blank glow, never readable.
 
-Setting held throughout: the same sidewalk a little further on, exactly as framed in the storyboard, the rain lighter than before. Emma on the left holds her phone up at chest height, looking down at it. Adam on the right, still walking, head turned to her, his left hand held out toward her palm up, his own phone in his right hand at his side. Both walk toward the right. The camera tracks right with them, then slows as they do.
+Setting held throughout: the end of the sidewalk at a street corner in steady rain, exactly as in the first frame: the crosswalk stripes on the right, a yellow cab driving past in the street, the park railing and lamp post behind them. Emma on the left, her right hand in her coat pocket. Adam on the right, his phone in his right hand, smiling ahead. They reach the kerb and stop; they do not step into the street. The camera eases to a stop with them and holds.
 
-Transition in: no fade. The clip opens on action: Emma's thumb moves on her screen.
+Transition in: no fade. The clip opens mid-stride, exactly where the previous clip ended, Emma's hand already in her pocket.
 
-[0:00–0:01.2] Eyes on her phone, decided, not asking: "Okay. I'm getting an Uber."
+[0:00–0:01] Two more steps and they stop at the edge of the kerb. The yellow cab passes in front of them, splashing. Emma takes her phone out of her pocket and holds it up at chest height, screen toward her.
 
-[0:01.2–0:02] Adam's open hand waits in front of her. Soft, one word, almost a smile: "Babe."
+[0:01–0:02.2] Thumb on the screen, decided, not asking: "Okay. I'm getting an Uber."
 
-[0:02–0:03.5] Emma hesitates: a glance at his hand, a glance at him. Then she lowers the phone, slides it into her coat pocket and puts her hand in his. Their fingers close.
+[0:02.2–0:03] Adam turns to her and holds out his left hand, palm up, gently. Soft, one word, almost a smile: "Babe."
 
-[0:03.5–0:05] Transition out: the moment her hand is in his, Adam looks down at the phone in his other hand, not at her. Emma looks at their joined hands, then at his lowered head. They walk on. The rain thins.
+[0:03–0:04.5] Emma hesitates: a glance at his hand, a glance at him. Then she lowers the phone, slides it back into her coat pocket and puts her hand in his. Their fingers close.
 
-[0:05–0:06] Hold: walking, hand in hand, his eyes on his phone.
+[0:04.5–0:05.5] Transition out: the moment her hand is in his, Adam looks down at the phone in his other hand, not at her. Emma looks at their joined hands, then at his lowered head. The rain thins.
 
-Sound: lighter rain, footsteps, distant traffic, Emma's voice (warm, mid-low, natural American English, firm), Adam's voice (soft, warm). No music, no narration.
+[0:05.5–0:07] Hold: standing at the kerb, hand in hand, his eyes on his phone, the rain easing.
+
+Sound: steady rain thinning, a cab splashing past, distant traffic, Emma's voice (warm, mid-low, natural American English, firm), Adam's voice (soft, warm). No music, no narration.
 ```
 
----
-
-### S1.3 · Surge · 0:11–0:16
+### S1.3 · Surge · 0:12.5–0:17.5
 
 ```
-S1.3 · Surge · 0:11–0:16
+S1.3 · Surge · 0:12.5–0:17.5
 
 Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
 
@@ -115,10 +119,10 @@ Sound: the rain fading out to dripping, distant traffic, Adam's voice (bright, g
 
 ---
 
-### S1.4 · Before the Surge Comes Back · 0:16–0:24
+### S1.4 · Before the Surge Comes Back · 0:17.5–0:25.5
 
 ```
-S1.4 · Before the Surge Comes Back · 0:16–0:24
+S1.4 · Before the Surge Comes Back · 0:17.5–0:25.5
 
 Length: 10 s (final cut uses the first 8 s) · Format: vertical 9:16
 
