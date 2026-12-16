@@ -99,7 +99,7 @@ S1.3 · Surge · 0:12.5–0:17.5
 
 Length: 6 s (final cut uses the first 5 s) · Format: vertical 9:16
 
-Storyboard frame: {{Image 1}} (first frame)
+Storyboard frame: {{Image 1}} (first frame: the new S1.3 close-up made from the last frame of S1.2)
 
 References: none. The storyboard frame is the only reference for Adam.
 
@@ -107,7 +107,7 @@ Voice reference: {{Audio 1}} is Adam's voice. He speaks in exactly the timbre, p
 
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Adam is exactly the person in the storyboard frame: same face, hair, body proportions, soaked outfit, the satchel wrapped in a clear raincoat and the phone. Take all of it from the image. Do not redesign, recolor or restyle anything about him. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. The phone screen stays a blank glow, never readable. Emma does not appear in this shot.
 
-Setting held throughout: medium close-up of Adam alone, exactly as framed in the storyboard, the rain just stopping, the sky opening behind him, light brightening on his wet face. He holds his phone in his right hand, looking down at it, a smile starting.
+Setting held throughout: medium close-up of Adam alone at the same street corner, exactly as framed in the storyboard: he faces the camera, head tipped slightly toward the left of frame, the brick apartment building and towers behind him, the rain just stopping, the sky opening, light brightening on his wet face. He holds his phone in his right hand at his chest, looking down at it, a smile starting. His left arm hangs toward the lower left, out of frame, where Emma stands.
 
 Transition in: no fade. The clip opens on the last few raindrops and a drip from his hair.
 
