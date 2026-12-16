@@ -2,7 +2,7 @@
 
 **DATING, UNFORTUNATELY.** · The Cheap Man · Part 2 · A Bondary Original
 
-状态：2026-12-16 初稿（V1），待 Jackie 确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
+状态：2026-12-16 V2（按 Jackie 对 S1.2 和结尾问句的意见修改），待确认。紧接 Part 1《The Raincoat》的同一天、同一场雨。
 
 ## 01. Episode Overview
 
@@ -17,7 +17,7 @@
 | Characters | Emma、Adam |
 | Scenes | 1 |
 | Shots | 4 |
-| Dialogue | Natural American English，6 句 |
+| Dialogue | Natural American English，7 句 |
 | Continuity | 和 Part 1 同一天：Emma 驼色大衣湿透，Adam 海军蓝夹克湿透，皮质斜挎包还裹着那件透明雨衣 |
 
 ## 02. Emotional Truth
@@ -54,13 +54,25 @@ Sound: heavy rain, tyres through puddles in the street.
 
 ### S1.2 · Hand in Hand
 
-**5 到 10 秒 · 双人中景，跟拍，无对白**
+**5 到 10 秒 · 双人中景，跟拍**
 
-画面：继续走。Emma 从口袋里掏出自己的手机，刚举到胸前，Adam 很自然地握住她拿手机的那只手，十指相扣，手机被夹在两人掌心之间，他顺势把两人的手甩了甩，像一对散步的情侣。他另一只手里的手机还亮着，他低头看了一眼，没看她。Emma 看了看被握住的手，又看了看他低着的头。雨开始变小。
-They walk on. Emma takes her own phone out of her pocket and lifts it to chest height. Adam takes that hand in his, fingers laced, her phone trapped between their palms, and gives their joined hands a little swing, like a couple on a stroll. The phone in his other hand is still lit. He glances down at it, not at her. Emma looks at their joined hands, then at his lowered head. The rain begins to ease.
+画面：继续走。Emma 从大衣口袋里掏出自己的手机，举到胸前，拇指按在屏幕上，屏幕朝自己。
+They walk on. Emma takes her own phone out of her coat pocket and holds it up at chest height, thumb on the screen, screen toward her.
 
-声音：雨声渐弱，脚步声，远处车声。没有台词。
-Sound: rain thinning, footsteps, distant traffic. No dialogue.
+**对白** Emma（不等他同意）：行，那我来叫。
+EMMA (not waiting for him): "Okay. I'm getting an Uber."
+
+画面：Adam 伸手把她举着手机的那只手握住，连手带手机一起放下来，十指相扣，牵着往前走，还甩了一下，像一对散步的情侣。
+Adam reaches over, closes his hand around hers and the phone, lowers it between them, laces his fingers through hers and walks on holding her hand, with a little swing, like a couple on a stroll.
+
+**对白** Adam（温柔，一个词）：宝贝。
+ADAM (soft, one word): "Babe."
+
+画面：他另一只手里的手机还亮着，他低头看了一眼，没看她。Emma 看了看被牵住的手，又看了看他低着的头。雨开始变小。
+The phone in his other hand is still lit. He glances down at it, not at her. Emma looks at their joined hands, then at his lowered head. The rain begins to ease.
+
+声音：雨声渐弱，脚步声，远处车声。
+Sound: rain thinning, footsteps, distant traffic.
 
 ### S1.3 · Surge
 
@@ -82,8 +94,8 @@ He is already tapping the screen.
 画面：Emma 停下脚步，看着他。停一拍。
 Emma stops walking and looks at him. A beat.
 
-**对白** Emma（平静，不带火气）：那我们的浪漫散步呢？
-EMMA (flat, no heat in it): "What about our romantic walk?"
+**对白** Emma（干巴巴的，一点讽刺，一点无奈）：我还以为你喜欢我们的浪漫散步呢。
+EMMA (dry, a little sarcasm, a little resignation): "I thought you liked our romantic walk?"
 
 画面：Adam 没有抬头，手指还在屏幕上。
 Adam does not look up. His thumb is still on the screen.
@@ -105,7 +117,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 |---|---|---|---|---|
 | Hook | S1.1 | 异常事件 | 湿透的女人身边走着一个男人，他的包穿着雨衣；她要叫车，他看一眼手机说"浪漫" | 这人怎么回事 |
 | Setup | S1.1 | 即时目标 | Emma 要离开这场雨 | 代入 |
-| Escalation | S1.2 | 现实阻力 | 她想自己叫车，他把那只手牵住，变成"散步"；他自己的手机一直亮着 | 察觉不对，还不知道为什么 |
+| Escalation | S1.2 | 现实阻力 | 她说"那我来叫"，他把那只手牵住，一句"Babe"，变成"散步"；他自己的手机一直亮着 | 察觉不对，还不知道为什么 |
 | Turn | S1.3 | 信息反转 | 雨停了，他说"Surge is gone"，前面所有的"浪漫"一句话解释清楚 | 恍然，好笑 |
 | Punchline | S1.4 | 未完成的答案 | 她问浪漫散步呢，他答"三分钟，完美" | 荒诞 |
 | Reaction | S1.4 | | 车到的时候雨已经停了，阳光落在湿透的她身上 | 共鸣，想吐槽 |
@@ -117,15 +129,15 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 ### Adam
 
 - "Walking in the rain is romantic" 要说得真心实意，带点哄人的甜。他觉得自己在营造气氛。
-- S1.2 牵手是顺手、自然的，不是阻止她，是"把散步做完整"。牵完手立刻低头看自己的手机。
+- S1.2 的 "Babe." 和牵手是一回事：温柔、顺手，不是阻止她，是"把散步做完整"。牵完手立刻低头看自己的手机。
 - "Surge is gone" 是全片他最高兴的一刻，像中了小奖。
-- "Three minutes. Perfect." 不是回答她，是在对手机说。他没听出她在问什么。
+- "Three minutes. Perfect." 不是回答她，是在对手机说。他没听出她话里的意思。
 
 ### Emma
 
 - 第一句是请求，不是抱怨。
 - S1.2 看被牵住的手和他低着的头，这一眼是她察觉的时刻，不用表情放大。
-- "What about our romantic walk?" 是平的，像在确认一件事实，不是讽刺腔。
+- "I thought you liked our romantic walk?" 带一点讽刺和无奈，但是轻的，说给他听也说给自己听，不是质问。
 - 结尾不翻白眼，不叹气，站着就行。
 
 ## 06. Production Assets
@@ -134,7 +146,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 - Emma、Adam：和 Part 1 的湿透版完全一致，不换衣服。
 - 裹着透明雨衣的皮质斜挎包：Part 1 S1.4 定稿图可以做图生图的参考。
 - 两部手机，屏幕都不朝镜头，只有一点光。
-- 配音 6 句：Emma 2 句，Adam 4 句。
+- 配音 7 句：Emma 3 句，Adam 4 句。
 
 ## 07. Social Media Copy（草稿）
 
@@ -155,6 +167,7 @@ What did someone you dated call "romantic" to avoid paying for something?
 
 Jackie 的大纲（EP5 The Romantic Walk）改了四处：
 - 第一句台词压到 1 秒内，开场帧带上裹着雨衣的包，冷启动观众第一眼就有异常。
-- 中段"他不时刷新手机"改成只看一眼，加上她掏手机、他牵手这个动作：回答了"她为什么不自己叫车"，也把"浪漫"的谎言变成一个画面。
+- 中段"他不时刷新手机"改成只看一眼，加上她掏手机说"我来叫"、他牵手说"Babe"：回答了"她为什么不自己叫车"，也把"浪漫"的谎言变成一个画面。（Jackie：动作要配台词，不然动画里看不懂她在干什么。）
+- Emma 的结尾问句按 Jackie 的意思改成 "I thought you liked our romantic walk?"，带一点讽刺和无奈。
 - "Surge pricing is gone" 改成 "Surge is gone"，更口语。
 - 结尾在 Emma 的问句后面加了 Adam 一句 "Three minutes. Perfect."，让最后一句话还是他的，Emma 的沉默收尾，和 Part 1 的结构一致。
