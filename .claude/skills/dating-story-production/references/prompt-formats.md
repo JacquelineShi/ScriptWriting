@@ -45,6 +45,25 @@ Content rules:
   can look back and find it.
 - Write wet/dry, day/night and other state changes explicitly per frame.
 
+### Shot design across the episode (Jackie, 2026-12-16)
+
+Before writing the keyframe prompts, lay out the shot list as a table: shot, size, angle, camera
+move, what this shot is for. Then read the table top to bottom and check whether consecutive
+shots are all the same setup (same side, same size, same two people in the same frame). On DU. 02
+the first draft had four side-on waist-up two-shots in a row for 25 s; Jackie caught it.
+
+- Short video is the medium: viewers' tolerance for one unchanging setup is low. A 20 to 25 s
+  episode with four shots usually wants at least two different sizes and one change of angle.
+- Vary by purpose, not for its own sake: a close single when a beat belongs to one face (her
+  hesitation, his delight), a wide when the ending is about someone being left alone in space,
+  a tracking two-shot when the point is two people moving together.
+- A long take or a repeated setup is allowed when the story earns it (a deadpan hold, a scene
+  that plays better uncut). Say why in the shot table; if there is no reason, change the shot.
+- Keep screen direction and eyelines consistent across the changes, and plan the cut points
+  (what ends one shot, what opens the next) at the same time.
+- Singles are cheap: image-to-image from the approved two-shot, with the same frame as the
+  reference. A new wide or a new angle is a new composition and may need more attempts.
+
 After Jackie sends a generated frame: look at it, then adapt the later prompts and the script to what
 the model actually drew (DU. 01: the backpack came out as a crossbody satchel, which was better, so
 the script and the later frames switched to it). Do not fight a good accident.
