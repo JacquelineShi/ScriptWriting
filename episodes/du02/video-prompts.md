@@ -5,6 +5,7 @@
 ## 怎么用
 
 - 每条的标题、Length、Storyboard frame、References 都在复制框里，整块粘进 TapNow。每个节点只挂一张图，就是它自己的分镜图，所以都写 {{Image 1}}。
+- 声音参考：S1.2 和 S1.4 挂两段音频，顺序固定，第一段 `voice_refs/emma_voice_ref.mp3`，第二段 `voice_refs/adam_voice_ref.mp3`；S1.3 只有 Adam 说话，只挂他的一段。prompt 里的 {{Audio N}} 换成 TapNow 插入的实际标签。S1.1 已经生成，不用重做。
 - 每条只挂对应的分镜图，不挂角色图。画风、长相、衣服、包全部以图为准，prompt 里只写位置、姿势、表情和手里的东西。
 - 标题后的时间是成片里的位置，方括号里是单条内部的时间。每条最后一段是 hold，生成时长比成片多 1 到 2 秒。模型没有 7 秒档位就选 10 秒。
 - 图里的手机屏幕是空白的光，视频里也保持空白，不要出现任何可读的界面。
@@ -68,6 +69,8 @@ Storyboard frame: {{Image 1}} (first frame: the last frame of the generated S1.1
 
 References: none. The first frame is the only reference for the characters.
 
+Voice references: {{Audio 1}} is Emma's voice and {{Audio 2}} is Adam's voice. Each character speaks in exactly the timbre, pitch and accent of their reference; do not change either voice. The delivery notes below change only the tone, never the voice.
+
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The first frame is the last frame of the previous clip: keep its exact composition, painting style and palette, and continue straight on from it. Emma and Adam are exactly the people in the first frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and his phone. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Both phone screens stay a blank glow, never readable.
 
 Setting held throughout: the end of the sidewalk at a street corner in steady rain, exactly as in the first frame: the crosswalk stripes on the right, a yellow cab driving past in the street, the park railing and lamp post behind them. Emma on the left, her right hand in her coat pocket. Adam on the right, his phone in his right hand, smiling ahead. They slow down and stop right where they are, at the edge of the kerb; they never step forward into the street. The camera eases to a stop with them and holds.
@@ -86,7 +89,7 @@ Transition in: no fade. The clip opens mid-stride, exactly where the previous cl
 
 [0:05.5–0:07] Hold: standing at the kerb, hand in hand, his eyes on his phone, the rain easing.
 
-Sound: steady rain thinning, a cab splashing past, distant traffic, Emma's voice (warm, mid-low, natural American English, firm), Adam's voice (soft, warm). No music, no narration.
+Sound: steady rain thinning, a cab splashing past, distant traffic, Emma's voice exactly as in her voice reference (a woman in her early thirties, warm mid-low, natural American English), Adam's voice exactly as in his voice reference (a man in his early thirties, calm and easy, natural American English). No music, no narration.
 ```
 
 ### S1.3 · Surge · 0:12.5–0:17.5
@@ -100,6 +103,8 @@ Storyboard frame: {{Image 1}} (first frame)
 
 References: none. The storyboard frame is the only reference for Adam.
 
+Voice reference: {{Audio 1}} is Adam's voice. He speaks in exactly the timbre, pitch and accent of the reference; do not change his voice. The delivery notes below change only the tone, never the voice.
+
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Adam is exactly the person in the storyboard frame: same face, hair, body proportions, soaked outfit, the satchel wrapped in a clear raincoat and the phone. Take all of it from the image. Do not redesign, recolor or restyle anything about him. One continuous shot, camera static: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. The phone screen stays a blank glow, never readable. Emma does not appear in this shot.
 
 Setting held throughout: medium close-up of Adam alone, exactly as framed in the storyboard, the rain just stopping, the sky opening behind him, light brightening on his wet face. He holds his phone in his right hand, looking down at it, a smile starting.
@@ -108,13 +113,13 @@ Transition in: no fade. The clip opens on the last few raindrops and a drip from
 
 [0:00–0:01] The rain stops. The light on his face warms. His eyes move over the screen and his smile widens into real delight.
 
-[0:01–0:03] Looking at the phone, then up and off to the left, to Emma, announcing good news: "Oh! Surge is gone. You can get an Uber now."
+[0:01–0:03] Looking at the phone, then up and off to the left, to Emma, bright and genuinely delighted, announcing good news: "Oh! Surge is gone. You can get an Uber now."
 
 [0:03–0:04.5] Transition out: he slides the phone into his jacket pocket, done, and tips his head back to look up at the sky, pleased, the wrapped satchel settling at his hip.
 
 [0:04.5–0:06] Hold: face up to the sky, a small satisfied smile, drops falling from the leaves behind him.
 
-Sound: the rain fading out to dripping, distant traffic, Adam's voice (bright, genuinely delighted, natural American English). No music, no narration.
+Sound: the rain fading out to dripping, distant traffic, Adam's voice exactly as in his voice reference (a man in his early thirties, calm and easy, natural American English). No music, no narration.
 ```
 
 ---
@@ -129,6 +134,8 @@ Length: 10 s (final cut uses the first 8 s) · Format: vertical 9:16
 Storyboard frame: {{Image 1}} (first frame)
 
 References: none. The storyboard frame is the only reference for the characters.
+
+Voice references: {{Audio 1}} is Emma's voice and {{Audio 2}} is Adam's voice. Each character speaks in exactly the timbre, pitch and accent of their reference; do not change either voice. The delivery notes below change only the tone, never the voice.
 
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits and the satchel wrapped in a clear raincoat. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static for the whole clip: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. When a phone appears, its screen stays a blank glow, never readable.
 
@@ -148,5 +155,5 @@ Transition in: no fade. The clip opens on action: Adam is still looking up; Emma
 
 [0:08–0:10] Hold on her, unmoving but for the thumb, drops falling from the trees. End on that.
 
-Sound: dripping after rain, distant traffic, Emma's voice (warm, mid-low, natural American English, dry), Adam's voice (helpful, easy), his footsteps walking away on wet pavement, then one soft phone tap. No music, no narration.
+Sound: dripping after rain, distant traffic, Emma's voice exactly as in her voice reference (a woman in her early thirties, warm mid-low, natural American English), Adam's voice exactly as in his voice reference (a man in his early thirties, calm and easy, natural American English), his footsteps walking away on wet pavement, then one soft phone tap. No music, no narration.
 ```

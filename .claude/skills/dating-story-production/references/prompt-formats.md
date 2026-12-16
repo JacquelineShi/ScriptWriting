@@ -145,7 +145,34 @@ Rules:
 - Dialogue is voiced by the video model. Use common words the model can pronounce. Seedance said
   "ponomas" for "ponchos" (DU. 01, 2026-12-16); the line became "raincoats". Avoid rare nouns,
   brand names and unusual proper names in spoken lines, or test them first.
-- Every line gets a delivery note in the beat where it is spoken, and a voice note in the Sound line.
+- Every line gets a delivery note in the beat where it is spoken. The Sound line carries each character's fixed voice description (see Voice consistency below), identical in every clip.
+
+### Voice consistency across clips (Jackie, 2026-12-16)
+
+Each clip is generated on its own and the model re-guesses every voice from the picture and the
+words in the prompt; in DU. 02 Emma's voice changed between S1.1 and S1.2. Three rules:
+
+- **Voice reference audio.** TapNow's Seedance node takes up to 3 audio references (the music-note
+  slot in "Select references from canvas", next to 9 images and 3 videos). Once a clip has a voice
+  Jackie likes, cut a clean 2 to 4 s sample of each speaking character from it (ffmpeg with `-ss`
+  before `-i`, so the fades land on the cut), check it by transcription, save it under
+  `episodes/<ep>/voice_refs/`, and send it to Jackie. Emma's reference should come from the
+  earliest approved episode so she sounds the same across episodes. Avoid samples with music;
+  ambience from the scene is acceptable for the same location, cleaner samples are better indoors.
+- **Wire it in the prompt**, right after the References line, inside the copy block:
+  `Voice references: {{Audio 1}} is Emma's voice and {{Audio 2}} is Adam's voice. Each character
+  speaks in exactly the timbre, pitch and accent of their reference; do not change either voice.
+  The delivery notes below change only the tone, never the voice.` Attach only the voices that
+  speak in that clip, in the order the line names them. Tell Jackie to replace `{{Audio N}}` with
+  the tags TapNow inserts if they differ.
+- **One fixed voice description per character, word for word in every clip's Sound line**, e.g.
+  `Emma's voice exactly as in her voice reference (a woman in her early thirties, warm mid-low,
+  natural American English)`. Put tone (firm, dry, delighted) in the timed beat where the line is
+  spoken, never in the voice description: changing adjectives there invites the model to change
+  the voice.
+
+If a voice still drifts: regenerate, or swap the voice in the edit with a speech-to-speech voice
+changer (keeps delivery and lip timing). The second is post-production; offer it, do not assume it.
 
 ## 3. Reviewing generated clips
 
