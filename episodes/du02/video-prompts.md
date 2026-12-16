@@ -70,11 +70,11 @@ References: none. The first frame is the only reference for the characters.
 
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The first frame is the last frame of the previous clip: keep its exact composition, painting style and palette, and continue straight on from it. Emma and Adam are exactly the people in the first frame: same faces, hair, body proportions, soaked outfits, the satchel wrapped in a clear raincoat and his phone. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. Both phone screens stay a blank glow, never readable.
 
-Setting held throughout: the end of the sidewalk at a street corner in steady rain, exactly as in the first frame: the crosswalk stripes on the right, a yellow cab driving past in the street, the park railing and lamp post behind them. Emma on the left, her right hand in her coat pocket. Adam on the right, his phone in his right hand, smiling ahead. They reach the kerb and stop; they do not step into the street. The camera eases to a stop with them and holds.
+Setting held throughout: the end of the sidewalk at a street corner in steady rain, exactly as in the first frame: the crosswalk stripes on the right, a yellow cab driving past in the street, the park railing and lamp post behind them. Emma on the left, her right hand in her coat pocket. Adam on the right, his phone in his right hand, smiling ahead. They slow down and stop right where they are, at the edge of the kerb; they never step forward into the street. The camera eases to a stop with them and holds.
 
 Transition in: no fade. The clip opens mid-stride, exactly where the previous clip ended, Emma's hand already in her pocket.
 
-[0:00–0:01] Two more steps and they stop at the edge of the kerb. The yellow cab passes in front of them, splashing. Emma takes her phone out of her pocket and holds it up at chest height, screen toward her.
+[0:00–0:01] They slow and stop on the spot, at the kerb. The yellow cab passes in front of them, splashing. Emma takes her phone out of her pocket and holds it up at chest height, screen toward her.
 
 [0:01–0:02.2] Thumb on the screen, decided, not asking: "Okay. I'm getting an Uber."
 
