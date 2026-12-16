@@ -1,0 +1,13 @@
+{
+ "episode": 1,
+ "series": "DATING, UNFORTUNATELY.",
+ "title": ["The Cheap Man", "Part 1"],
+ "cta": "follow for more of modern dating, unfortunately",
+ "clips": ["clips/S1.1.mp4", "clips/S1.2.mp4", "clips/S1.3.mp4", "clips/S1.4_trim.mp4"],
+ "labels": [],
+ "dissolve_into": [],
+ "pop_fix": [1, 3],
+ "end_card_seconds": 1.0,
+ "cover_first_frame": false,
+ "cover": {"art": "cover_S1.2.webp", "zoom": 1.0, "x": 0, "y": -120, "top_scrim": 0.3}
+}

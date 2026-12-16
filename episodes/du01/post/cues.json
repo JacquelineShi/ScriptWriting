@@ -1,0 +1,7 @@
+[
+ {"t0": 0.0,  "t1": 1.57,  "text": "Should we get raincoats?", "inner": false},
+ {"t0": 1.74, "t1": 3.78,  "text": "Three bucks? It's just water.", "inner": false},
+ {"t0": 6.66, "t1": 8.69,  "text": "Okay. Wait here.", "inner": false},
+ {"t0": 12.06,"t1": 13.97, "text": "Oh, thank God.", "inner": false},
+ {"t0": 18.34,"t1": 19.9,  "text": "It's leather.", "inner": false}
+]

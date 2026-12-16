@@ -25,7 +25,7 @@ The pearl-pink block runs from `#fef5f8` to `#fbeff5`. `top_scrim` adds a brown-
 
 ## End card, 1080x1920
 
-`assets/end_card_template.png` is the EP01 end card with its episode label and title removed (background, hearts, logo, divider kept). Its bottom line reads "follow for more stories of love and its uncertainties" (Satoshi 400, 34.6 px, `#6a7182`, ink from y 1452), replacing EP01's "follow for more thoughts on love and dating" (Jackie, 2026-12-15). The new text goes on at: series label 29 px at top 1073, title 76 px at tops 1124 and 1206. In the video it shows for 1 s after the last shot, fading in over 0.2 s.
+`assets/end_card_template.png` is the EP01 end card with its episode label and title removed (background, hearts, logo, divider kept). Its bottom line reads "follow for more stories of love and its uncertainties" (Satoshi 400, 34.6 px, `#6a7182`, ink from y 1452), replacing EP01's "follow for more thoughts on love and dating" (Jackie, 2026-12-15). `assets/end_card_blank.png` is the same card with that line painted out (rows 1426 to 1506 interpolated); `render.js` uses it whenever `episode.json` sets a different `cta` and draws the line as text at top 1446. The new text goes on at: series label 29 px at top 1073, title 76 px at tops 1124 and 1206. In the video it shows for 1 s after the last shot, fading in over 0.2 s.
 
 ## Text on the video (designed on a 720x1280 canvas, scaled to the video's size)
 

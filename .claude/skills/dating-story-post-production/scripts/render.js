@@ -32,7 +32,11 @@ if (!mode || !episodePath || !work) { console.error('usage: node render.js overl
 const ep = JSON.parse(fs.readFileSync(episodePath, 'utf8'));
 const epDir = path.dirname(path.resolve(episodePath));
 const tag = 'EP' + String(ep.episode).padStart(2, '0');
-const seriesLabel = `LOVE &amp; OTHER UNCERTAINTIES · EP. ${String(ep.episode).padStart(2, '0')}`;
+// "series" and "cta" in episode.json select the series; the defaults are Love & Other Uncertainties.
+const seriesName = ep.series || 'LOVE & OTHER UNCERTAINTIES';
+const seriesLabel = `${esc(seriesName)} · EP. ${String(ep.episode).padStart(2, '0')}`;
+const DEFAULT_CTA = 'follow for more stories of love and its uncertainties';
+const cta = ep.cta || DEFAULT_CTA;
 const [line1, line2] = ep.title;
 
 // Shrinks both title lines together if either is wider than the space available, so long titles still fit.
@@ -95,8 +99,12 @@ font:500 35px/1.24 'Satoshi';color:#fff;${c.inner ? 'font-style:italic;' : ''}le
   }
 
   if (mode === 'endcard') {
-    // The template already holds the background, hearts, logo, divider and the "follow for more..." line.
-    const html = `<img src="${uri(path.join(ASSETS, 'end_card_template.png'))}" style="position:absolute;left:0;top:0;width:1080px;height:1920px">` + stillTitle(1073, 1124, 1206, 76);
+    // end_card_template.png holds the background, hearts, logo, divider and the Love & Other Uncertainties line.
+    // Any other CTA goes on end_card_blank.png (the same card with that line painted out), set in the same type.
+    const own = cta === DEFAULT_CTA;
+    const bg = path.join(ASSETS, own ? 'end_card_template.png' : 'end_card_blank.png');
+    const ctaHtml = own ? '' : `<div class="c" style="top:1446px;font:400 34.6px/1 'Satoshi';color:#6a7182;white-space:nowrap">${esc(cta)}</div>`;
+    const html = `<img src="${uri(bg)}" style="position:absolute;left:0;top:0;width:1080px;height:1920px">` + ctaHtml + stillTitle(1073, 1124, 1206, 76);
     await shot(browser, { width: 1080, height: 1920, html, fitMax: 940, out: path.join(work, 'out', `${tag}_end_card.png`) });
     const tlFile = path.join(work, 'timeline.json');
     const vw = fs.existsSync(tlFile) ? JSON.parse(fs.readFileSync(tlFile, 'utf8')).width : 720;

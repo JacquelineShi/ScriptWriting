@@ -4,7 +4,7 @@ description: Finish an episode of Love & Other Uncertainties (Bondary Originals'
 compatibility: Needs a shell with ffmpeg, Python 3 (numpy, Pillow), Node with Playwright and Chromium, and for subtitles `pip install faster-whisper` with network access to download its speech model.
 ---
 
-# Love & Other Uncertainties: post-production
+# Bondary animated series: post-production (Love & Other Uncertainties; Dating, Unfortunately.)
 
 The clips come from a video generator (TapNow) one scene at a time. Each clip is fine on its own; the problems appear where they meet. Most of the work here is making the joins invisible, then dressing the film in the series' text and stills. Regenerating a clip costs the user credits, so fix what can be fixed in post and ask before suggesting a new generation.
 
@@ -60,6 +60,7 @@ Write `episode.json` next to the work folder. Clip paths may be absolute or rela
 }
 ```
 
+- `series` and `cta`: the series label and the end-card line. Leave both out for Love & Other Uncertainties (defaults: "LOVE & OTHER UNCERTAINTIES" and "follow for more stories of love and its uncertainties"). For **Dating, Unfortunately.** always set `"series": "DATING, UNFORTUNATELY."` and the CTA Jackie chose; never show the Love & Other Uncertainties name on a Dating, Unfortunately. episode. Any CTA other than the default is set as text on `assets/end_card_blank.png` (the same card with the old line painted out) in the same Satoshi 34.6 px, `#6a7182`. Dating, Unfortunately. titles are the mini-series and the part, e.g. `["The Cheap Man", "Part 1"]`; work in `episodes/duNN/post/` and name the delivered files `DUNN_...` so they do not collide with the drama series' `EPNN_...`.
 - `cover_first_frame`: off by default and off for this user (see "Cover" above). When on, it puts the cover on frame 0 of both finished videos and needs the cover rendered first (step 4).
 
 - `labels`: leave empty unless the script has on-screen text. `"clip": N` shows it when clip N starts; use `"at": seconds` for any other moment, and `"seconds"` to change how long it stays.
