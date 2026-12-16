@@ -87,7 +87,7 @@ ADAM (genuinely delighted, announcing good news): "Oh! Surge is gone. You can ge
 画面：他把自己的手机收进口袋，事情办完了。
 He slides his own phone into his pocket. Done.
 
-### S1.4 · Before It Comes Back
+### S1.4 · Before the Surge Comes Back
 
 **15 到 23 秒 · 双人中景，机位固定**
 
@@ -100,8 +100,8 @@ EMMA (dry, a little sarcasm, a little resignation): "I thought you liked our rom
 画面：Adam 抬头看了看天，又看看她，像在提醒她一件实际的事。
 Adam glances up at the sky, then at her, as if reminding her of something practical.
 
-**对白** Adam（好心地）：宝贝，趁它还没回来。
-ADAM (helpfully): "Babe. Before it comes back."
+**对白** Adam（好心地）：宝贝，趁高峰价还没回来。
+ADAM (helpfully): "Babe. Before the surge comes back."
 
 画面：Emma 看着他，一拍。然后低头，掏出自己的手机，拇指在屏幕上点了几下。镜头留在她身上：浑身湿透，头发还在滴水，一道阳光正好照在她脸上，她在叫车。Adam 已经走到路边，踮脚往街口张望，裹着雨衣的皮包在他背后晃。停 1.5 秒以上。切黑。
 Emma looks at him. A beat. Then she looks down, takes out her own phone and taps the screen a few times. The camera stays on her: soaked, hair still dripping, a shaft of sun landing on her face, ordering the car. Adam has already stepped to the kerb and is craning up the street, the raincoat-wrapped satchel swinging at his back. Hold 1.5 s or longer. Cut to black.
@@ -119,7 +119,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 | Setup | S1.1 | 即时目标 | Emma 要离开这场雨 | 代入 |
 | Escalation | S1.2 | 现实阻力 | 她说"那我来叫"，他把那只手牵住，一句"Babe"，变成"散步"；他自己的手机一直亮着 | 察觉不对，还不知道为什么 |
 | Turn | S1.3 | 信息反转 | 雨停了，他说"Surge is gone. You can get an Uber now."，前面所有的"浪漫"一句话解释清楚，而且车让她叫 | 恍然，好笑，再加一层 |
-| Punchline | S1.4 | 未完成的答案 | 她说还以为你喜欢浪漫散步，他说"趁它还没回来" | 荒诞 |
+| Punchline | S1.4 | 未完成的答案 | 她说还以为你喜欢浪漫散步，他说"趁高峰价还没回来" | 荒诞 |
 | Reaction | S1.4 | | 她在阳光里湿着头发叫车，他在路边等 | 共鸣，想吐槽 |
 
 "致命规则"是雨本身：每多走一分钟她就更湿一分，而他在等的东西和她在等的东西不是同一个。
@@ -131,7 +131,7 @@ Sound: dripping after rain, a car approaching in the distance, one soft phone ch
 - "Walking in the rain is romantic" 要说得真心实意，带点哄人的甜。他觉得自己在营造气氛。
 - S1.2 的 "Babe." 和牵手是一回事：温柔、顺手，不是阻止她，是"把散步做完整"。牵完手立刻低头看自己的手机。
 - "Surge is gone. You can get an Uber now." 是全片他最高兴的一刻，像替她争取到了好价钱。说完收起自己的手机，这个动作说明车不是他叫。
-- "Babe. Before it comes back." 是好心提醒，不是催，他真的觉得自己在帮她省钱。
+- "Babe. Before the surge comes back." 是好心提醒，不是催，他真的觉得自己在帮她省钱。
 
 ### Emma
 
@@ -172,4 +172,4 @@ Jackie 的大纲（EP5 The Romantic Walk）改了四处：
 - Emma 的结尾问句按 Jackie 的意思改成 "I thought you liked our romantic walk?"，带一点讽刺和无奈。
 - "Surge pricing is gone" 改成 "Surge is gone"，更口语。
 - 结尾在 Emma 的问句后面加了 Adam 一句，让最后一句话还是他的，和 Part 1 的结构一致。
-- V3（Jackie 的提议，更过分）：surge 一过，他说的是 "You can get an Uber now"，车让她叫，他收起手机；她问完浪漫散步，他答 "Before it comes back."；结尾是她在阳光里掏手机叫车。
+- V3（Jackie 的提议，更过分）：surge 一过，他说的是 "You can get an Uber now"，车让她叫，他收起手机；她问完浪漫散步，他答 "Before the surge comes back."；结尾是她在阳光里掏手机叫车。
