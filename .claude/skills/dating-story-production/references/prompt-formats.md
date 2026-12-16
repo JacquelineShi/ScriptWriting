@@ -64,6 +64,20 @@ the first draft had four side-on waist-up two-shots in a row for 25 s; Jackie ca
 - Singles are cheap: image-to-image from the approved two-shot, with the same frame as the
   reference. A new wide or a new angle is a new composition and may need more attempts.
 
+### Walking and tracking shots move the scene (DU. 02, 2026-12-16)
+
+A clip in which the characters walk ends somewhere else than it began: the background has moved
+on, and they may have reached a kerb, a door or a wall. A next keyframe made image-to-image from
+the walking clip's first frame will not match its end. When two consecutive clips continue the
+same walk:
+
+- Use the last frame of the generated walking clip as the next clip's first frame (export it
+  with ffmpeg and send it to Jackie). Check it is clean first: faces sharp, hands intact.
+- Read where the walk ended before writing the next clip. If they have run out of path, the next
+  clip stops them there (DU. 02: they reach the corner and wait at the kerb) instead of walking on.
+- Better still, plan it in the shot list: end a walking shot on a stop, or follow it with a
+  different size or angle so the background does not have to match.
+
 After Jackie sends a generated frame: look at it, then adapt the later prompts and the script to what
 the model actually drew (DU. 01: the backpack came out as a crossbody satchel, which was better, so
 the script and the later frames switched to it). Do not fight a good accident.
