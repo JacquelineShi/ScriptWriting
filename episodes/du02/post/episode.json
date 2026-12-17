@@ -1,13 +1,29 @@
 {
  "episode": 2,
  "series": "DATING, UNFORTUNATELY.",
- "title": ["The Cheap Man", "Part 2"],
+ "title": [
+  "The Cheap Man",
+  "Part 2"
+ ],
  "cta": "follow for more of modern dating, unfortunately",
- "clips": ["01.mov", "02.mov", "03.mov", "04.mov"],
+ "clips": [
+  "01.mov",
+  "02.mov",
+  "03.mov",
+  "04.mov"
+ ],
  "labels": [],
- "dissolve_into": [2],
+ "dissolve_into": [
+  2
+ ],
  "pop_fix": [],
  "end_card_seconds": 1.0,
  "cover_first_frame": false,
- "cover": {"art": "cover_art.webp", "zoom": 1.0, "x": 0, "y": -150, "top_scrim": 0.3}
+ "cover": {
+  "art": "cover_B.png (frame at 1.8 s of S1.4, upscaled to 1080x1920)",
+  "zoom": 1.35,
+  "x": -190,
+  "y": -420,
+  "top_scrim": 0.35
+ }
 }
