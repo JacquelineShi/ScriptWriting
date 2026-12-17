@@ -21,7 +21,7 @@ S1.1 生成出来后，两人边走边说，到结尾已经走到街角人行道
 |---|---|---|
 | S1.1 → S1.2 | Emma 松开抱着的手臂，手伸向大衣口袋 | Emma 已经把手机举在胸前 |
 | S1.2 → S1.3 | 两人牵着手走，Adam 低头看自己的手机，雨变小 | Adam 单人，看手机，雨刚停 |
-| S1.3 → S1.4 | 他把手机收进口袋，抬头看天 | 宽景，他正看着天，双手空着 |
+| S1.3 → S1.4 | 他把手机收进口袋，仰头看天 | 同一街角的正面宽景，他还在仰头看天，手插在口袋里（S1.4 首帧用 S1.2、S1.3 的最后一帧加原 S1.4 构图图生图） |
 | S1.4 → 片尾 | Emma 一个人在阳光里叫车 | 切黑，DATING, UNFORTUNATELY. |
 
 ---
@@ -131,7 +131,7 @@ S1.4 · Before the Surge Comes Back · 0:17.5–0:25.5
 
 Length: 10 s (final cut uses the first 8 s) · Format: vertical 9:16
 
-Storyboard frame: {{Image 1}} (first frame)
+Storyboard frame: {{Image 1}} (first frame: the new S1.4 wide made from the last frames of S1.2 and S1.3)
 
 References: none. The storyboard frame is the only reference for the characters.
 
@@ -139,7 +139,7 @@ Voice references: {{Audio 1}} is Emma's voice and {{Audio 2}} is Adam's voice. E
 
 Vertical 9:16 cinematic 2D animated short, hand-painted gouache and soft watercolor wash on cold-press paper grain, fine pencil contour, flat-lit matte brushwork, crisp clean edges, no glossy 3D shading. The storyboard frame is the first frame: keep its exact composition, painting style and palette. Emma and Adam are exactly the people in the storyboard frame: same faces, hair, body proportions, soaked outfits and the satchel wrapped in a clear raincoat. Take all of it from the image. Do not redesign, recolor or restyle anything about them. One continuous shot, camera static for the whole clip: no cuts, fades or dissolves inside the clip. No on-screen text, no subtitles, no captions. When a phone appears, its screen stays a blank glow, never readable.
 
-Setting held throughout: wide shot from the front, slightly low, exactly as framed in the storyboard: the sidewalk and park railing running away behind them, sun breaking through the clouds, the last drops falling. Emma on the left faces Adam, hands at her sides, soaked, looking at him. Adam on the right, hands empty, head tipped back, looking up at the sky with a satisfied smile, the wrapped satchel on his shoulder.
+Setting held throughout: the same street corner, wide shot from the front, slightly low, exactly as framed in the storyboard: the crosswalk and wet street behind them, the brick apartment building and towers behind on the right, a lamp post and yellow trees on the left, sun breaking through the clouds, the last drops falling from the leaves. Emma on the left, hands at her sides, soaked, head turned to Adam, looking at him. Adam on the right, his right hand in his jacket pocket, head tipped back, looking up at the sky with a satisfied smile, the wrapped satchel on his shoulder.
 
 Transition in: no fade. The clip opens on action: Adam is still looking up; Emma's eyes are already on him.
 
@@ -149,9 +149,9 @@ Transition in: no fade. The clip opens on action: Adam is still looking up; Emma
 
 [0:03–0:04.5] Adam glances from the sky to her, friendly, as if reminding her of something practical: "Babe. Before the surge comes back."
 
-[0:04.5–0:06] Emma looks at him one beat longer. Then she looks down, takes her phone out of her coat pocket and taps the screen a few times. Adam turns and walks toward the kerb, out of the right edge of frame, the wrapped satchel swinging at his back.
+[0:04.5–0:06] Emma looks at him one beat longer. Then she looks down, takes her phone out of her coat pocket and taps the screen a few times. Adam turns and walks off toward the kerb, out of the right edge of frame, craning up the street for the car, the wrapped satchel swinging at his back.
 
-[0:06–0:08] Transition out: the camera holds. Emma is alone in the wide frame, in the middle of the sidewalk, soaked, sun on her, thumb on the phone. She does not look up.
+[0:06–0:08] Transition out: the camera holds. Emma is alone in the wide frame at the corner, soaked, sun on her, thumb on the phone. She does not look up.
 
 [0:08–0:10] Hold on her, unmoving but for the thumb, drops falling from the trees. End on that.
 
