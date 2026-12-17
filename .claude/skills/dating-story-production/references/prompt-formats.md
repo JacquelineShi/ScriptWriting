@@ -64,19 +64,37 @@ the first draft had four side-on waist-up two-shots in a row for 25 s; Jackie ca
 - Singles are cheap: image-to-image from the approved two-shot, with the same frame as the
   reference. A new wide or a new angle is a new composition and may need more attempts.
 
-### Walking and tracking shots move the scene (DU. 02, 2026-12-16)
+### Storyboards for continuous shots (Jackie, 2026-12-17)
 
-A clip in which the characters walk ends somewhere else than it began: the background has moved
-on, and they may have reached a kerb, a door or a wall. A next keyframe made image-to-image from
-the walking clip's first frame will not match its end. When two consecutive clips continue the
-same walk:
+Storyboard frames do two jobs: they let Jackie see and approve the composition of every shot before
+any video credit is spent, and some of them become the first frame of a video clip. Both matter;
+never skip storyboards to save time. In a continuous moment (the same place, no time jump) the two
+jobs split, because the video model decides where the characters walk, turn and stop, and a frame
+made in advance cannot know that. DU. 02 learned this twice: S1.1 walked them to a kerb, and the
+S1.2 and S1.3 frames made in advance no longer matched position, direction or background.
 
-- Use the last frame of the generated walking clip as the next clip's first frame (export it
-  with ffmpeg and send it to Jackie). Check it is clean first: faces sharp, hands intact.
-- Read where the walk ended before writing the next clip. If they have run out of path, the next
-  clip stops them there (DU. 02: they reach the corner and wait at the kerb) instead of walking on.
-- Better still, plan it in the shot list: end a walking shot on a stop, or follow it with a
-  different size or angle so the background does not have to match.
+1. Make a storyboard frame for every shot up front, as now, so Jackie can read the whole episode.
+2. The first shot of each continuous stretch (a new place, a time jump, the opening of a scene):
+   its storyboard frame is also the video's first frame.
+3. Later shots in the same continuous moment: their storyboard frame is a **composition reference
+   only** (size, angle, who is left and right, expression). Label it so in the storyboard pack:
+   `仅构图参考，首帧等上一条视频出来再做`. After the previous clip is generated:
+   - same setup, action carrying on: use the previous clip's last frame as the first frame, no new
+     image (export it with ffmpeg; check faces and hands are clean);
+   - new size or angle (a close single, a wide): image-to-image with two references, the previous
+     clip's last frame for position, background, weather and props, and the approved storyboard
+     frame for composition and expression.
+4. Before writing the next clip's video prompt, look at that last frame: where did they end up, which
+   way do they face, what is in their hands, is the weather where the script expects. If they have
+   run out of path (a kerb, a wall), the next clip stops them there.
+5. Drift accumulates when each clip starts from the previous one. Every one or two clips, compare
+   faces and clothes with the first approved frame; if a face drifts, add the character sheet back,
+   face only.
+6. Better still, plan it in the shot list: end a walking shot on a stop, or cut to a different size
+   or angle so the background does not have to match exactly.
+
+Generation therefore runs one clip at a time within a continuous stretch. Tell Jackie which frames
+are composition-only when delivering the storyboard pack.
 
 After Jackie sends a generated frame: look at it, then adapt the later prompts and the script to what
 the model actually drew (DU. 01: the backpack came out as a crossbody satchel, which was better, so
