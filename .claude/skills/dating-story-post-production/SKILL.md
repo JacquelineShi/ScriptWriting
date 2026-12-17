@@ -163,6 +163,15 @@ Send the five files from `work/out/`. Then mention, briefly:
 - that the cover goes in as the thumbnail, not into the video. In Metricool: the three dots on the attached video, then **Upload video thumbnail** (not Select cover, which only picks a frame). On TikTok a custom image may need a Business account, otherwise a frame of the video is used. Platforms change these options, so check current help pages rather than relying on this.
 - for captions and hashtags, use the `bondary-content-writing` skill
 
+## Hum in generated audio (DU. 02, 2026-12-17)
+
+Seedance clips can carry a steady whine or hum under the dialogue: fixed tones, most often at about 800 and 1000 Hz, sometimes also 100, 200, 600 and 1400 Hz. Jackie heard it clearly on DU. 02 and noticed it had been in earlier episodes too. Check every episode for it before delivering:
+
+- Find the tones: average the spectrum over a speech-free stretch of each clip and list narrow peaks more than about 9 dB above their neighbourhood. Tones that recur across clips are the hum; broadband rain is not.
+- Remove them per clip with `scripts/dehum.py in.mov out.wav t0 t1 freqs prop` (needs `noisereduce` and `scipy`): it notches each tone, high-passes at 70 Hz, then applies stationary noise reduction using the speech-free stretch t0 to t1 of that clip as the noise profile. `prop` 0.7 kept the voices natural on DU. 02 (tones down 12 to 37 dB, speech down 2 to 3 dB, made up by loudness normalisation).
+- Re-transcribe afterwards to confirm every line survived, and tell Jackie the rain is quieter too, since the reduction lowers all steady background.
+- Normalise the joined film with `loudnorm=I=-16:TP=-1.5:LRA=11`.
+
 ## When something goes wrong
 
 - **Clips of different sizes or frame rates.** `probe` warns; `render` scales everything to the first clip.
