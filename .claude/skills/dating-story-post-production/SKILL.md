@@ -168,10 +168,9 @@ Send the five files from `work/out/`. Then mention, briefly:
 Seedance clips can carry a steady whine or hum under the dialogue: fixed tones, most often at about 800 and 1000 Hz, sometimes also 100, 200, 600 and 1400 Hz. Jackie heard it clearly on DU. 02 and noticed it had been in earlier episodes too. Check every episode for it before delivering:
 
 - Find the tones: average the spectrum over a speech-free stretch of each clip and list narrow peaks more than about 9 dB above their neighbourhood. Tones that recur across clips are the hum; broadband rain is not.
-- Remove them per clip with `scripts/dehum.py in.mov out.wav t0 t1 freqs prop` (needs `noisereduce` and `scipy`): it notches each tone, high-passes at 70 Hz, then applies stationary noise reduction using the speech-free stretch t0 to t1 of that clip as the noise profile. `prop` 0.7 kept the voices natural on DU. 02 (tones down 12 to 37 dB, speech down 2 to 3 dB, made up by loudness normalisation).
-- Re-transcribe afterwards to confirm every line survived, and tell Jackie the rain is quieter too, since the reduction lowers all steady background.
-- Normalise the joined film with `loudnorm=I=-16:TP=-1.5:LRA=11`.
-
+- Remove them per clip with `scripts/denotch.py in.mov out.wav freqs` (needs `scipy`): narrow notches at each tone, applied twice, plus a 60 Hz high-pass. Nothing else. On DU. 02 this took the tones down 10 to 26 dB and left the voices and their tails exactly as generated.
+- **Do not add broadband noise reduction** (`scripts/dehum.py` does; keep it only for a clip whose floor is unbearable). On DU. 02 it dropped the floor between lines by 10 to 15 dB, which exposed the room tail baked into the generated voices and smeared it: Jackie heard an echo after every line. Notch-only has no such effect.
+- Re-transcribe afterwards to confirm every line survived. Normalise the joined film with `loudnorm=I=-16:TP=-1.5:LRA=11`.
 ## When something goes wrong
 
 - **Clips of different sizes or frame rates.** `probe` warns; `render` scales everything to the first clip.
