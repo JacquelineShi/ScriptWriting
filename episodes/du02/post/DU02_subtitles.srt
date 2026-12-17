@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:01,550
+Can we just get an Uber?
+
+2
+00:00:02,240 --> 00:00:03,320
+Come on, babe.
+
+3
+00:00:03,400 --> 00:00:05,150
+Walking in the rain is romantic.
+
+4
+00:00:06,940 --> 00:00:08,970
+Okay. I'm getting an Uber.
+
+5
+00:00:09,080 --> 00:00:10,380
+Babe.
+
+6
+00:00:13,800 --> 00:00:15,760
+Oh! Surge is gone.
+
+7
+00:00:15,840 --> 00:00:16,958
+You can get an Uber now.
+
+8
+00:00:17,280 --> 00:00:19,350
+I thought you liked our romantic walk?
+
+9
+00:00:19,900 --> 00:00:21,020
+Babe.
+
+10
+00:00:21,100 --> 00:00:22,910
+Before the surge comes back.
+

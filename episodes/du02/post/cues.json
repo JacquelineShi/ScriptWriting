@@ -1,0 +1,62 @@
+[
+ {
+  "t0": 0.0,
+  "t1": 1.55,
+  "text": "Can we just get an Uber?",
+  "inner": false
+ },
+ {
+  "t0": 2.24,
+  "t1": 3.32,
+  "text": "Come on, babe.",
+  "inner": false
+ },
+ {
+  "t0": 3.4,
+  "t1": 5.15,
+  "text": "Walking in the rain is romantic.",
+  "inner": false
+ },
+ {
+  "t0": 6.94,
+  "t1": 8.97,
+  "text": "Okay. I'm getting an Uber.",
+  "inner": false
+ },
+ {
+  "t0": 9.08,
+  "t1": 10.38,
+  "text": "Babe.",
+  "inner": false
+ },
+ {
+  "t0": 13.8,
+  "t1": 15.76,
+  "text": "Oh! Surge is gone.",
+  "inner": false
+ },
+ {
+  "t0": 15.84,
+  "t1": 16.958,
+  "text": "You can get an Uber now.",
+  "inner": false
+ },
+ {
+  "t0": 17.28,
+  "t1": 19.35,
+  "text": "I thought you liked our romantic walk?",
+  "inner": false
+ },
+ {
+  "t0": 19.9,
+  "t1": 21.02,
+  "text": "Babe.",
+  "inner": false
+ },
+ {
+  "t0": 21.1,
+  "t1": 22.91,
+  "text": "Before the surge comes back.",
+  "inner": false
+ }
+]
