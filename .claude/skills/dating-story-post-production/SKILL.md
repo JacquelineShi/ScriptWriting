@@ -168,8 +168,9 @@ Send the five files from `work/out/`. Then mention, briefly:
 Seedance clips can carry a steady whine or hum under the dialogue: fixed tones, most often at about 800 and 1000 Hz, sometimes also 100, 200, 600 and 1400 Hz. Jackie heard it clearly on DU. 02 and noticed it had been in earlier episodes too. Check every episode for it before delivering:
 
 - Find the tones: average the spectrum over a speech-free stretch of each clip and list narrow peaks more than about 9 dB above their neighbourhood. Tones that recur across clips are the hum; broadband rain is not.
-- Remove them per clip with `scripts/denotch.py in.mov out.wav freqs` (needs `scipy`): narrow notches at each tone, applied twice, plus a 60 Hz high-pass. Nothing else. On DU. 02 this took the tones down 10 to 26 dB and left the voices and their tails exactly as generated.
-- **Do not add broadband noise reduction** (`scripts/dehum.py` does; keep it only for a clip whose floor is unbearable). On DU. 02 it dropped the floor between lines by 10 to 15 dB, which exposed the room tail baked into the generated voices and smeared it: Jackie heard an echo after every line. Notch-only has no such effect.
+- Remove them per clip with `scripts/denotch.py in.mov out.wav freqs [Q]` (needs `scipy`): one causal pass of notches at Q about 20 (40 to 50 Hz wide at 800 to 1000 Hz), plus a 60 Hz high-pass. Notch only the tones that are clearly there (on DU. 02: 200, 600, 800, 1000 Hz). Nothing else.
+- **Notches must be wide and single-pass.** The first attempt used Q = f/5 (about 5 Hz wide) applied zero-phase twice: such a filter rings for over 100 ms before and after every syllable with energy near the notch, only 15 to 35 dB under the voice, and Jackie heard it as an echo on every line. At Q 20, one causal pass, the ring is gone within 50 ms and there is no pre-ring. Test any new filter chain on a tone burst next to the notch before using it.
+- **Do not add broadband noise reduction** (`scripts/dehum.py` does; keep it only for a clip whose floor is unbearable): it lowers the floor between lines and exposes the room tail baked into generated voices.
 - Re-transcribe afterwards to confirm every line survived. Normalise the joined film with `loudnorm=I=-16:TP=-1.5:LRA=11`.
 ## When something goes wrong
 
