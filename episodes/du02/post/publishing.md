@@ -31,3 +31,27 @@ Dating, Unfortunately. is an animated comedy series about the absurd things peop
 ## 封面
 
 `DU02_cover.png`（S1.4 雨停后的街角宽景）。Metricool 里视频缩略图右上角三个点，选 **Upload video thumbnail** 上传。
+
+## X（单独发，tag TapNow）
+
+X 上的观众里有很多 AI 创作者和工具圈的人，tag TapNow 在这里有价值（Jackie，2026-12-17）。Instagram、TikTok、YouTube 的 caption 不放工具署名。
+
+TapNow 在 X 上的账号名发之前要在 X 里搜一下确认，下面的 `@TapNow` 是占位。
+
+**A · 讲作品，带一句做法**
+
+```
+made a 28-second animated comedy about a man who'd rather walk his girlfriend through a storm than pay surge pricing.
+
+episode 2 of Dating, Unfortunately. storyboards in Seedream, every shot animated in Seedance on @TapNow, voices included.
+```
+
+**B · 更短，故事先行**
+
+```
+he said walking in the rain was romantic. then he checked the surge.
+
+Dating, Unfortunately. ep 2, made on @TapNow
+```
+
+可选：在主帖下面回一条，讲一个做法上的细节，比如用上一条视频的最后一帧接下一条、挂声音参考锁住角色音色。创作者圈对过程比对成片更感兴趣。
