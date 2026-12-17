@@ -98,6 +98,17 @@ Two problems are handled here, both caused by how each clip was generated, not b
 - **Pops.** Some clips end with a burst of 20 ms or so in their last 0.1 s. Alone it is inaudible, because the clip ends; once the next clip follows, it lands on the cut and sounds like a bad join. The script finds these and silences the last 0.1 s of those clips.
 - **Drift.** Each clip's picture is a few frames shorter than its sound. Joined naively, the sound runs later and later (about 0.2 s by the end of EP02, enough to see on lips). The script plans every clip's picture to the length of its own sound; `render` uses that plan.
 
+## Step 2b: clean the generated sound (hum, and no echo in its place)
+
+Do this on every episode, before subtitles, on each cut piece. The full reasoning is under "Hum in generated audio" below; the procedure is:
+
+1. **Measure, do not guess.** Average the spectrum of a speech-free stretch of each clip and list narrow peaks more than about 9 dB above their neighbourhood. Fixed tones that recur across clips (DU. 02: 200, 600, 800, 1000 Hz) are the hum. Rain, traffic and room tone are broadband and are not.
+2. **Notch only those tones**, with `scripts/denotch.py piece.mov piece.wav 200,600,800,1000 20`: wide (Q about 20), single causal pass, 60 Hz high-pass, nothing else. Then re-mux the wav into the piece.
+3. **Prove the filter cannot ring before you use it.** Run a 300 ms tone burst 10 to 20 Hz away from each notch through the exact filter chain and read the level 50, 100 and 200 ms after the burst and 50 ms before it, relative to the burst. Anything above about 40 dB down at 50 ms, or any energy before the burst, will be heard as an echo. The chain in `denotch.py` passes this test; a narrower notch or a zero-phase (`filtfilt`) pass does not.
+4. **No broadband noise reduction** by default. It lowers the floor between lines and exposes the room tail inside the generated voices, which also reads as echo.
+5. **Check what came out:** tone levels before and after on the same quiet stretch; the speech-tail envelope after a line end, which must match the original to within a dB or two; a fresh transcription of every line.
+6. **Tell Jackie what to listen for**, since Claude cannot hear: whether the hum is gone, and whether any line now has a tail or pre-echo. If she hears either, widen or drop a notch rather than add processing.
+
 ## Step 3: subtitles
 
 ```bash
@@ -163,7 +174,7 @@ Send the five files from `work/out/`. Then mention, briefly:
 - that the cover goes in as the thumbnail, not into the video. In Metricool: the three dots on the attached video, then **Upload video thumbnail** (not Select cover, which only picks a frame). On TikTok a custom image may need a Business account, otherwise a frame of the video is used. Platforms change these options, so check current help pages rather than relying on this.
 - for captions and hashtags, use the `bondary-content-writing` skill
 
-## Hum in generated audio (DU. 02, 2026-12-17)
+## Hum in generated audio: what was learned (DU. 02, 2026-12-17)
 
 Seedance clips can carry a steady whine or hum under the dialogue: fixed tones, most often at about 800 and 1000 Hz, sometimes also 100, 200, 600 and 1400 Hz. Jackie heard it clearly on DU. 02 and noticed it had been in earlier episodes too. Check every episode for it before delivering:
 
