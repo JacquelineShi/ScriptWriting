@@ -48,13 +48,13 @@ He does not look back in the start frame; the glance back is left to the video's
 ```
 参考图只用于画风。她的发型、脸、衣服和整个场景都按下面的描述来。
 
-成熟的平面编辑插画风格的 2D 动画画面：干净简洁的造型，细而均匀的轮廓线，平涂色块，只有很少的柔和阴影，色调是低饱和的钴蓝、石板灰和炭灰，成年人的比例略微拉长，表情克制含蓄，带一点纸张颗粒感。人物是三十出头的成年人，不是青少年。不要 3D，不要皮克斯或迪士尼风格，不要光亮的日漫风，不要大眼睛，不要圆脸，不要学生或少女的样子。画面里不要出现任何文字或字母。
+成熟的平面编辑插画风格的 2D 动画画面：干净简洁的造型，流畅自信的线条，笔触有粗细变化、收尾轻盈，平涂色块，只有很少的柔和阴影，色调是低饱和的钴蓝、石板灰和炭灰，成年人的比例略微拉长，表情克制含蓄，带一点纸张颗粒感。人物是三十出头的成年人，不是青少年。不要 3D，不要皮克斯或迪士尼风格，不要光亮的日漫风，不要大眼睛，不要圆脸，不要学生或少女的样子。画面里不要出现任何文字或字母。
 
 竖版 9:16 画面。夜晚。画面上方三分之二是深钴蓝色的夜空，有几颗星星，高处挂着一弯细细的月牙，地平线上有一小片纽约天际线。下方三分之一是一条从左到右的笔直土路，穿过一片空旷的、枯黄的秋草原野。
 
 构图：侧面视角，两个人排成一列，一前一后朝画面右边走。两个人的身体都朝右。他们不是面对面，也没有在递东西给对方。两人之间隔着一大段空着的路。
 
-男人走在前面，靠近画面右边：三十出头，高个子，深海军蓝大衣，深色裤子，深色皮鞋，正迈步往右走，背对着后面的女人，脸是侧脸，看着右前方。他怀里抱着一个皱巴巴的牛皮纸面包袋。他另一只手垂在髋部后面，刚刚松开一封小小的米白色信封，信封口封着一颗红心。信封正往他脚跟后面的路上落，发着柔和的光，照亮一小块地面。他没有看它。
+男人走在前面，靠近画面右边：三十出头，高个子，深海军蓝大衣，深色裤子，深色皮鞋，正迈步往右走，背对着后面的女人，脸是侧脸，看着右前方。他长得英俊、讨人喜欢，是那种很容易让人放下戒心的帅：脸刮得干净，深色头发有点随意的蓬松，眼神温暖，眉头舒展，下颌线清晰但不凶，一看就让人信任。神情放松、自在。不要狡猾，不要坏笑，不要眯眼，不要任何反派感。他怀里抱着一个皱巴巴的牛皮纸面包袋。他另一只手垂在髋部后面，刚刚松开一封小小的米白色信封，信封口封着一颗红心。信封正往他脚跟后面的路上落，发着柔和的光，照亮一小块地面。他没有看它。
 
 女人跟在后面，靠近画面左边，离他五步远：一个高挑优雅、三十出头的亚洲女人，黑色长直发垂到背中间，齐刘海。她穿长款炭灰色羊毛大衣，里面是黑色高领毛衣，黑色裤子，黑色短靴，脖子上绕了一圈很长的红围巾，两端垂过膝盖。她的长相成熟精致，不是少女脸：偏长的鹅蛋脸，颧骨清晰，下巴略长；细长的丹凤眼，眼尾微微上挑，瞳孔小而深；眉毛平直细长，刚好在刘海下面；鼻梁挺直；嘴小，唇色是低饱和的暗红。脖子修长，头小，身材高挑，大约八头身。她脚步轻快地往右走，眼睛看着前方路上那封发光的信封，神情沉静，带着一丝不易察觉的期待。
 ```
@@ -62,13 +62,13 @@ English:
 ```
 Use the reference image for art style only. Her hair, face, clothes and the whole scene follow this description.
 
-Flat 2D animation still in a mature, graphic editorial style: clean simple shapes, thin even outlines, flat color blocks with minimal soft shading, muted cobalt, slate and charcoal palette, slightly elongated adult proportions, calm understated faces, subtle paper grain. Adults in their early thirties, not teenagers. Not 3D, not Pixar or Disney, not glossy anime, no oversized eyes, no round childlike faces, no schoolgirl look. No text, no letters.
+Flat 2D animation still in a mature, graphic editorial style: clean simple shapes, fluid confident linework with tapered, brush-like strokes, flat color blocks with minimal soft shading, muted cobalt, slate and charcoal palette, slightly elongated adult proportions, calm understated faces, subtle paper grain. Adults in their early thirties, not teenagers. Not 3D, not Pixar or Disney, not glossy anime, no oversized eyes, no round childlike faces, no schoolgirl look. No text, no letters.
 
 Vertical 9:16 frame. Night. The upper two thirds is a deep cobalt night sky with a few stars, a thin crescent moon high up, and a small New York skyline low on the horizon. The lower third is a straight dirt path running left to right across an empty field of dry pale autumn grass.
 
 Composition: a side view of two people walking in single file toward the right edge of the frame. Both bodies face right. They are not facing each other and not handing anything to each other. A wide gap of empty path separates them.
 
-The man leads, near the right edge of the frame: tall, early thirties, dark navy overcoat, dark trousers, dark shoes, mid-stride toward the right, his back to the woman behind him, his face in profile looking ahead to the right. He holds a crumpled brown paper bakery bag against his chest. His other hand hangs down behind his hip and has just let go of a small cream envelope sealed with a red heart. The envelope is falling onto the path behind his heels, glowing softly, lighting a small patch of ground. He does not look at it.
+The man leads, near the right edge of the frame: tall, early thirties, dark navy overcoat, dark trousers, dark shoes, mid-stride toward the right, his back to the woman behind him, his face in profile looking ahead to the right. He is handsome and charming in an easy, open way: clean-shaven, softly tousled dark hair, warm eyes, relaxed brows, a strong but gentle jaw, the kind of face people trust at once. His expression is relaxed and content. Not sly, not smirking, no narrowed eyes, nothing villainous. He holds a crumpled brown paper bakery bag against his chest. His other hand hangs down behind his hip and has just let go of a small cream envelope sealed with a red heart. The envelope is falling onto the path behind his heels, glowing softly, lighting a small patch of ground. He does not look at it.
 
 The woman follows, near the left edge of the frame, five steps behind him: a tall, elegant Asian woman in her early thirties with long straight black hair falling to mid-back and straight blunt bangs. She wears a long charcoal wool coat over a black turtleneck, black trousers, black ankle boots, and a very long red scarf wrapped once around her neck, both ends hanging past her knees. Her face is adult and refined, not girlish: a longer oval face with defined cheekbones and a slightly longer chin, narrow elongated phoenix eyes that lift at the outer corners, small dark irises, straight thin brows just under the bangs, a straight defined nose, a small calm mouth with muted dark red lips. Long neck, small head, tall slim adult proportions, about eight heads tall. She walks to the right with a light step, eyes on the glowing envelope on the path ahead of her, a composed face with only a faint, private hint of hope.
 ```
@@ -96,7 +96,7 @@ Below her, a small square photo card with a white border flutters down into the 
 
 中文：
 ```
-成熟的平面编辑插画风格的 2D 手绘动画，细而均匀的轮廓线，平涂色块，低饱和的钴蓝、石板灰和炭灰，唯一的亮色是她的红围巾和面包屑的柔光。动作流畅连贯、一气呵成：每个动作都由上一个动作的冲力带出来，头发、红围巾和大衣下摆有完整的跟随动作，快速动作带拖影帧，有预备动作和变速。一个连续长镜头，没有剪辑。画风、脸和衣服全程跟起始帧一致：她穿长款炭灰色大衣、黑色高领、黑裤子、黑短靴，围一条很长的红围巾，黑色长直发加齐刘海；他穿深海军蓝大衣，怀里抱着牛皮纸面包袋。画面里不要出现任何文字、用户名或界面，不要变形，不要多出其他人。声音：脚步、风、每颗面包屑落地时一声轻轻的叮，没有对白。
+成熟的平面编辑插画风格的 2D 手绘动画，流畅的线条，笔触有粗细变化，平涂色块，低饱和的钴蓝、石板灰和炭灰，唯一的亮色是她的红围巾和面包屑的柔光。动作流畅连贯、一气呵成：每个动作都由上一个动作的冲力带出来，头发、红围巾和大衣下摆有完整的跟随动作，快速动作带拖影帧，有预备动作和变速。一个连续长镜头，没有剪辑。画风、脸和衣服全程跟起始帧一致：她穿长款炭灰色大衣、黑色高领、黑裤子、黑短靴，围一条很长的红围巾，黑色长直发加齐刘海；他穿深海军蓝大衣，怀里抱着牛皮纸面包袋，长得英俊、温暖、讨人喜欢，每次笑都是真心的，不是坏笑。画面里不要出现任何文字、用户名或界面，不要变形，不要多出其他人。声音：脚步、风、每颗面包屑落地时一声轻轻的叮，没有对白。
 
 0-4秒。夜空里一弯细细的月牙。镜头以步行速度侧向跟拍。他往右走，看着前方，手一松，红心信封从他髋部后面落下。信封在空中翻转。她助跑两步跳起来，在半空接住，冲力带着她转了半圈，红围巾甩出一道长长的红弧，落地时顺势迈步，把信封贴在胸口，粉色的光洒满她全身。他回头看了一眼，温暖地笑，继续走。
 
@@ -108,7 +108,7 @@ Below her, a small square photo card with a white border flutters down into the 
 ```
 English:
 ```
-Mature, flat editorial-illustration 2D hand-drawn animation, thin even outlines, flat color blocks, muted cobalt, slate and charcoal; the only bright colors are her red scarf and the soft glow of each crumb. Fluid, continuous, choreographed motion: every action is carried by the momentum of the one before; full follow-through on hair, red scarf and coat hems; smear frames on fast moves; anticipation and speed ramps. One continuous take, no cuts. Style, faces and clothes follow the start frame throughout: she wears a long charcoal coat, black turtleneck, black trousers, black ankle boots, a very long red scarf, long straight black hair with blunt bangs; he wears a dark navy overcoat with a brown paper bakery bag held against his chest. No text, no usernames, no interface anywhere, no morphing, no extra people. Audio: footsteps, wind, a soft chime each time a crumb lands, no dialogue.
+Mature, flat editorial-illustration 2D hand-drawn animation, fluid tapered brush-like linework, flat color blocks, muted cobalt, slate and charcoal; the only bright colors are her red scarf and the soft glow of each crumb. Fluid, continuous, choreographed motion: every action is carried by the momentum of the one before; full follow-through on hair, red scarf and coat hems; smear frames on fast moves; anticipation and speed ramps. One continuous take, no cuts. Style, faces and clothes follow the start frame throughout: she wears a long charcoal coat, black turtleneck, black trousers, black ankle boots, a very long red scarf, long straight black hair with blunt bangs; he wears a dark navy overcoat with a brown paper bakery bag held against his chest, handsome, warm and charming, every smile open and genuine, never sly. No text, no usernames, no interface anywhere, no morphing, no extra people. Audio: footsteps, wind, a soft chime each time a crumb lands, no dialogue.
 
 0-4s. A thin crescent moon in the night sky. Camera tracks sideways at walking pace. He walks right, facing ahead, and lets the heart-sealed envelope drop from his hand behind his hip. It tumbles through the air. She takes two running steps, leaps and catches it mid-air; the momentum spins her half around, her red scarf whipping out in a long red arc; she lands straight into her stride and presses the envelope to her chest, soft pink light washing over her. He glances back with a warm smile and walks on.
 
