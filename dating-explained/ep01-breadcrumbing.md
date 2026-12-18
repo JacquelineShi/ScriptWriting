@@ -333,10 +333,10 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 **标签 · Hashtags**
 ```
-#breadcrumbing #situationship #datinginyour30s #datingadvice #animatedseries
+#breadcrumbing #situationship #datinginyour30s #datingstories #animatedseries
 ```
 
-核实情况 · Verification: #breadcrumbing, TikTok tag page shows 51.2M views (checked 2026-12-18). #situationship and #datinginyour30s (about 726M views) were checked for EP03. #datingadvice appears on breadcrumbing posts by dating coaches; volume not checked this session. #animatedseries not checked.
+核实情况 · Verification: #breadcrumbing, TikTok tag page shows 51.2M views (checked 2026-12-18). #situationship and #datinginyour30s (about 726M views) were checked for EP03. #datingstories was checked for EP03 (about 38.7K posts); Jackie dropped #datingadvice because the video gives no advice. #animatedseries not checked.
 
 封面在 Instagram 和 YouTube 用 Metricool 的 Upload video thumbnail；TikTok 发布后在 app 里 Edit post → Edit cover 换成 cover.png，不行就在 Metricool 的 Select cover 选 3.6 秒那一帧。YouTube 新建播放列表 "Dating, Explained"。
 Cover: Upload video thumbnail in Metricool for Instagram and YouTube; on TikTok, after posting, Edit post then Edit cover with cover.png in the app, or else pick the 3.6 s frame with Metricool's Select cover. On YouTube, start a playlist "Dating, Explained".
