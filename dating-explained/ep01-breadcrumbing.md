@@ -80,6 +80,8 @@ The woman follows, near the left edge of the frame, five steps behind him: a tal
 
 中文：
 ```
+参考图只提供画风、两个人的长相和衣服。构图、机位和场景全部换掉，不要沿用参考图的侧面构图。
+
 同样的画风，同样的两个人，同样的衣服。夜晚，从高处侧面俯拍的大全景：两座悬崖，中间是一道漆黑的深渊。天上一轮又大又亮的满月。地上和崖边都积着薄雪，原野一片白。
 
 近处的崖边，她双脚并拢站在最边缘，长款炭灰色大衣，黑色长直发和齐刘海，红围巾的两端刚刚从深渊上方落回来，垂在她身侧。她一只手停在腰边，半抬着，像刚伸出去又收了回来，低头看着下面。她身后的雪地小路上，远远地隔着很大距离，留着三样已经不发光的东西：一封信封，一条波形丝带，一张正常大小的双人餐桌，桌上的蜡烛已经熄了，两把椅子都空着。
@@ -88,6 +90,8 @@ The woman follows, near the left edge of the frame, five steps behind him: a tal
 ```
 English:
 ```
+The reference image gives only the art style, the two characters' faces and their clothes. Replace the composition, camera angle and setting entirely; do not keep the reference's side-view layout.
+
 Same style, same two characters, same clothes. Night. A wide shot from high and to the side: two cliffs with a black chasm between. A large bright full moon in the sky. A thin layer of snow covers the ground and the cliff edges; the field is white.
 
 On the near cliff she stands at the very edge, feet together, in her long charcoal coat, long straight black hair and blunt bangs, the two ends of her red scarf just settling back against her sides after swinging out over the chasm. One hand is half raised at her hip, as if it had just reached out and come back. She looks down. Behind her on the snowy path, far apart, lie three crumbs that no longer glow: an envelope, a waveform ribbon, and a full-size dinner table for two with a dead candle and two empty chairs.
