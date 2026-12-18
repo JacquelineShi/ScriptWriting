@@ -30,8 +30,8 @@ Status: draft, 2026-12-18. Ending as Jackie chose: he drops one more crumb from 
 
 ## 方案 A · 单次生成 · Plan A · One generation（推荐 · recommended）
 
-Kling 4.5 在 Higgsfield 上一次能出 3 到 45 秒，支持起始帧加结束帧，prompt 里按时间段分镜，声音原生生成。这一集是一条路上的长镜头，世界在变，人不变，正好是单次生成的用法。设定：22 s，9:16，先 480p Draft 看构图和节奏，再渲染 1080p。
-Kling 4.5 on Higgsfield renders 3 to 45 s in one generation, takes a start frame and an end frame, reads a prompt split into timed shots, and generates audio natively. This episode is one long take down one path, the world changing around two unchanged people, which is exactly what a single generation is for. Settings: 22 s, 9:16, a 480p Draft first for composition and pace, then the 1080p render.
+Kling 4.5 一次能出 3 到 45 秒，支持起始帧加结束帧，prompt 里按时间段分镜，声音原生生成。这一集是一条路上的长镜头，世界在变，人不变，正好是单次生成的用法。在 TapNow 里跑：Frames 模式，9:16（默认是 16:9，要改），22 s，480p。TapNow 没有把 480p 原样转成 1080p 的功能，所以挑中一条 480p 以后放大到 1080×1920；不满意再用同一套帧和 prompt 直接跑 1080p，那会是新的一条。
+Kling 4.5 renders 3 to 45 s in one generation, takes a start frame and an end frame, reads a prompt split into timed shots, and generates audio natively. This episode is one long take down one path, the world changing around two unchanged people, which is exactly what a single generation is for. Run in TapNow: Frames mode, 9:16 (the default is 16:9, change it), 22 s, 480p. TapNow has no step that turns a 480p draft into the same clip at 1080p, so upscale the chosen 480p take to 1080×1920; if that falls short, run 1080p directly with the same frames and prompt, which gives a new take.
 
 **需要的图：两张。** 起始帧和结束帧。中间的面包屑、烛光桌、悬崖全部靠文字，4.5 不支持中途插关键帧。
 **Frames needed: two.** Start and end. Everything between (crumbs, table, cliff) comes from the prompt; 4.5 takes no mid-point keyframes.
@@ -62,11 +62,11 @@ Same style, same two characters and clothes. Wide shot from above and to the sid
 15-22s. She walks on and stops dead at a cliff edge, heels skidding, arms out, a sharp gasp. Camera pulls back and up into a wide high shot: two cliffs, a black chasm between, three dim grey crumbs far apart on the path behind her. On the far cliff he turns, gives the same warm smile, and lets one more glowing pink crumb fall from his pouch. Her hand reaches out for it on reflex, a small reach from the waist, stops halfway, and comes back to her side. The crumb sinks into the chasm, a pink streak into black, one small receding chime. Her eyes follow it down; her face settles, still. Hold on the wide shot in silence.
 ```
 
-**成本（Higgsfield 博客 2026-12-14 的价，Plus 计划）**：480p Draft 每秒 1 credit，22 s 约 22 credits（约 1.1 美元）；1080p 每秒 2.5 credits，约 55 credits（约 2.7 美元）。博客自己的 45 s 示例抽了四次 Draft 才过，按三到四次 Draft 预算。
-**Cost (Higgsfield blog prices, 2026-12-14, Plus plan)**: 480p Draft is 1 credit per second, about 22 credits (about $1.1) for 22 s; 1080p is 2.5 credits per second, about 55 credits (about $2.7). The blog's own 45 s example took four Draft attempts, so budget three or four.
+**成本（TapNow）**：22 s 480p 一次 242 credits。Higgsfield 博客的 45 s 示例抽了四次才过，按两到四次预算。
+**Cost (TapNow)**: 242 credits per 22 s 480p run. Higgsfield's own 45 s example took four attempts, so budget two to four.
 
-**风险**：Higgsfield 自己写的："complex single takes can morph"，而且批次之间质量不稳。如果 Draft 里人物中途变形或面包屑丢了，先按博客的建议在同一段里把道具每一镜都重提一次（上面已经这样写了），再抽一次；两次还不行就退到方案 B，把 22 s 拆成四段首尾帧分别生成。
-**Risk**: Higgsfield's own words: "complex single takes can morph", and quality varies between batches. If a Draft morphs a character or drops a crumb, keep the prop named in every shot (done above) and re-roll once; if it fails twice, fall back to Plan B, the same 22 s as four start-and-end-frame clips.
+**风险**：Higgsfield 自己写的："complex single takes can morph"，而且批次之间质量不稳。如果 480p 里人物中途变形或面包屑丢了，先按博客的建议在同一段里把道具每一镜都重提一次（上面已经这样写了），再抽一次；两次还不行就退到方案 B，把 22 s 拆成四段首尾帧分别生成。
+**Risk**: Higgsfield's own words: "complex single takes can morph", and quality varies between batches. If a 480p take morphs a character or drops a crumb, keep the prop named in every shot (done above) and re-roll once; if it fails twice, fall back to Plan B, the same 22 s as four start-and-end-frame clips.
 
 ---
 
