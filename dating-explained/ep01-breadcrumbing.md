@@ -1,27 +1,30 @@
 # Dating, Explained. EP1 · Breadcrumbing
 
-无对白，靠夸张的视觉隐喻解释一个 pattern。约 22 秒正片加 2.5 秒字卡，一个场景，一个长镜头。在 TapNow 里用 Kling 4.5 单次生成（方案 A）；四段版本留作备用（方案 B，还是旧设计）。
-No dialogue; one pattern explained through an exaggerated visual metaphor. About 22 s plus a 2.5 s card, one location, one long take. A single Kling 4.5 generation in TapNow (Plan A); the four-clip version stays as a fallback (Plan B, still on the old design).
+无对白，靠夸张的视觉隐喻解释一个 pattern。约 24 秒正片加 2.5 秒字卡，一个场景，一个长镜头。在 TapNow 里用 Kling 4.5 单次生成（方案 A）；四段版本留作备用（方案 B，还是旧设计）。
+No dialogue; one pattern explained through an exaggerated visual metaphor. About 24 s plus a 2.5 s card, one location, one long take. A single Kling 4.5 generation in TapNow (Plan A); the four-clip version stays as a fallback (Plan B, still on the old design).
 
-状态：草稿，2026-12-18。设计按 Jackie 的决定：新女主（黑长直、齐刘海、红围巾），他抱着牛皮纸面包袋，第一颗是红心封口的信封，成熟的平面编辑插画风格；结尾他在对面崖上又丢一颗，掉进深渊。
-Status: draft, 2026-12-18. Design per Jackie's decisions: a new heroine (long straight black hair, blunt bangs, red scarf), he carries a brown paper bakery bag, the first crumb is an envelope sealed with a red heart, mature flat editorial style; at the end he drops one more crumb from the far cliff into the chasm.
+状态：草稿，2026-12-18。设计按 Jackie 的决定：新女主（黑长直、齐刘海、红围巾），他抱着牛皮纸面包袋，成熟的平面编辑插画风格。四颗面包屑越给越省力：红心信封、语音丝带、一顿他坐下来陪她的烛光晚餐（然后椅子空了）、照片卡上的一个赞。时间用月相表示。结尾他在对面崖上把那张照片卡弹进深渊。
+Status: draft, 2026-12-18. Design per Jackie's decisions: a new heroine (long straight black hair, blunt bangs, red scarf), he carries a brown paper bakery bag, mature flat editorial style. Four crumbs, each cheaper than the last: a heart-sealed envelope, a voice-message ribbon, a candlelit dinner he sits down to (then his chair is empty), and a like on a photo card. Time is told by the moon's phase. At the end he flicks the photo card from the far cliff into the chasm.
 
 ---
 
 ## 中文速览
 
-**感觉**：你一直在走，因为每隔几个星期他真的会给你一点什么。走到头才发现路是断的，而他还在丢。
+**感觉**：你一直在走，因为每隔几个星期他真的会给你一点什么。走到头才发现路是断的，而他还在给，只是越给越少。
 
-**故事**：夜里一条很长的土路，远处是纽约天际线。他走在前面，怀里抱着一个牛皮纸面包袋，像喂鸽子一样，时不时从袋子里掏出一样东西往身后一丢，回头看她一眼。第一样是一封红心封口的信封，她跳起来接住，围巾甩出一道红弧。日月飞快地转，秋草变黄变枯。第二样是一条发光的语音波形丝带，她本来已经走累了，一看到光就冲过去抓住。日月转得更久，下霜，下雪。第三样是他从小纸袋里不可思议地掏出来的一整张迷你烛光双人桌，她累得几乎走不动，烛光一照到脸上，背立刻挺直了，坐下，蜡烛灭了。路到头是悬崖。对面崖上他回头，还是那个笑，从纸袋里又掏出一封一模一样的信封丢出来。她下意识伸手，伸到一半收回来。信封飘进深渊。切字卡：BREADCRUMBING.
+**故事**：夜里一条很长的土路，远处是纽约天际线，天上一弯细月牙。他走在前面，怀里抱着一个牛皮纸面包袋，像喂鸽子一样，时不时从袋子里掏出一样东西往身后一丢，回头看她一眼。第一样是一封红心封口的信封，她跳起来接住，围巾甩出一道红弧。月牙一夜一夜长成满月，两个星期过去了。第二样是一条发光的语音波形丝带，她本来已经走累了，一看到光就冲过去抓住。月亮缺了又圆，下霜，下雪。第三样是他从小纸袋里掏出来的一张折叠小桌，往地上一放，弹开成一张正常大小的烛光双人桌。他替她拉开椅子，自己坐到对面，两个人碰杯，这是全片唯一暖的几秒。蜡烛灭了，画面黑了一下，再亮起来时对面的椅子空了，他已经在路的远处。路到头是悬崖，满月。对面崖上他回头，还是那个笑，这次没有伸手进纸袋，只从大衣口袋里摸出一张小小的方形照片卡，照片里是她，照片下面一颗空心的爱心。他用一根手指点了一下，爱心变红。他把照片往深渊里一弹。她下意识伸手，伸到一半收回来。照片飘进深渊。切字卡：BREADCRUMBING.
 
 **四段**
 
-| 段 | 秒 | 面包屑 | 她 | 围巾 | 季节 |
+| 段 | 秒 | 面包屑 | 他花的力气 | 她 | 月亮 |
 |---|---|---|---|---|---|
-| 1 | 0-5 | 红心信封 | 跳起来接住，转半圈 | 甩出一道红弧 | 秋草 |
-| 2 | 5-10 | 语音波形丝带 | 已经累了，看到光突然冲刺 | 冲刺时拉成一条直线 | 草枯，落叶 |
-| 3 | 10-15 | 迷你烛光双人桌 | 几乎走不动，烛光一照就挺直，坐下 | 沉沉地垂着，落了雪 | 霜，雪 |
-| 4 | 15-22 | 又一封一样的信封 | 崖边急停，伸手又收回，看着它落下 | 两端甩到深渊上方，慢慢落回 | 雪 |
+| 1 | 0-4 | 红心信封（短信） | 从袋里掏，往后一抛 | 跳起来接住，转半圈，围巾甩出红弧 | 细月牙 |
+| 2 | 4-9 | 语音波形丝带（语音） | 从袋里抽出来，松手 | 已经累了，看到光突然冲刺 | 月牙长成满月 |
+| 3 | 9-16 | 烛光双人桌（一次真的约会） | 坐下来陪她，然后椅子空了 | 烛光一照就挺直，碰杯，独自举着杯子 | 缺了又圆，下雪 |
+| 4 | 16-24 | 照片卡上的一个赞 | 一根手指点一下 | 崖边急停，伸手又收回，看着它落下 | 满月 |
+
+**怎么看出过了几个星期**：月相是主要的钟，月牙到满月大约两周。她手里上一颗面包屑慢慢变暗是第二个钟。草枯、下霜、下雪只当背景。
+**How the weeks read**: the moon's phase is the main clock, crescent to full is about two weeks. The last crumb dimming in her hand is the second clock. Dead grass, frost and snow are background only.
 
 **节奏**：快的是时间，慢的是希望。延时段一路冲过去，每颗面包屑落下时慢到几乎静止一拍。
 **Pace**: fast is time passing, slow is hope. The time-lapses rush; each crumb gets one beat of near stillness.
@@ -30,8 +33,8 @@ Status: draft, 2026-12-18. Design per Jackie's decisions: a new heroine (long st
 
 ## 方案 A · 单次生成 · Plan A · One generation
 
-TapNow 设置：Kling 4.5 Preview，Frames 模式，9:16（默认是 16:9，要改），22 s，480p。挑中一条 480p 后放大到 1080×1920。只有首尾帧，没有参考图模式，所以衣服、道具每段都在文字里重提一次。
-TapNow settings: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, change it), 22 s, 480p. Upscale the chosen 480p take to 1080×1920. Start and end frames only, no reference mode, so clothes and props are restated in text in every time window.
+TapNow 设置：Kling 4.5 Preview，Frames 模式，9:16（默认是 16:9，要改），24 s，480p。挑中一条 480p 后放大到 1080×1920。只有首尾帧，没有参考图模式，所以衣服、道具每段都在文字里重提一次。
+TapNow settings: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, change it), 24 s, 480p. Upscale the chosen 480p take to 1080×1920. Start and end frames only, no reference mode, so clothes and props are restated in text in every time window.
 
 ### 起始帧 · Start frame（Kling 图片模型）
 
@@ -41,7 +44,7 @@ TapNow settings: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, chan
 
 成熟的平面编辑插画风格的 2D 动画画面：干净简洁的造型，细而均匀的轮廓线，平涂色块，只有很少的柔和阴影，色调是低饱和的钴蓝、石板灰和炭灰，成年人的比例略微拉长，表情克制含蓄，带一点纸张颗粒感。人物是三十出头的成年人，不是青少年。不要 3D，不要皮克斯或迪士尼风格，不要光亮的日漫风，不要大眼睛。画面里不要出现任何文字或字母。
 
-竖版 9:16 画面。夜晚。画面上方三分之二是深钴蓝色的夜空，有几颗星星，地平线上有一小片纽约天际线。下方三分之一是一条从左到右的笔直土路，穿过一片空旷的、枯黄的秋草原野，侧面视角。
+竖版 9:16 画面。夜晚。画面上方三分之二是深钴蓝色的夜空，有几颗星星，高处挂着一弯细细的月牙，地平线上有一小片纽约天际线。下方三分之一是一条从左到右的笔直土路，穿过一片空旷的、枯黄的秋草原野，侧面视角。
 
 两个人朝同一个方向走，都往画面右边走，一前一后。
 
@@ -55,7 +58,7 @@ Use the reference image for art style only. Her hair, face, clothes and the whol
 
 Flat 2D animation still in a mature, graphic editorial style: clean simple shapes, thin even outlines, flat color blocks with minimal soft shading, muted cobalt, slate and charcoal palette, slightly elongated adult proportions, calm understated faces, subtle paper grain. Adults in their early thirties, not teenagers. Not 3D, not Pixar or Disney, not glossy anime, no oversized eyes. No text, no letters.
 
-Vertical 9:16 frame. Night. The upper two thirds is a deep cobalt night sky with a few stars and a small New York skyline low on the horizon. The lower third is a straight dirt path running left to right across an empty field of dry pale autumn grass, seen from the side.
+Vertical 9:16 frame. Night. The upper two thirds is a deep cobalt night sky with a few stars, a thin crescent moon high up, and a small New York skyline low on the horizon. The lower third is a straight dirt path running left to right across an empty field of dry pale autumn grass, seen from the side.
 
 Both people walk in the same direction, toward the right of the frame, one behind the other.
 
@@ -68,50 +71,50 @@ Behind him, on the left, three steps back and following him: a tall, elegant Asi
 
 中文：
 ```
-同样的画风，同样的两个人，同样的衣服。夜晚，从高处侧面俯拍的大全景：两座悬崖，中间是一道漆黑的深渊。地上和崖边都积着薄雪，原野一片白。
+同样的画风，同样的两个人，同样的衣服。夜晚，从高处侧面俯拍的大全景：两座悬崖，中间是一道漆黑的深渊。天上一轮又大又亮的满月。地上和崖边都积着薄雪，原野一片白。
 
-近处的崖边，她双脚并拢站在最边缘，长款炭灰色大衣，黑色长直发和齐刘海，红围巾的两端刚刚从深渊上方落回来，垂在她身侧。她一只手停在腰边，半抬着，像刚伸出去又收了回来，低头看着下面。她身后的雪地小路上，远远地隔着很大距离，躺着三样已经不发光的东西：一封信封、一条波形丝带、一张熄了蜡烛的小桌。
+近处的崖边，她双脚并拢站在最边缘，长款炭灰色大衣，黑色长直发和齐刘海，红围巾的两端刚刚从深渊上方落回来，垂在她身侧。她一只手停在腰边，半抬着，像刚伸出去又收了回来，低头看着下面。她身后的雪地小路上，远远地隔着很大距离，留着三样已经不发光的东西：一封信封，一条波形丝带，一张正常大小的双人餐桌，桌上的蜡烛已经熄了，两把椅子都空着。
 
-她下方，一封红心封口的米白色信封正往深渊里飘落，带着一点小小的光。对面崖上，他面朝她站着，深海军蓝大衣，左臂抱着牛皮纸面包袋，右手刚从袋口收回来，脸上是同样温暖的笑。纽约天际线在他身后远处微微发亮。画面里不要出现任何文字。
+她下方，一张小小的白边方形照片卡正往深渊里飘落，照片下方有一颗实心的红色爱心，发着一点小小的光。卡片上没有用户名，没有任何文字，只有照片和一颗爱心。对面崖上，他面朝她站着，深海军蓝大衣，左臂抱着牛皮纸面包袋，右手刚刚弹出卡片，还停在半空，脸上是同样温暖的笑。纽约天际线在他身后远处微微发亮。画面里不要出现任何文字。
 ```
 English:
 ```
-Same style, same two characters, same clothes. Night. A wide shot from high and to the side: two cliffs with a black chasm between. A thin layer of snow covers the ground and the cliff edges; the field is white.
+Same style, same two characters, same clothes. Night. A wide shot from high and to the side: two cliffs with a black chasm between. A large bright full moon in the sky. A thin layer of snow covers the ground and the cliff edges; the field is white.
 
-On the near cliff she stands at the very edge, feet together, in her long charcoal coat, long straight black hair and blunt bangs, the two ends of her red scarf just settling back against her sides after swinging out over the chasm. One hand is half raised at her hip, as if it had just reached out and come back. She looks down. Behind her on the snowy path, far apart, lie three crumbs that no longer glow: an envelope, a waveform ribbon, a tiny table with a dead candle.
+On the near cliff she stands at the very edge, feet together, in her long charcoal coat, long straight black hair and blunt bangs, the two ends of her red scarf just settling back against her sides after swinging out over the chasm. One hand is half raised at her hip, as if it had just reached out and come back. She looks down. Behind her on the snowy path, far apart, lie three crumbs that no longer glow: an envelope, a waveform ribbon, and a full-size dinner table for two with a dead candle and two empty chairs.
 
-Below her, a cream envelope sealed with a red heart flutters down into the chasm, a small point of light. On the far cliff he stands facing her in his dark navy overcoat, the brown paper bakery bag in his left arm, his right hand just leaving the bag, the same warm smile. The New York skyline glows faintly far behind him. No text.
+Below her, a small square photo card with a white border flutters down into the chasm, one solid red heart below the photo, glowing faintly. No username and no text on the card, only the photo and the one heart. On the far cliff he stands facing her in his dark navy overcoat, the brown paper bakery bag in his left arm, his right hand still in the air from flicking the card, the same warm smile. The New York skyline glows faintly far behind him. No text.
 ```
 
-### Kling 4.5 prompt（22 s）
+### Kling 4.5 prompt（24 s）
 
 中文：
 ```
-成熟的平面编辑插画风格的 2D 手绘动画，细而均匀的轮廓线，平涂色块，低饱和的钴蓝、石板灰和炭灰，唯一的亮色是她的红围巾和面包屑的柔光。动作流畅连贯、一气呵成：每个动作都由上一个动作的冲力带出来，头发、红围巾和大衣下摆有完整的跟随动作，快速动作带拖影帧，有预备动作和变速。一个连续长镜头，没有剪辑。画风、脸和衣服全程跟起始帧一致：她穿长款炭灰色大衣、黑色高领、黑裤子、黑短靴，围一条很长的红围巾，黑色长直发加齐刘海；他穿深海军蓝大衣，左臂抱着牛皮纸面包袋。画面里不要出现文字，不要变形，不要多出其他人。声音：脚步、风、每颗面包屑落地时一声轻轻的叮，没有对白。
+成熟的平面编辑插画风格的 2D 手绘动画，细而均匀的轮廓线，平涂色块，低饱和的钴蓝、石板灰和炭灰，唯一的亮色是她的红围巾和面包屑的柔光。动作流畅连贯、一气呵成：每个动作都由上一个动作的冲力带出来，头发、红围巾和大衣下摆有完整的跟随动作，快速动作带拖影帧，有预备动作和变速。一个连续长镜头，没有剪辑。画风、脸和衣服全程跟起始帧一致：她穿长款炭灰色大衣、黑色高领、黑裤子、黑短靴，围一条很长的红围巾，黑色长直发加齐刘海；他穿深海军蓝大衣，左臂抱着牛皮纸面包袋。画面里不要出现任何文字、用户名或界面，不要变形，不要多出其他人。声音：脚步、风、每颗面包屑落地时一声轻轻的叮，没有对白。
 
-0-5秒。镜头以步行速度侧向跟拍。他往右走，头也不回地把红心信封往肩后一抛。信封在空中翻转。她助跑两步跳起来，在半空接住，冲力带着她转了半圈，红围巾甩出一道长长的红弧，落地时顺势迈步，把信封贴在胸口，粉色的光洒满她全身。他回头看了一眼，温暖地笑，继续走。
+0-4秒。夜空里一弯细细的月牙。镜头以步行速度侧向跟拍。他往右走，头也不回地把红心信封往肩后一抛。信封在空中翻转。她助跑两步跳起来，在半空接住，冲力带着她转了半圈，红围巾甩出一道长长的红弧，落地时顺势迈步，把信封贴在胸口，粉色的光洒满她全身。他回头看了一眼，温暖地笑，继续走。
 
-5-10秒。镜头推进信封的光里，光充满画面，再拉出来时已是延时：太阳和月亮快速划过天空，天色平滑地在黎明、黄昏、夜晚之间循环，不要明暗闪烁；秋草从金黄变成枯褐，落叶横着刮过镜头。她独自往前走，围巾在风里飘，手里的信封慢慢暗下去。延时停在夜晚。远处他从纸袋里抽出一条发光的粉色语音波形丝带，松手，丝带在风里像缎带一样起伏展开。她一看到光，从拖着步子突然冲刺，围巾在身后拉成一条直线，起跳抓住丝带，丝带绕上她的手腕，一闪一闪，传出闷闷的、听不清字的温暖男声。她笑了，比上次小。他回头看一眼。
+4-9秒。镜头推进信封的光里，光充满画面，再拉出来时已是延时：夜晚一个接一个平滑地掠过，不要明暗闪烁，月亮每一夜都更圆一点，从细月牙长成一轮满月；秋草从金黄变成枯褐，落叶横着刮过镜头。她独自往前走，围巾在风里飘，手里的信封慢慢暗成灰色。延时停在满月的夜晚。远处他从纸袋里抽出一条发光的粉色语音波形丝带，松手，丝带在风里像缎带一样起伏展开。她一看到光，从拖着步子突然冲刺，围巾在身后拉成一条直线，起跳抓住丝带，丝带绕上她的手腕，一闪一闪，传出闷闷的、听不清字的温暖男声。她笑了，比上次小。他回头看一眼。
 
-10-15秒。一阵风卷着落叶扫过镜头，带出更长更快的延时：更多的日月轮转，原野结霜，然后下起小雪。她肩膀垂下来，拖着脚走，围巾沉沉地垂着，上面落了雪。延时停在夜晚。前面，他把手伸进小小的纸袋，不可思议地掏出一整张迷你烛光双人桌，一个流畅的动作放在路中间，继续往前走。桌面只到她膝盖，椅子只到她脚踝。烛光一照到她的脸，她的背立刻挺直，脚步加快，坐上小椅子，膝盖顶到胸口，在烛光里露出疲惫的笑，雪花绕着蜡烛落下，一小段温暖的弦乐。蜡烛噗地灭了，一缕青烟升起，音乐戛然而止，只剩冷蓝色。
+9-16秒。一阵风卷着落叶扫过镜头，带出更长的延时：月亮由圆变缺，缩成一条线，又重新长圆；原野结霜，然后下起小雪。她肩膀垂下来，拖着脚走，围巾沉沉地垂着，上面落了雪，手腕上的丝带已经不亮了。延时停在夜晚。前面，他从小小的纸袋里掏出一张折叠的小桌，往路上一放，桌子啪地弹开，变成一张正常大小的烛光双人餐桌，两把椅子，一支点着的蜡烛，两只酒杯。他替她拉开椅子，自己坐到对面。烛光一照到她的脸，她的背立刻挺直，坐下。两个人碰杯，都在笑，温暖的金色烛光照着两张脸，雪花绕着烛火落下，一小段温暖的弦乐。蜡烛噗地灭了，画面暗了一拍，音乐戛然而止。冷蓝色的月光亮回来时，对面的椅子空了，她一个人坐着，酒杯还举在半空。路的远处，他小小的身影抱着纸袋往前走，回头看了一眼。
 
-15-22秒。她起身往前走，路到头是悬崖。她急停，鞋跟打滑，雪沫溅出崖边，围巾的两端甩到深渊上方，倒吸一口气。镜头一个流畅的动作向后上方升起，变成高处的大全景：两座悬崖，中间漆黑的深渊，她身后的雪地小路上远远散着三样不再发光的面包屑。对面崖上，他转过身，还是那个温暖的笑，从纸袋里又掏出一封一模一样的红心信封，轻轻一抛。她的手下意识地从腰边伸出去，伸到一半停住，收回身侧。信封打着转飘进深渊，一个小小的光点越来越小，一声越来越远的叮，没有落地声。她的目光跟着它往下，围巾两端慢慢落回身侧，脸平静下来。在大全景上停住，一片安静。
+16-24秒。她起身往前走，路到头是悬崖，天上一轮满月。她急停，鞋跟打滑，雪沫溅出崖边，围巾的两端甩到深渊上方，倒吸一口气。镜头不停，越过深渊滑向对面崖上的他，停在他手边的近景：他转过身，还是那个温暖的笑，这次没有伸手进纸袋，只从大衣口袋里摸出一张小小的白边方形照片卡，照片里是她围着红围巾的样子，照片下方有一颗空心的爱心轮廓，卡片上没有任何文字。他用一根食指轻轻点了一下，爱心啵地填成实心的红色，弹出一小圈光。他随手把卡片往深渊里一弹。镜头跟着卡片打着转往下飘，掠过满月，带到崖边的她：她的手下意识地从腰边伸出去，伸到一半停住，收回身侧。镜头一个流畅的动作向后上方升起，变成高处的大全景：两座悬崖，漆黑的深渊，她身后的雪地小路上远远散着信封、丝带和那张空着的双人桌。卡片越飘越小，一声越来越远的叮，没有落地声。她的目光跟着它往下，围巾两端慢慢落回身侧，脸平静下来。在大全景上停住，一片安静。
 ```
 English:
 ```
-Mature, flat editorial-illustration 2D hand-drawn animation, thin even outlines, flat color blocks, muted cobalt, slate and charcoal; the only bright colors are her red scarf and the soft glow of each crumb. Fluid, continuous, choreographed motion: every action is carried by the momentum of the one before; full follow-through on hair, red scarf and coat hems; smear frames on fast moves; anticipation and speed ramps. One continuous take, no cuts. Style, faces and clothes follow the start frame throughout: she wears a long charcoal coat, black turtleneck, black trousers, black ankle boots, a very long red scarf, long straight black hair with blunt bangs; he wears a dark navy overcoat with a brown paper bakery bag in his left arm. No text, no morphing, no extra people. Audio: footsteps, wind, a soft chime each time a crumb lands, no dialogue.
+Mature, flat editorial-illustration 2D hand-drawn animation, thin even outlines, flat color blocks, muted cobalt, slate and charcoal; the only bright colors are her red scarf and the soft glow of each crumb. Fluid, continuous, choreographed motion: every action is carried by the momentum of the one before; full follow-through on hair, red scarf and coat hems; smear frames on fast moves; anticipation and speed ramps. One continuous take, no cuts. Style, faces and clothes follow the start frame throughout: she wears a long charcoal coat, black turtleneck, black trousers, black ankle boots, a very long red scarf, long straight black hair with blunt bangs; he wears a dark navy overcoat with a brown paper bakery bag in his left arm. No text, no usernames, no interface anywhere, no morphing, no extra people. Audio: footsteps, wind, a soft chime each time a crumb lands, no dialogue.
 
-0-5s. Camera tracks sideways at walking pace. He walks right and, without looking, flicks the heart-sealed envelope back over his shoulder. It tumbles through the air. She takes two running steps, leaps and catches it mid-air; the momentum spins her half around, her red scarf whipping out in a long red arc; she lands straight into her stride and presses the envelope to her chest, soft pink light washing over her. He glances back with a warm smile and walks on.
+0-4s. A thin crescent moon in the night sky. Camera tracks sideways at walking pace. He walks right and, without looking, flicks the heart-sealed envelope back over his shoulder. It tumbles through the air. She takes two running steps, leaps and catches it mid-air; the momentum spins her half around, her red scarf whipping out in a long red arc; she lands straight into her stride and presses the envelope to her chest, soft pink light washing over her. He glances back with a warm smile and walks on.
 
-5-10s. Camera pushes into the envelope's glow until it fills the frame, then pulls back out into a time-lapse: the sun and then the moon arc fast across the sky, the sky sweeping smoothly through dawn, dusk and night, no flicker; the autumn grass turns from gold to dead brown and dry leaves streak sideways past the lens. She walks on alone, scarf streaming in the wind, the envelope in her hand dimming. The time-lapse settles at night. Far ahead he draws a glowing pink voice-message waveform ribbon out of the paper bag and lets it go; it unfurls in the wind, rippling like a silk ribbon. The instant she sees the glow she breaks from a trudge into a sprint, scarf stretched straight out behind her, jumps and snatches the ribbon; it coils around her wrist, pulsing with a warm muffled male murmur, no words. A smaller smile. He glances back.
+4-9s. Camera pushes into the envelope's glow until it fills the frame, then pulls back out into a time-lapse: night after night sweeps past smoothly, no flicker, and each night the moon is fuller, growing from the thin crescent to a full moon; the autumn grass turns from gold to dead brown and dry leaves streak sideways past the lens. She walks on alone, scarf streaming in the wind, the envelope in her hand dimming to grey. The time-lapse settles on a full-moon night. Far ahead he draws a glowing pink voice-message waveform ribbon out of the paper bag and lets it go; it unfurls in the wind, rippling like a silk ribbon. The instant she sees the glow she breaks from a trudge into a sprint, scarf stretched straight out behind her, jumps and snatches the ribbon; it coils around her wrist, pulsing with a warm muffled male murmur, no words. A smaller smile. He glances back.
 
-10-15s. A gust sweeps leaves across the lens into a longer, faster time-lapse: more sun and moon arcs, frost spreading over the field, then light snow. Her shoulders drop, her feet drag, the scarf hangs heavy with snow on it. It settles at night. Ahead, he reaches into the small paper bag and impossibly pulls out a whole tiny candlelit table for two, sets it on the path in one smooth motion and walks on. Tabletop at her knee height, chairs at her ankle height. The instant the candlelight touches her face her spine straightens and her step quickens; she sits on the tiny chair, knees up by her chest, a tired smile in candlelight, snowflakes falling around the flame, a short warm string phrase. The candle puffs out, a thread of smoke rises, the music cuts dead, cold blue.
+9-16s. A gust sweeps leaves across the lens into a longer time-lapse: the moon wanes to a sliver and grows full again; frost spreads over the field, then light snow. Her shoulders drop, her feet drag, the scarf hangs heavy with snow on it, the ribbon on her wrist gone dull. It settles at night. Ahead, he pulls a small folded table out of the little paper bag and sets it on the path; it springs open into a full-size candlelit dinner table for two, two chairs, one lit candle, two wine glasses. He pulls out a chair for her and sits down opposite. The instant the candlelight touches her face her spine straightens; she sits. They clink glasses, both smiling, warm golden candlelight on both faces, snowflakes falling around the flame, a short warm string phrase. The candle puffs out, the frame goes dark for one beat, the music cuts dead. When cold blue moonlight returns the chair opposite her is empty; she sits alone, her glass still raised. Far down the path his small figure walks on with the paper bag and glances back.
 
-15-22s. She rises, walks on, and the path ends at a cliff. She skids to a stop, snow spraying over the edge, both scarf ends swinging out over the void, a sharp gasp. In one smooth move the camera cranes up and back to a high wide shot: two cliffs, a black chasm between, three dead crumbs lying far apart on the snowy path behind her. On the far cliff he turns, the same warm smile, takes one more identical heart-sealed envelope from the paper bag and tosses it lightly. Her hand reaches out from her hip on reflex, stops halfway, and comes back to her side. The envelope spins down into the chasm, a small point of light shrinking, one receding chime, no landing. Her eyes follow it down; the scarf ends settle against her coat; her face goes still. Hold on the wide shot in silence.
+16-24s. She rises, walks on, and the path ends at a cliff under a full moon. She skids to a stop, snow spraying over the edge, both scarf ends swinging out over the void, a sharp gasp. Without stopping, the camera glides across the chasm to him on the far cliff and settles close on his hands: he turns with the same warm smile and, not reaching into the bag this time, takes a small square photo card with a white border from his coat pocket. The photo shows her in her red scarf; below the photo is one empty heart outline; no text on the card. He taps the heart once with one fingertip: it pops into solid red with a small ring of light. He flicks the card casually out over the chasm. The camera follows the card as it spins down past the full moon and finds her at the edge: her hand reaches out from her hip on reflex, stops halfway, and comes back to her side. In one smooth move the camera cranes up and back to a high wide shot: two cliffs, the black chasm, and far apart on the snowy path behind her the envelope, the ribbon and the empty table for two. The card shrinks as it falls, one receding chime, no landing. Her eyes follow it down; the scarf ends settle against her coat; her face goes still. Hold on the wide shot in silence.
 ```
 
-**风险**：Higgsfield 自己写过 "complex single takes can morph"。最容易出问题的是第三段从纸袋里掏出桌子，和第二段的丝带。480p 里如果变形，先把那一段的动作写简单一点再抽一次；两次不行再退到方案 B。
-**Risk**: Higgsfield's own note: "complex single takes can morph". The likeliest trouble spots are the table out of the paper bag and the ribbon. If a 480p take morphs there, simplify that window's action and re-roll once; if it fails twice, fall back to Plan B.
+**风险**：Higgsfield 自己写过 "complex single takes can morph"。最容易出问题的是第三段桌子弹开和他离开座位，以及第四段镜头越过深渊拍照片卡的近景。480p 里如果变形，先把那一段的动作写简单一点再抽一次；两次不行再退到方案 B。
+**Risk**: Higgsfield's own note: "complex single takes can morph". The likeliest trouble spots are the table springing open with him leaving his chair, and the camera crossing the chasm for the close shot of the photo card. If a 480p take morphs there, simplify that window's action and re-roll once; if it fails twice, fall back to Plan B.
 
 ---
 
