@@ -38,6 +38,9 @@ TapNow settings: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, chan
 
 ### 起始帧 · Start frame（Kling 图片模型）
 
+Jackie 2026-12-18 选定了一张：两人一前一后往右走，他侧脸看前方，信封落在他脚跟后面。结束帧用这张图生图。
+Jackie approved a frame on 2026-12-18: both walk right in single file, he looks ahead in profile, the envelope falls behind his heels. The end frame is made image-to-image from it.
+
 只挂红围巾那个视频的截图做参考，不要挂 max_chen 那张：那张是校园日漫，两张一起挂，模型会融合出学生脸。
 Attach only the red-scarf video frame as reference, not the max_chen frame: that one is school anime, and with both attached the model blends them into a schoolgirl face.
 
@@ -98,7 +101,7 @@ Below her, a small square photo card with a white border flutters down into the 
 ```
 成熟的平面编辑插画风格的 2D 手绘动画，流畅的线条，笔触有粗细变化，平涂色块，低饱和的钴蓝、石板灰和炭灰，唯一的亮色是她的红围巾和面包屑的柔光。动作流畅连贯、一气呵成：每个动作都由上一个动作的冲力带出来，头发、红围巾和大衣下摆有完整的跟随动作，快速动作带拖影帧，有预备动作和变速。一个连续长镜头，没有剪辑。画风、脸和衣服全程跟起始帧一致：她穿长款炭灰色大衣、黑色高领、黑裤子、黑短靴，围一条很长的红围巾，黑色长直发加齐刘海；他穿深海军蓝大衣，怀里抱着牛皮纸面包袋，长得英俊、温暖、讨人喜欢，每次笑都是真心的，不是坏笑。画面里不要出现任何文字、用户名或界面，不要变形，不要多出其他人。声音：脚步、风、每颗面包屑落地时一声轻轻的叮，没有对白。
 
-0-4秒。夜空里一弯细细的月牙。镜头以步行速度侧向跟拍。他往右走，看着前方，手一松，红心信封从他髋部后面落下。信封在空中翻转。她助跑两步跳起来，在半空接住，冲力带着她转了半圈，红围巾甩出一道长长的红弧，落地时顺势迈步，把信封贴在胸口，粉色的光洒满她全身。他回头看了一眼，温暖地笑，继续走。
+0-4秒。夜空里一弯细细的月牙。镜头以步行速度侧向跟拍。他往右走，看着前方，红心信封从他髋部后面落下，在路面上轻轻弹起一下。她快步冲上去，俯身在它弹起时一把接住，冲力带着她转了半圈，红围巾甩出一道长长的红弧，落地时顺势迈步，把信封贴在胸口，粉色的光洒满她全身。他回头看了一眼，温暖地笑，继续走。
 
 4-9秒。镜头推进信封的光里，光充满画面，再拉出来时已是延时：夜晚一个接一个平滑地掠过，不要明暗闪烁，月亮每一夜都更圆一点，从细月牙长成一轮满月；秋草从金黄变成枯褐，落叶横着刮过镜头。她独自往前走，围巾在风里飘，手里的信封慢慢暗成灰色。延时停在满月的夜晚。远处他从纸袋里抽出一条发光的粉色语音波形丝带，松手，丝带在风里像缎带一样起伏展开。她一看到光，从拖着步子突然冲刺，围巾在身后拉成一条直线，起跳抓住丝带，丝带绕上她的手腕，一闪一闪，传出闷闷的、听不清字的温暖男声。她笑了，比上次小。他回头看一眼。
 
@@ -110,7 +113,7 @@ English:
 ```
 Mature, flat editorial-illustration 2D hand-drawn animation, fluid tapered brush-like linework, flat color blocks, muted cobalt, slate and charcoal; the only bright colors are her red scarf and the soft glow of each crumb. Fluid, continuous, choreographed motion: every action is carried by the momentum of the one before; full follow-through on hair, red scarf and coat hems; smear frames on fast moves; anticipation and speed ramps. One continuous take, no cuts. Style, faces and clothes follow the start frame throughout: she wears a long charcoal coat, black turtleneck, black trousers, black ankle boots, a very long red scarf, long straight black hair with blunt bangs; he wears a dark navy overcoat with a brown paper bakery bag held against his chest, handsome, warm and charming, every smile open and genuine, never sly. No text, no usernames, no interface anywhere, no morphing, no extra people. Audio: footsteps, wind, a soft chime each time a crumb lands, no dialogue.
 
-0-4s. A thin crescent moon in the night sky. Camera tracks sideways at walking pace. He walks right, facing ahead, and lets the heart-sealed envelope drop from his hand behind his hip. It tumbles through the air. She takes two running steps, leaps and catches it mid-air; the momentum spins her half around, her red scarf whipping out in a long red arc; she lands straight into her stride and presses the envelope to her chest, soft pink light washing over her. He glances back with a warm smile and walks on.
+0-4s. A thin crescent moon in the night sky. Camera tracks sideways at walking pace. He walks right, facing ahead, as the heart-sealed envelope drops from behind his hip and bounces once softly off the path. She darts forward and scoops it out of the air on the bounce; the momentum spins her half around, her red scarf whipping out in a long red arc; she lands straight into her stride and presses the envelope to her chest, soft pink light washing over her. He glances back with a warm smile and walks on.
 
 4-9s. Camera pushes into the envelope's glow until it fills the frame, then pulls back out into a time-lapse: night after night sweeps past smoothly, no flicker, and each night the moon is fuller, growing from the thin crescent to a full moon; the autumn grass turns from gold to dead brown and dry leaves streak sideways past the lens. She walks on alone, scarf streaming in the wind, the envelope in her hand dimming to grey. The time-lapse settles on a full-moon night. Far ahead he draws a glowing pink voice-message waveform ribbon out of the paper bag and lets it go; it unfurls in the wind, rippling like a silk ribbon. The instant she sees the glow she breaks from a trudge into a sprint, scarf stretched straight out behind her, jumps and snatches the ribbon; it coils around her wrist, pulsing with a warm muffled male murmur, no words. A smaller smile. He glances back.
 
