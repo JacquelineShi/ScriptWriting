@@ -311,3 +311,32 @@ Eight frames, one location. Once frame 1 is approved, everything else is image-t
 - 全程无对白，无画面内文字，唯一的字在字卡。
 - pattern 靠口袋、回头、间距、最后一颗说明白，没人解释。
 - 他每次回头都是真心的，不是反派；她的身体每次都不一样：跳着接、冲刺、挺直、伸手又收回。
+
+---
+
+## 发布 · Publishing（2026-12-18）
+
+Metricool 里三个平台共用一条帖子（同一段文案、同样五个标签）。YouTube 标题单独填。
+One shared Metricool post for all three platforms (same caption, same five hashtags). The YouTube title goes in its own field.
+
+**YouTube 标题 · YouTube title**
+```
+What Breadcrumbing Looks Like | Dating, Explained Ep. 1
+```
+
+**文案 · Caption**
+```
+this is what breadcrumbing feels like. every time you're ready to let go, he sends a little more.
+
+Dating, Explained is an animated series that puts a name to the patterns of modern dating, from the team behind Bondary.
+```
+
+**标签 · Hashtags**
+```
+#breadcrumbing #situationship #datinginyour30s #datingadvice #animatedseries
+```
+
+核实情况 · Verification: #breadcrumbing, TikTok tag page shows 51.2M views (checked 2026-12-18). #situationship and #datinginyour30s (about 726M views) were checked for EP03. #datingadvice appears on breadcrumbing posts by dating coaches; volume not checked this session. #animatedseries not checked.
+
+封面在 Instagram 和 YouTube 用 Metricool 的 Upload video thumbnail；TikTok 发布后在 app 里 Edit post → Edit cover 换成 cover.png，不行就在 Metricool 的 Select cover 选 3.6 秒那一帧。YouTube 新建播放列表 "Dating, Explained"。
+Cover: Upload video thumbnail in Metricool for Instagram and YouTube; on TikTok, after posting, Edit post then Edit cover with cover.png in the app, or else pick the 3.6 s frame with Metricool's Select cover. On YouTube, start a playlist "Dating, Explained".
