@@ -1,7 +1,7 @@
 # Dating, Explained. EP1 · Breadcrumbing
 
-无对白，靠夸张的视觉隐喻解释一个 pattern。约 21 秒正片加 1 秒字卡，四段 Kling 4.5 片段（首尾帧），一个场景。
-No dialogue; one pattern explained through an exaggerated visual metaphor. About 21 s plus a 1 s card, four Kling 4.5 clips (start and end frames), one location.
+无对白，靠夸张的视觉隐喻解释一个 pattern。约 22 秒正片加 1 秒字卡，一个场景，一个长镜头。首选 Kling 4.5 单次生成 22 s（方案 A）；四段首尾帧版本保留作备用（方案 B）。
+No dialogue; one pattern explained through an exaggerated visual metaphor. About 22 s plus a 1 s card, one location, one long take. First choice is a single 22 s Kling 4.5 generation (Plan A); the four-clip start-and-end-frame version stays as the fallback (Plan B).
 
 状态：草稿，2026-12-18。结尾按 Jackie 选的版本：他在对面崖上又丢一颗，掉进深渊。
 Status: draft, 2026-12-18. Ending as Jackie chose: he drops one more crumb from the far side, into the chasm.
@@ -27,6 +27,50 @@ Status: draft, 2026-12-18. Ending as Jackie chose: he drops one more crumb from 
 **Pace rule**: every walking stretch is compressed into about one second of time-lapse (strobing sky); every crumb gets a full slow second. Fast is time passing, slow is hope.
 
 ---
+
+## 方案 A · 单次生成 · Plan A · One generation（推荐 · recommended）
+
+Kling 4.5 在 Higgsfield 上一次能出 3 到 45 秒，支持起始帧加结束帧，prompt 里按时间段分镜，声音原生生成。这一集是一条路上的长镜头，世界在变，人不变，正好是单次生成的用法。设定：22 s，9:16，先 480p Draft 看构图和节奏，再渲染 1080p。
+Kling 4.5 on Higgsfield renders 3 to 45 s in one generation, takes a start frame and an end frame, reads a prompt split into timed shots, and generates audio natively. This episode is one long take down one path, the world changing around two unchanged people, which is exactly what a single generation is for. Settings: 22 s, 9:16, a 480p Draft first for composition and pace, then the 1080p render.
+
+**需要的图：两张。** 起始帧和结束帧。中间的面包屑、烛光桌、悬崖全部靠文字，4.5 不支持中途插关键帧。
+**Frames needed: two.** Start and end. Everything between (crumbs, table, cliff) comes from the prompt; 4.5 takes no mid-point keyframes.
+
+**起始帧 · Start frame (Seedream)**
+```
+2D anime, bold clean linework, flat cel shading, deep slate-blue night, no text, no logos.
+Side view of a straight dirt path at night across an empty slate-blue field, a small glowing New York skyline on the far horizon. A tall man in a dark jacket walks left to right, a small leather drawstring pouch at his hip, his right hand just releasing a palm-sized glowing pink speech-bubble with a tiny heart, caught in mid-air above the path. Three steps behind him, a woman in her early thirties with dark shoulder-length hair, cream knit sweater, a long burgundy scarf hanging loose and open, dark trousers, white sneakers, walking with a light bounce, eyes on the falling bubble, open hopeful face. The bubble is the only warm light.
+```
+（围巾从一开始就挂着，中途只是围紧，这样单镜头里不用凭空变出一条围巾。）
+(The scarf is there from the start and only gets wrapped tight later, so the single take never has to invent one.)
+
+**结束帧 · End frame (image-to-image from the start frame)**
+```
+Same style, same two characters and clothes. Wide shot from above and to the side at night: two cliffs with a black chasm between. The woman stands at the very edge of the near cliff, feet together, scarf wrapped tight, looking down. Below her a small pink glowing crumb falls into the chasm, trailing a thin pink streak. On the far cliff the man stands turned toward her, warm smile, one hand just leaving his pouch. Behind her, three dim grey crumbs lie far apart along the path. The small New York skyline glows beyond him.
+```
+
+**Kling 4.5 prompt（22 s）**
+```
+2D anime, bold clean linework, flat cel shading, exaggerated squash and stretch, soft speed lines on fast motion. Deep slate-blue night, one warm pink glow for every crumb. No text, no logos. Style, faces and clothes follow the start frame throughout: the woman in a cream knit sweater, long burgundy scarf, dark trousers, white sneakers; the man in a dark jacket with a small leather pouch at his hip. One continuous take, no cuts. Audio: footsteps on dirt, wind, small chimes, no dialogue, no music unless stated.
+
+0-5s. Camera tracks sideways at walking pace along a straight dirt path across an empty night field, a small New York skyline on the horizon. The man walks ahead, drops a palm-sized glowing pink speech-bubble with a tiny heart from his pouch. It bounces once with a soft chime. The woman skips forward, scoops it up and presses it to her chest, eyes closed, wide smile. He glances back over his shoulder with a warm smile and keeps walking.
+
+5-10s. Time-lapse: the sky flips night, day, night, five or six times in two seconds while she walks on alone, slower, the bubble in her hand fading to grey. The strobing stops at night. Far ahead he drops a glowing pink voice-message waveform bar from his pouch; it bounces with a chime. She jogs to it, crouches, picks it up; its bars pulse with a warm muffled male murmur, no words. A smaller smile. He glances back, then walks on.
+
+10-15s. A longer, faster time-lapse. She pulls the scarf tight around her neck and drags her feet, the path behind her endless. It stops at night. Ahead on the path sits a tiny candlelit table for two, stool-sized, with a warm pool of light. She sits on the tiny chair, knees up, tired smile in candlelight, a short warm string phrase. The candle gutters out, a thread of smoke, the music cuts dead, cold blue light. Far down the path his small figure glances back.
+
+15-22s. She walks on and stops dead at a cliff edge, heels skidding, arms out, a sharp gasp. Camera pulls back and up into a wide high shot: two cliffs, a black chasm between, three dim grey crumbs far apart on the path behind her. On the far cliff he turns, gives the same warm smile, and lets one more glowing pink crumb fall from his pouch. It sinks into the chasm, a pink streak into black, one small receding chime. Her eyes follow it down; her face settles, still. Hold on the wide shot in silence.
+```
+
+**成本（Higgsfield 博客 2026-12-14 的价，Plus 计划）**：480p Draft 每秒 1 credit，22 s 约 22 credits（约 1.1 美元）；1080p 每秒 2.5 credits，约 55 credits（约 2.7 美元）。博客自己的 45 s 示例抽了四次 Draft 才过，按三到四次 Draft 预算。
+**Cost (Higgsfield blog prices, 2026-12-14, Plus plan)**: 480p Draft is 1 credit per second, about 22 credits (about $1.1) for 22 s; 1080p is 2.5 credits per second, about 55 credits (about $2.7). The blog's own 45 s example took four Draft attempts, so budget three or four.
+
+**风险**：Higgsfield 自己写的："complex single takes can morph"，而且批次之间质量不稳。如果 Draft 里人物中途变形或面包屑丢了，先按博客的建议在同一段里把道具每一镜都重提一次（上面已经这样写了），再抽一次；两次还不行就退到方案 B，把 22 s 拆成四段首尾帧分别生成。
+**Risk**: Higgsfield's own words: "complex single takes can morph", and quality varies between batches. If a Draft morphs a character or drops a crumb, keep the prop named in every shot (done above) and re-roll once; if it fails twice, fall back to Plan B, the same 22 s as four start-and-end-frame clips.
+
+---
+
+## 方案 B · 四段备用 · Plan B · Four clips, fallback
 
 ## 风格与角色 · Style and characters
 
