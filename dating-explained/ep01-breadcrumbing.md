@@ -280,8 +280,8 @@ A little, every few weeks, enough to keep you walking, and it never leads anywhe
 DATING, EXPLAINED.
 ```
 
-定稿（2026-12-18）：浅紫色词条封底 ep01/endcard.png，breadcrumbing、音节、noun、三行定义 "Just enough attention, / every few weeks, / to keep you following."、Bondary logo、"follow for more of modern dating, explained"。Jackie 选浅色版，因为夜色版没法给以后每一集复用。封面 ep01/cover.png：信封那一帧加左对齐词条，副标题 "just enough to keep you hoping"。
-Final (2026-12-18): the light lavender dictionary end card, ep01/endcard.png. Jackie chose the light one because a night version cannot be reused for every episode. Cover: ep01/cover.png, the envelope frame with the left-aligned entry and the line "just enough to keep you hoping".
+定稿（2026-12-18）：封底淡入 0.3 秒后完整停 1 秒。浅紫色词条封底 ep01/endcard.png，breadcrumbing、音节、noun、三行定义 "Just enough attention, / every few weeks, / to keep you following."、Bondary logo、"follow for more of modern dating, explained"。Jackie 选浅色版，因为夜色版没法给以后每一集复用。封面 ep01/cover.png：信封那一帧加左对齐词条，副标题 "just enough to keep you hoping"。
+Final (2026-12-18): the end card fades in over 0.3 s and holds for 1 s. The light lavender dictionary end card, ep01/endcard.png. Jackie chose the light one because a night version cannot be reused for every episode. Cover: ep01/cover.png, the envelope frame with the left-aligned entry and the line "just enough to keep you hoping".
 
 字卡停 2.5 秒：有定义要读，1 秒不够。如果定义改放到 caption 里，字卡可以回到 1 秒。口号待定，候选："follow for more of modern dating, explained"。
 The card holds 2.5 s: there is a definition to read and 1 s is not enough. If the definition moves to the caption, the card can go back to 1 s. The follow line is open; candidate: "follow for more of modern dating, explained".
