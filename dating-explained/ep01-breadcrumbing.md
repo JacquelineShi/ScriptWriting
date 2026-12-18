@@ -6,6 +6,9 @@ No dialogue; one pattern explained through an exaggerated visual metaphor. About
 状态：草稿，2026-12-18。设计按 Jackie 的决定：新女主（黑长直、齐刘海、红围巾），他抱着牛皮纸面包袋，成熟的平面编辑插画风格。四颗面包屑越给越省力：红心信封、语音丝带、一顿他坐下来陪她的烛光晚餐（然后椅子空了）、照片卡上的一个赞。时间用月相表示。结尾他在对面崖上把那张照片卡弹进深渊。
 Status: draft, 2026-12-18. Design per Jackie's decisions: a new heroine (long straight black hair, blunt bangs, red scarf), he carries a brown paper bakery bag, mature flat editorial style. Four crumbs, each cheaper than the last: a heart-sealed envelope, a voice-message ribbon, a candlelit dinner he sits down to (then his chair is empty), and a like on a photo card. Time is told by the moon's phase. At the end he flicks the photo card from the far cliff into the chasm.
 
+第一条 480p（24 s，TapNow，2026-12-18）Jackie 觉得可以。四段都演出来了，镜头转场都是运镜，没有硬切。弱点：她疲惫的那一段没演出来（10-11 s 她在跑）；月相变化很快、月亮很小；他离开后桌子不见了，结尾又出现；收手只收了一半。
+First 480p take (24 s, TapNow, 2026-12-18): Jackie finds it good. All four beats play, and every transition is a camera move, no hard cuts. Weak spots: her tired stretch does not play (she runs at 10-11 s); the moon changes fast and is small; the table disappears once he leaves and is back at the end; the hand only half comes back.
+
 ---
 
 ## 中文速览
