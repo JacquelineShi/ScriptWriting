@@ -82,7 +82,9 @@ The woman follows, near the left edge of the frame, five steps behind him: a tal
 ```
 参考图只提供画风、两个人的长相和衣服。构图、机位和场景全部换掉，不要沿用参考图的侧面构图。
 
-同样的画风，同样的两个人，同样的衣服。夜晚，从高处侧面俯拍的大全景：两座悬崖，中间是一道漆黑的深渊。天上一轮又大又亮的满月。地上和崖边都积着薄雪，原野一片白。
+画风和参考图完全一致：平涂色块，简洁的形状，很少的阴影，低饱和的钴蓝、石板灰和炭灰，带一点纸张颗粒。背景和人物一样简化：岩壁是几块平涂的色面，没有岩石纹理；雪是低饱和的灰蓝白色，不是亮白；月亮是一个平涂的圆，没有环形山；夜空是平的渐变，没有细致的云。不要新海诚那种精细的日漫背景，不要写实的月亮，不要细节丰富的风景画。
+
+同样的两个人，同样的衣服。夜晚，从高处侧面俯拍的大全景：两座悬崖，中间是一道漆黑的深渊。天上一轮又大又亮的满月。地上和崖边都积着薄雪，原野一片白。
 
 近处的崖边，她双脚并拢站在最边缘，长款炭灰色大衣，黑色长直发和齐刘海，红围巾的两端刚刚从深渊上方落回来，垂在她身侧。她一只手停在腰边，半抬着，像刚伸出去又收了回来，低头看着下面。她身后的雪地小路上，远远地隔着很大距离，留着三样已经不发光的东西：一封信封，一条波形丝带，一张正常大小的双人餐桌，桌上的蜡烛已经熄了，两把椅子都空着。
 
@@ -92,7 +94,9 @@ English:
 ```
 The reference image gives only the art style, the two characters' faces and their clothes. Replace the composition, camera angle and setting entirely; do not keep the reference's side-view layout.
 
-Same style, same two characters, same clothes. Night. A wide shot from high and to the side: two cliffs with a black chasm between. A large bright full moon in the sky. A thin layer of snow covers the ground and the cliff edges; the field is white.
+Match the reference's style exactly: flat color blocks, simple shapes, minimal shading, muted cobalt, slate and charcoal, subtle paper grain. The background is as simplified as the characters: the cliff walls are a few flat color planes with no rock texture; the snow is a muted grey-blue white, not bright white; the moon is a flat disc with no craters; the sky is a flat gradient with no detailed clouds. Not Makoto Shinkai-style detailed anime backgrounds, no realistic moon, no richly detailed landscape painting.
+
+Same two characters, same clothes. Night. A wide shot from high and to the side: two cliffs with a black chasm between. A large bright full moon in the sky. A thin layer of snow covers the ground and the cliff edges; the field is white.
 
 On the near cliff she stands at the very edge, feet together, in her long charcoal coat, long straight black hair and blunt bangs, the two ends of her red scarf just settling back against her sides after swinging out over the chasm. One hand is half raised at her hip, as if it had just reached out and come back. She looks down. Behind her on the snowy path, far apart, lie three crumbs that no longer glow: an envelope, a waveform ribbon, and a full-size dinner table for two with a dead candle and two empty chairs.
 
