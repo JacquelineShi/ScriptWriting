@@ -38,6 +38,9 @@ TapNow settings: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, chan
 
 ### 起始帧 · Start frame（Kling 图片模型）
 
+只挂红围巾那个视频的截图做参考，不要挂 max_chen 那张：那张是校园日漫，两张一起挂，模型会融合出学生脸。
+Attach only the red-scarf video frame as reference, not the max_chen frame: that one is school anime, and with both attached the model blends them into a schoolgirl face.
+
 他在起始帧里不回头，回头留给视频的 0-4 秒。上一版写了回头和往身后丢，模型画成了两人面对面递信封。
 He does not look back in the start frame; the glance back is left to the video's 0-4 s. The previous version asked for both, and the model drew the two facing each other, handing over the envelope.
 
@@ -45,7 +48,7 @@ He does not look back in the start frame; the glance back is left to the video's
 ```
 参考图只用于画风。她的发型、脸、衣服和整个场景都按下面的描述来。
 
-成熟的平面编辑插画风格的 2D 动画画面：干净简洁的造型，细而均匀的轮廓线，平涂色块，只有很少的柔和阴影，色调是低饱和的钴蓝、石板灰和炭灰，成年人的比例略微拉长，表情克制含蓄，带一点纸张颗粒感。人物是三十出头的成年人，不是青少年。不要 3D，不要皮克斯或迪士尼风格，不要光亮的日漫风，不要大眼睛。画面里不要出现任何文字或字母。
+成熟的平面编辑插画风格的 2D 动画画面：干净简洁的造型，细而均匀的轮廓线，平涂色块，只有很少的柔和阴影，色调是低饱和的钴蓝、石板灰和炭灰，成年人的比例略微拉长，表情克制含蓄，带一点纸张颗粒感。人物是三十出头的成年人，不是青少年。不要 3D，不要皮克斯或迪士尼风格，不要光亮的日漫风，不要大眼睛，不要圆脸，不要学生或少女的样子。画面里不要出现任何文字或字母。
 
 竖版 9:16 画面。夜晚。画面上方三分之二是深钴蓝色的夜空，有几颗星星，高处挂着一弯细细的月牙，地平线上有一小片纽约天际线。下方三分之一是一条从左到右的笔直土路，穿过一片空旷的、枯黄的秋草原野。
 
@@ -53,13 +56,13 @@ He does not look back in the start frame; the glance back is left to the video's
 
 男人走在前面，靠近画面右边：三十出头，高个子，深海军蓝大衣，深色裤子，深色皮鞋，正迈步往右走，背对着后面的女人，脸是侧脸，看着右前方。他怀里抱着一个皱巴巴的牛皮纸面包袋。他另一只手垂在髋部后面，刚刚松开一封小小的米白色信封，信封口封着一颗红心。信封正往他脚跟后面的路上落，发着柔和的光，照亮一小块地面。他没有看它。
 
-女人跟在后面，靠近画面左边，离他五步远：一个高挑优雅、三十出头的亚洲女人，黑色长直发垂到背中间，齐刘海。她穿长款炭灰色羊毛大衣，里面是黑色高领毛衣，黑色裤子，黑色短靴，脖子上绕了一圈很长的红围巾，两端垂过膝盖。她脚步轻快地往右走，眼睛看着前方路上那封发光的信封，带着一点期待的微笑。
+女人跟在后面，靠近画面左边，离他五步远：一个高挑优雅、三十出头的亚洲女人，黑色长直发垂到背中间，齐刘海。她穿长款炭灰色羊毛大衣，里面是黑色高领毛衣，黑色裤子，黑色短靴，脖子上绕了一圈很长的红围巾，两端垂过膝盖。她的长相成熟精致，不是少女脸：偏长的鹅蛋脸，颧骨清晰，下巴略长；细长的丹凤眼，眼尾微微上挑，瞳孔小而深；眉毛平直细长，刚好在刘海下面；鼻梁挺直；嘴小，唇色是低饱和的暗红。脖子修长，头小，身材高挑，大约八头身。她脚步轻快地往右走，眼睛看着前方路上那封发光的信封，神情沉静，带着一丝不易察觉的期待。
 ```
 English:
 ```
 Use the reference image for art style only. Her hair, face, clothes and the whole scene follow this description.
 
-Flat 2D animation still in a mature, graphic editorial style: clean simple shapes, thin even outlines, flat color blocks with minimal soft shading, muted cobalt, slate and charcoal palette, slightly elongated adult proportions, calm understated faces, subtle paper grain. Adults in their early thirties, not teenagers. Not 3D, not Pixar or Disney, not glossy anime, no oversized eyes. No text, no letters.
+Flat 2D animation still in a mature, graphic editorial style: clean simple shapes, thin even outlines, flat color blocks with minimal soft shading, muted cobalt, slate and charcoal palette, slightly elongated adult proportions, calm understated faces, subtle paper grain. Adults in their early thirties, not teenagers. Not 3D, not Pixar or Disney, not glossy anime, no oversized eyes, no round childlike faces, no schoolgirl look. No text, no letters.
 
 Vertical 9:16 frame. Night. The upper two thirds is a deep cobalt night sky with a few stars, a thin crescent moon high up, and a small New York skyline low on the horizon. The lower third is a straight dirt path running left to right across an empty field of dry pale autumn grass.
 
@@ -67,7 +70,7 @@ Composition: a side view of two people walking in single file toward the right e
 
 The man leads, near the right edge of the frame: tall, early thirties, dark navy overcoat, dark trousers, dark shoes, mid-stride toward the right, his back to the woman behind him, his face in profile looking ahead to the right. He holds a crumpled brown paper bakery bag against his chest. His other hand hangs down behind his hip and has just let go of a small cream envelope sealed with a red heart. The envelope is falling onto the path behind his heels, glowing softly, lighting a small patch of ground. He does not look at it.
 
-The woman follows, near the left edge of the frame, five steps behind him: a tall, elegant Asian woman in her early thirties with long straight black hair falling to mid-back and straight blunt bangs. She wears a long charcoal wool coat over a black turtleneck, black trousers, black ankle boots, and a very long red scarf wrapped once around her neck, both ends hanging past her knees. She walks to the right with a light step, eyes on the glowing envelope on the path ahead of her, a small hopeful smile.
+The woman follows, near the left edge of the frame, five steps behind him: a tall, elegant Asian woman in her early thirties with long straight black hair falling to mid-back and straight blunt bangs. She wears a long charcoal wool coat over a black turtleneck, black trousers, black ankle boots, and a very long red scarf wrapped once around her neck, both ends hanging past her knees. Her face is adult and refined, not girlish: a longer oval face with defined cheekbones and a slightly longer chin, narrow elongated phoenix eyes that lift at the outer corners, small dark irises, straight thin brows just under the bangs, a straight defined nose, a small calm mouth with muted dark red lips. Long neck, small head, tall slim adult proportions, about eight heads tall. She walks to the right with a light step, eyes on the glowing envelope on the path ahead of her, a composed face with only a faint, private hint of hope.
 ```
 
 ### 结束帧 · End frame（用起始帧图生图）
