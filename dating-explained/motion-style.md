@@ -40,10 +40,35 @@ The look comes from the approved start and end frames; this line only names it s
 model does not drift. Then state: "Style, faces and clothes follow the start frame throughout."
 
 ```
-Flat 2D hand-drawn animation in the light, airy editorial style of the start and end frames: fluid tapered brush-like linework, flat colour blocks, soft daylight, subtle paper grain. Surreal, exaggerated, playful.
+Mature, flat 2D editorial illustration style of the start and end frames: fluid tapered brush-like linework, a few bold flat colour blocks with strong contrast, bright clear daylight, subtle paper grain. The events are surreal and exaggerated; the people stay adult and understated. Not Ghibli or Miyazaki, not shoujo anime, not Disney.
 ```
 
 Bright, never a dark night mood (Jackie, 2026-12-19: night looks oppressive).
+
+## 2a. Adult look (from EP03 on)
+
+Jackie, 2026-12-19: EP02 came out looking like a Miyazaki film, not as adult as EP1. EP02
+shipped as it is; from EP03 on, frames and video prompts hold these four points.
+
+Jackie，2026-12-19：EP02 看起来像宫崎骏，没有 EP1 成熟。EP02 照发，从 EP03 起首尾帧和视频提示词都守这四点。
+
+- **Face**: her EP1 face. A longer oval face with defined cheekbones, narrow phoenix eyes that
+  lift at the outer corners, small dark irises, straight thin brows under the bangs, a small
+  mouth, tall adult proportions (about eight heads). No round face, no big sparkly eyes, no
+  heavy lashes, no blush. Write this in every frame prompt, even with a reference attached.
+- **Expressions**: understated. Name the emotion and its change, but in an adult register: a
+  small smile, eyes lowering, the smile falling away, a held breath. Carry big feelings in the
+  body and the motion, not in a wide-open cartoon mouth. Avoid words like "laughing",
+  "thrilled", "gasps", "eyes wide", "playful" for her face.
+- **Backgrounds**: modern New York reduced to a few flat planes and silhouettes. Not a
+  European storybook town (stone facades, mansard roofs, old lamp posts).
+- **Colour**: bright, but graphic: a few saturated flat colours with strong contrast, a clear
+  sky blue, her red scarf as the warm accent. Not pastel or watercolour.
+
+Seedream pulls toward a cute, Disney or Ghibli look (Jackie found it "too Disney-like" before
+EP02, and EP02's Seedream frames drifted that way). Whatever image model is used, spell the
+four points out in the frame prompt and compare the result against an EP1 frame before
+generating video.
 
 ## 3. Characters and props block
 
@@ -65,8 +90,8 @@ Each window is choreography, not a list of events.
   taking off. A static first second looks like a still.
 - **Speed contrast**: build (faster and faster), then a hard stop, then one beat of stillness.
   Name the pace: "The pace keeps accelerating until 0:17, then stops dead."
-- **Expressions at every emotional beat, and how they change**: "her eyes open wide, startled,
-  and her smile drops". The model keeps the last emotion it was told; it never invents the turn.
+- **Expressions at every emotional beat, and how they change**, in the adult register of 2a:
+  "her smile falls away, she holds her breath". The model keeps the last emotion it was told; it never invents the turn.
   When a face carries the beat, write the camera: "the camera pushes in to a close-up of her face".
 - **Order inside a beat follows perception**: she notices, opens her eyes, then the smile drops.
 - **Last window settles on the end frame**: describe what the end frame shows, in its words.

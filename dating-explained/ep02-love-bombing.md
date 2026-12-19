@@ -54,6 +54,12 @@ Sound: no dialogue. 0:00–0:08 a light romantic waltz on strings and piano that
 
 - Take 3 (Kling, Seedream frames, choreographed prompt): kept. Lively and exaggerated, the pedestal grows from the ground, and her face turns from bliss to panic in close-up. The stop lands at 18.5 s; during the grey seconds the scarf dulls and the pillar turns silver, then colour returns on the pull-back.
 
+## 风格 · Look
+
+EP02 came out more Ghibli-like than EP1 (round face, big eyes, wide-open expressions, a European
+storybook town, pastel colours). Jackie: publish EP02 as it is, fix it from EP03 on. The fix is in
+`motion-style.md`, section 2a.
+
 ## 封面 · Cover
 
 Same layout as EP1 (`tools/cover.js`). Options: A the coronation with fireworks (17.3 s), B gifts, billboards and orchestra (12.2 s), C the startled close-up with the crown (20.7 s). Jackie chose A with the line "swept off your feet, left up there" (EP1 size; she turned down "the whole sky, before the second date").
