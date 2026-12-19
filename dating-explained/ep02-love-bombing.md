@@ -3,7 +3,7 @@
 无对白。他用越来越夸张的示爱把她一路捧上云端，一个响指全部收回，她被困在没有楼梯的高柱顶上；镜头拉远，几百根柱子顶上都坐着戴皇冠的女人，地面上他正给下一个人递玫瑰。
 No dialogue. His ever-bigger gestures lift her into the clouds; one snap takes it all back and she is stuck on a pillar with no stairs. The camera pulls back to hundreds of pillars, a crowned woman on each, while down on the plaza he offers a rose to the next one.
 
-状态 · Status (2026-12-19): take 3 from the prompt below is the one Jackie kept. Upscaled in TapNow, finished with a fade-out at the end and the end card (0.3 s fade in, 0.7 s hold). Cover: three options in `ep02/post/cover_options/`, her choice pending.
+状态 · Status (2026-12-19): take 3 from the prompt below is the one Jackie kept. Upscaled in TapNow, finished with a fade-out at the end and the end card (0.3 s fade in, 0.7 s hold). Cover: option A, `ep02/post/EP02_cover.png`.
 
 ## 画面 · Frames
 
@@ -56,7 +56,7 @@ Sound: no dialogue. 0:00–0:08 a light romantic waltz on strings and piano that
 
 ## 封面 · Cover
 
-Same layout as EP1 (`tools/cover.js`). Options: A the coronation with fireworks (17.3 s), B gifts, billboards and orchestra (12.2 s), C the startled close-up with the crown (20.7 s). Line on all three for now: "the whole sky, before the second date".
+Same layout as EP1 (`tools/cover.js`). Options: A the coronation with fireworks (17.3 s), B gifts, billboards and orchestra (12.2 s), C the startled close-up with the crown (20.7 s). Jackie chose A with the line "swept off your feet, left up there" (EP1 size; she turned down "the whole sky, before the second date").
 
 ## 片尾 · End card
 
