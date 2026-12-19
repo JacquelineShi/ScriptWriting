@@ -86,7 +86,7 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 **标签 · Hashtags**
 ```
-#lovebombing #datingtok #datinginyour30s #datingstories #animatedseries
+#lovebombing #datinglife #datinginyour30s #datingstories #animatedseries
 ```
 
-核实情况 · Verification: #lovebombing, third-party articles from 2022-2023 report about 80M to 330M TikTok views (no live count found). #datingtok, reported at about 165M views (dated article). #datinginyour30s and #datingstories were checked for earlier episodes. #animatedseries not checked. #situationship from EP1 was dropped because love bombing is a different pattern.
+核实情况 · Verification: #lovebombing, third-party articles from 2022-2023 report about 80M to 330M TikTok views (no live count found). #datinglife replaces #datingtok, which only works on TikTok while this post also goes to Instagram and YouTube (Jackie, 2026-12-19); hashtag-analytics sites list it at about 260K to 530K Instagram posts (undated, not official). #datinginyour30s and #datingstories were checked for earlier episodes. #animatedseries not checked. #situationship from EP1 was dropped because love bombing is a different pattern.
