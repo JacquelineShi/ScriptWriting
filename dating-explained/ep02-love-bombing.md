@@ -3,7 +3,7 @@
 无对白。他用越来越夸张的示爱把她一路捧上云端，一个响指全部收回，她被困在没有楼梯的高柱顶上；镜头拉远，几百根柱子顶上都坐着戴皇冠的女人，地面上他正给下一个人递玫瑰。
 No dialogue. His ever-bigger gestures lift her into the clouds; one snap takes it all back and she is stuck on a pillar with no stairs. The camera pulls back to hundreds of pillars, a crowned woman on each, while down on the plaza he offers a rose to the next one.
 
-状态 · Status (2026-12-19): frames approved; Kling prompt below approved by Jackie ("much better now"), to generate.
+状态 · Status (2026-12-19): take 3 from the prompt below is the one Jackie kept. Upscaled in TapNow, finished with a fade-out at the end and the end card (0.3 s fade in, 0.7 s hold). Cover: three options in `ep02/post/cover_options/`, her choice pending.
 
 ## 画面 · Frames
 
@@ -51,6 +51,12 @@ Sound: no dialogue. 0:00–0:08 a light romantic waltz on strings and piano that
 
 - Take 1 (Kling, ChatGPT frames): story reads, but the frames drifted to detailed, realistic anime; finished with a hard music cut at the snap and the end card, kept as a fallback.
 - Take 2 (Kling, Seedream frames): style right and a hard stop at 0:17, but she kept smiling and sat down calmly (no expression was written), and the motion was stiff (beats written as events, not choreography).
+
+- Take 3 (Kling, Seedream frames, choreographed prompt): kept. Lively and exaggerated, the pedestal grows from the ground, and her face turns from bliss to panic in close-up. The stop lands at 18.5 s; during the grey seconds the scarf dulls and the pillar turns silver, then colour returns on the pull-back.
+
+## 封面 · Cover
+
+Same layout as EP1 (`tools/cover.js`). Options: A the coronation with fireworks (17.3 s), B gifts, billboards and orchestra (12.2 s), C the startled close-up with the crown (20.7 s). Line on all three for now: "the whole sky, before the second date".
 
 ## 片尾 · End card
 
