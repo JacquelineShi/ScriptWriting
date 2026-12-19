@@ -167,7 +167,7 @@ Transition in/out: [match previous ending and next opening; specify visible and 
 Post: [minimum necessary; or None. Outside generation prompt if it is an editing instruction.]
 ```
 
-For image-to-video, prioritize motion, dialogue, camera and sound. Write the motion per `docs/animation-motion-style.md` (the fixed motion paragraph, choreographed beats, a moving camera, an expression at every emotional beat). Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
+For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
 
 ## Final pre-generation checklist
 

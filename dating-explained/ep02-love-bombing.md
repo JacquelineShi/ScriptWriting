@@ -14,7 +14,7 @@ No dialogue. His ever-bigger gestures lift her into the clouds; one snap takes i
 
 ## Kling 4.5 prompt (27 s)
 
-Motion written per `docs/animation-motion-style.md`.
+Motion written per `dating-explained/motion-style.md`.
 
 ```
 EP02 Love Bombing · single take · 0:00–0:27

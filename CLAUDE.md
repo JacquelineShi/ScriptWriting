@@ -135,9 +135,6 @@ Change only that target.
   phones show a blank glowing screen (messages are added in post).
 - `motion`: for image-to-video from the approved still. Only the action, the expression
   change and the camera move. Do not re-describe the scene.
-- Every image-to-video prompt, in every animated series, follows `docs/animation-motion-style.md`
-  (Jackie, 2026-12-19): the fixed motion paragraph, each beat written as momentum-driven
-  choreography with a moving camera, and the expression named at every emotional beat.
 - Reuse locations and framings across shots where the story allows, to save generations.
 
 ## Before delivering, self-audit
