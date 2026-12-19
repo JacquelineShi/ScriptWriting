@@ -67,3 +67,26 @@ Same layout as EP1 (`tools/cover.js`). Options: A the coronation with fireworks 
 ## 片尾 · End card
 
 `ep02/post/EP02_endcard.png`: love bombing, love · bomb · ing, noun, "A crown / before he knows / your middle name." Fades in over 0.3 s, holds 0.7 s.
+
+## 发布 · Publishing (2026-12-19)
+
+One shared Metricool post for all three platforms, same as EP1. The YouTube title goes in its own field.
+
+**YouTube 标题 · YouTube title**
+```
+What Love Bombing Looks Like | Dating, Explained Ep. 2
+```
+
+**文案 · Caption**
+```
+this is what love bombing feels like. so much, so fast, you only look down once it stops.
+
+Dating, Explained is an animated series that puts a name to the patterns of modern dating, from the team behind Bondary.
+```
+
+**标签 · Hashtags**
+```
+#lovebombing #datingtok #datinginyour30s #datingstories #animatedseries
+```
+
+核实情况 · Verification: #lovebombing, third-party articles from 2022-2023 report about 80M to 330M TikTok views (no live count found). #datingtok, reported at about 165M views (dated article). #datinginyour30s and #datingstories were checked for earlier episodes. #animatedseries not checked. #situationship from EP1 was dropped because love bombing is a different pattern.
