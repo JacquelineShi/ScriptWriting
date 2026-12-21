@@ -244,8 +244,8 @@ Sound: no dialogue. A light, bouncy tune on pizzicato strings and clarinet; a wh
 
 ## 风险 · Risk
 
-- 英文提示词约 6,900 字符，比 EP2 那条（约 5,200）长三分之一。生成之前先看一眼输入框的最后一行是不是 "then silence."：如果被截断，丢掉的正好是结尾。截断了就先删 Sound 那一行，再把 0:03–0:05 收成一句。
-  The English prompt is about 6,900 characters, a third longer than EP2's (about 5,200). Before generating, check that the last line in the box ends with "then silence.": if it is cut off, what is lost is the ending. If so, drop the Sound line first, then shrink 0:03–0:05 to one sentence.
+- 英文提示词约 7,000 字符，比 EP2 那条（约 5,200）长三分之一。生成之前先看一眼输入框的最后一行是不是 "then silence."：如果被截断，丢掉的正好是结尾。截断了就先删 Sound 那一行，再把 0:03–0:05 收成一句。
+  The English prompt is about 7,000 characters, a third longer than EP2's (about 5,200). Before generating, check that the last line in the box ends with "then silence.": if it is cut off, what is lost is the ending. If so, drop the Sound line first, then shrink 0:03–0:05 to one sentence.
 - 0:15–0:21 最密。如果变形，先删 "He thrusts one arm across the gap like a general ordering a charge." 和 "and a hand goes to her chest"，整条重新生成。不要删她往左、往右、往天上找的那一句：那是"她没看见鸽子"的全部证据。
   0:15–0:21 is the densest. If it morphs, delete "He thrusts one arm across the gap like a general ordering a charge." and "and a hand goes to her chest" first, and run the whole take again. Do not delete the sentence where she looks left, right and up: it is all the proof that she does not see the pigeon.
 - 0:21–0:27 要做的事也多。如果结尾被赶得很急，TapNow 能选更长的时长就加到 30 秒；不能的话，把 0:03–0:05 里的亲信和挥拳留一个。
