@@ -761,11 +761,18 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 
 ## 片尾和封面 · End card and cover (2026-12-22)
 
-四段视频和粗剪 Jackie 已定，正在放大。
-The four clips and the rough cut are approved; Jackie is upscaling them.
+## 成片 · Finished film (2026-12-22)
+
+四段高清齐了（1086x1918，24 fps），用 `ep03/post/assemble.py` 拼成 1080x1920，约 51.3 秒，只有音效，没有音乐。不加字幕（Jackie：没有对白，不需要）。
+All four HD clips are in (1086x1918, 24 fps) and joined with `ep03/post/assemble.py` into 1080x1920, about 51.3 s, sound effects only, no music. No subtitles (Jackie: there is no dialogue, they are not needed).
+
+- 第 3 段 8.25–10.4 秒加快到 1.4 秒；第 2 段音量降 4 分贝。
+  8.25–10.4 s of clip 3 sped up to 1.4 s; clip 2 brought down by 4 dB.
+- 最后的全景里，他和鸽子的脸在放大后没了五官，用 E 帧补回来（`ep03/post/clip4_end_patch.png`）；最后一帧多留 13 帧，让揭示完整停够 1 秒。
+  In the final wide shot the upscale lost the man's and the pigeon's faces; they come back from frame E (`ep03/post/clip4_end_patch.png`), and the last frame is held 13 frames longer so the reveal stays clear for 1 s.
 
 - 封面 · Cover: Jackie 选了 C · chose C. `ep03/post/EP03_cover.png`, frame D (she sips her coffee, the giant letter flies in), "still waiting on that reply". A 和 B 留在 · A and B are kept in `ep03/post/cover_options/`.
-- 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting." 0.3 秒淡入，停 0.7 秒，和前两集一样 · fades in over 0.3 s, holds 0.7 s, as before.
+- 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting." 0.3 秒淡入，停 0.5 秒（Jackie，2026-12-22）· fades in over 0.3 s, holds 0.5 s.
 - 排版数值 · Layout values: `ep03/post/cover_params.json`, `ep03/post/endcard_params.json`
 
 ## 发布 · Publishing（草稿，等 Jackie 定 · draft, waiting for Jackie）
@@ -786,7 +793,7 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 **标签 · Hashtags**
 ```
-#ghosting #datinglife #datinginyour30s #datingstories #animatedseries
+#ghosting #situationship #datinginyour30s #datingstories #animatedseries
 ```
 
-核实情况 · Verification: #ghosting and #animatedseries not checked. The other three were checked for earlier episodes.
+核实情况 · Verification: the set follows EP1's, which Jackie prefers (2026-12-22): #situationship in place of #datinglife. #ghosting and #animatedseries not checked; the other three were checked for earlier episodes.
