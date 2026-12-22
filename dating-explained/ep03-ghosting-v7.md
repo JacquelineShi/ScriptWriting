@@ -112,7 +112,7 @@ The first letter comes so fast that the pigeon hits the glass; the third is so h
 | 1 回信 | 0-14 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口。然后他拆开，一口气读完，眼睛越读越亮。他抓起笔马上写回信，越写越快，粉色信纸一折一折垂出窗外。写完，他把她的信塞进毛衣领口，扔给鸽子一颗花生，鸽子接住，藏进帽子里，帽子戴回头上。他手里的笔又落回信纸上，再补一行，对着鸽子咧嘴笑。 | 从头读到尾，马上写回信 |
 | 2 哈欠 | 14-23 | 鸽子又伸着腿等。她礼貌地笑着松开信的下端，信纸像手风琴一样一折一折掉下去，越过窗台，一直垂到画面外。她愣住了：笑还挂在脸上，眼睛顺着信从上看到下，再从下看回上，慢慢眨了一下眼。然后笑容滑下去，一个哈欠慢慢爬上来，越打越大。她看见鸽子还等着，冲它灿烂一笑，拍拍它的帽子。她伸手按下红色按钮，咔哒一声。按钮按下去，活板门才向下打开。她松手，信的上端先掉进去，整封长信跟着往里冲，垂在墙外的尾巴甩过窗台边缘，像卷尺一样缩了进去。活板门合上。她拉下窗，头也不回地走了。全片急停。镜头慢慢推近鸽子，它举着腿，影子在脚边转了一圈又一圈，开始飘雪，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 愣了一下，没读，打哈欠，丢掉 |
 | 3 花生 | 23-36 | 他张开双臂等着，手放下来，开始在鸽子身上找回信。一条腿，没有；另一条腿，没有；两边翅膀，没有。笑容一点一点僵住。他双手捧起鸽子，倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉在窗台上，藏在帽子里的花生跟着滚出来。他还倒提着鸽子，盯着花生，下巴掉下来。他把鸽子放回原处，鸽子捡起帽子戴好，摊开翅膀。他像湿毛巾一样瘫在窗台左半边。停一拍。他猛地弹起来，以为是信不够大，从窗台后面搬出一封早就写好的大信，竖着立在鸽子面前，用红线拴到它腿上。鸽子慢慢仰起头，一直看到信封顶上，停一拍，咽了一下口水。它转过身，拼命扑翅膀，红线绷直，把大信从窗台上拽起来，一沉一沉地往右飞出画面。他探出身，握紧双拳，满脸希望。窗台上只剩那颗花生。 | （她不在这一段） |
-| 4 情书山 | 36-51 | 她懒洋洋地趴在窗口，慢慢喝着一口咖啡。鸽子吊着那封大信从街对面飞过来，一沉，猛扑几下爬上来，又一沉，她的眼睛越过杯沿跟着它上上下下。她眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻个白眼，把脸转开。鸽子拼最后一口气越过窗台边缘，大信被甩到它头顶上，它没力气了，啪地摔在活板门上，大信落下来把它整个盖住，红色按钮露在外面。只有一条腿伸出来晃。她又喝了一口，看都不看。她抬起手肘，稳稳地压在红色按钮上，咔哒一声，活板门这才在鸽子身下打开，鸽子直直掉下去，红线一绷，把没拆的大信也拽了进去，像手帕穿过戒指。她头也不回地拉下窗。镜头往下掉，穿过人行道，在红色管道里追上它们，从地铁后面滑过去。鸽子被吐出来，落在情书山顶，大信展平，插在它旁边，红线松开了。它坐起来，拍拍灰，叹口气，站起来，伸出了腿。镜头往后拉，管口、地铁、土层、街道和两栋楼依次进入画面，停满一秒。 | 看见它飞来就够了，看都不看，丢掉 |
+| 4 情书山 | 36-51 | 她懒洋洋地趴在窗口，慢慢喝着一口咖啡。鸽子吊着那封大信从街对面飞过来，一沉，猛扑几下爬上来，又一沉，她的眼睛越过杯沿跟着它上上下下。她眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻个白眼，把脸转开。鸽子拼最后一口气越过窗台边缘，大信被甩到它头顶上，它没力气了，啪地摔在活板门上，大信落下来把它整个盖住，红色按钮露在外面。只有一条腿伸出来晃。她又喝了一口，看都不看。她抬起手肘，稳稳地压在红色按钮上，咔哒一声，活板门这才在鸽子身下打开，鸽子直直掉下去，红线一绷，把没拆的大信也拽了进去，像手帕穿过戒指。她头也不回地拉下窗。镜头往下掉，穿过人行道，在红色管道里追上它们，从地铁后面滑过去。鸽子被吐出来，落在情书山顶，大信展平，插在它旁边，红线在管道里就滑脱了。它坐起来，拍拍灰，叹口气，站起来，伸出了腿。镜头往后拉，管口、地铁、土层、街道和两栋楼依次进入画面，停满一秒。 | 看见它飞来就够了，看都不看，丢掉 |
 
 **伸腿一共五次 · The leg, five times**：等回信；又等回信；等到下雪；压在信底下；对着空气。
 Waiting for a reply; waiting again; waiting in the snow; from under the letter; to nobody.
@@ -550,9 +550,9 @@ Transition in: the clip opens in mid-flight: the pigeon is already in the lower 
 [0:05.2–0:06] The hatch is still shut. Without looking, she lifts the elbow that is resting beside the red button and plants it squarely on the button, on purpose, and leans on it. Click.
 [0:06–0:07] Only now, as the button goes down, the hatch panel falls away beneath the pigeon and the floor is simply gone. The pigeon falls straight through the hole, eyes going wide. The string on its leg snaps tight and yanks the giant envelope, still sealed, down after it, crumpling through the small hole like a handkerchief through a ring. The hatch swings shut.
 [0:07–0:07.7] With her free hand she slides the window down without a glance, the cup still in her other hand.
-[0:07.7–0:09.2] The camera drops: down the side of the building, through the pavement and into the cross-section, where it catches up with them inside a red tube shown in cutaway. The pigeon shoots down on its back, holding its cap on with one wing, the envelope squashed into a tight pink roll behind it. The tube passes behind the subway train.
-[0:09.2–0:10.2] The tube spits the pigeon out of its open mouth, then the envelope, which springs flat again in mid-air. The pigeon lands on the summit of the letter mountain in a puff of paper. The envelope plants itself upright in the pile beside it. The red string comes loose from its leg.
-[0:10.2–0:12.8] The camera swoops in to a medium shot. One thing at a time: the pigeon sits up; it dusts itself off with both wings; its whole body sags in one long sigh; it stands up and sticks one leg straight out. It stares ahead, deadpan. Hold one beat.
+[0:07.7–0:09] The camera drops: down the side of the building, through the pavement and into the cross-section, where it catches up with them inside a red tube shown in cutaway. The pigeon shoots down on its back, holding its cap on with one wing, the envelope squashed into a tight pink roll behind it. The red string has slipped off its leg. The tube passes behind the subway train.
+[0:09–0:10.3] The tube spits the pigeon out of its open mouth and it lands on its back on the summit of the letter mountain in a puff of paper. Then the envelope pops out after it, springs flat again in mid-air and plants itself upright in the pile right beside the pigeon.
+[0:10.3–0:12.8] The camera swoops in to a medium shot. One thing at a time: the pigeon sits up; it dusts itself off with both wings; its whole body sags in one long sigh; it stands up and sticks one leg straight out. It stares ahead, deadpan. Hold one beat.
 [0:12.8–0:14] The camera pulls straight back, wider and wider, the pigeon staying in the picture and getting smaller: the tube mouths come into frame, then the subway train, the layers of earth, and at last the street and the two buildings on top.
 [0:14–0:15] Transition out: the camera settles on the end frame and stops: him tiny at his window with his chin in his hand, her window shut, the pigeon tiny on the summit with its leg still out. Everything is still except one letter fluttering down out of another tube. Hold for the full second, no fade.
 
@@ -649,8 +649,8 @@ Clip 4 has the same press-then-open moment, and the same two safeguards are now 
 
 ## 第 1、3、4 段的逻辑检查 · Logic check of clips 1, 3 and 4 (2026-12-22)
 
-两条 Draft 之后，按同一个标准把还没生成的提示词逐个动作走了一遍。时长：第 3 段 10 秒变 13 秒（Jackie 已同意），第 4 段 12 秒变 15 秒（我加的，等她点头），全片约 51 秒。
-After two drafts, every action in the prompts not yet generated was walked through against the same standard. Lengths: clip 3 from 10 s to 13 s (Jackie agreed), clip 4 from 12 s to 15 s (mine, waiting for her yes), about 51 s in all.
+两条 Draft 之后，按同一个标准把还没生成的提示词逐个动作走了一遍。时长：第 3 段 10 秒变 13 秒（Jackie 已同意），第 4 段 12 秒变 15 秒（Jackie 已同意），全片约 51 秒。
+After two drafts, every action in the prompts not yet generated was walked through against the same standard. Lengths: clip 3 from 10 s to 13 s (Jackie agreed), clip 4 from 12 s to 15 s (Jackie agreed), about 51 s in all.
 
 | 段 | 原来的问题 | 改成 |
 |---|---|---|
@@ -665,14 +665,14 @@ After two drafts, every action in the prompts not yet generated was walked throu
 | 4 | 按按钮和活板门打开写在同一拍 | 分成两拍，按之前写明活板门还关着 |
 | 4 | 关窗和镜头下坠同时发生，关窗会看不见 | 先关窗，镜头再往下掉 |
 | 4 | 大信那么大，怎么进细管子没写 | 被挤成一卷跟在后面，出管口再弹平 |
-| 4 | 红线一直拴在腿上，尾帧里却没有 | 落到山顶时红线松开 |
+| 4 | 红线一直拴在腿上，尾帧里却没有 | 在管道里就从腿上滑脱 |
 | 4 | 鸽子坐着就伸腿 | 先站起来，再伸腿 |
 | 4 | "镜头升过管口、地铁回到街面"会把鸽子甩出画面，和尾帧矛盾 | 镜头一直往后拉，鸽子留在画面里越来越小 |
 
 ## 第 3 段第一条的复盘 · Clip 3, first take (13 s, 2026-12-22)
 
-能用，等 Jackie 定。
-Usable; waiting for Jackie's word.
+Jackie 定用这条（文件名 `Video_aa60295a.mp4`，480p，还要放大；合并时把 8.2–10.4 秒加快）。
+Jackie chose this one (file `Video_aa60295a.mp4`, 480p, still to be upscaled; speed up 8.2–10.4 s when joining).
 
 | 动作 | 片中时间 |
 |---|---|
