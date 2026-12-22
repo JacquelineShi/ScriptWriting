@@ -331,14 +331,14 @@ There is exactly one bird in the whole image. No people other than the tiny man 
 
 中文：
 ```
-和参考图完全一致的画风、颜色、人物、构图和机位。只改下面这些。
+这是在参考图上做修改，不是画一张新图。机位、取景和正面平视的角度完全不变，场景里的每一个细节也完全不变：奶油色的墙面、窗框、窗台和屋里的样子。男人的脸、头发和衣服不变。不要添加任何东西，不要重新设计任何东西。只改下面这些。
 同一个男人（深色卷发，深海军蓝毛衣，白衬衫领子，领口塞着一封浅蓝色信封）趴在窗台上，一只手还握着笔，满脸幸福地咧嘴笑着，看着窗台上的鸽子。一长条粉色信纸从他手边一折一折垂到窗台外面，纸上只有波浪线。
 同一只白色信鸽站在窗台上，一只翅膀按在蓝色邮差帽上，面无表情，腿上什么都没有挂。
 画面里没有女人，只有这一只鸟，没有可读的文字。
 ```
 English:
 ```
-Exactly the same art style, colours, characters, composition and camera as the reference image. Change only the following.
+This is an edit of the reference image, not a new picture. Keep the camera, the framing and the straight-on view exactly as they are, and keep every detail of the setting exactly as it is: the cream wall, the window frame, the sill and the room inside. Keep the man's face, hair and clothes. Add nothing and redesign nothing. Change only the following.
 The same man (dark tousled hair, dark navy sweater, white shirt collar, a pale blue envelope tucked into the neck) leans on the sill, a pen still in one hand, beaming with a huge happy grin at the pigeon on the sill. A long strip of pink letter paper hangs from beside his hand over the sill and down, fold after fold, covered in wavy lines only.
 The same white pigeon stands on the sill with one wing pressed on its blue postman's cap, deadpan, nothing hanging from its legs.
 The woman is not in the frame. Exactly one bird. No readable text.
@@ -389,14 +389,14 @@ Clip 2 starts on C and ends on G, and the camera's push-in is exactly this crop.
 
 中文：
 ```
-和参考图完全一致的画风、颜色、人物、构图和机位。只改下面这些。
+这是在参考图上做修改，不是画一张新图。机位、取景和正面平视的角度完全不变，场景里的每一个细节也完全不变：奶油色的墙面、窗框、窗台和屋里的样子。男人的脸、头发和衣服不变。不要添加任何东西，不要重新设计任何东西。只改下面这些。
 同一个男人（深色卷发，深海军蓝毛衣，白衬衫领子，领口塞着一封浅蓝色信封）大半个身子探出窗外，朝画面右边伸着，两只拳头紧握在胸前，眼睛追着画面外右边的什么东西，满脸放光，充满希望地咧嘴笑。
 窗台上没有鸽子，只有一颗小小的花生。
 画面里没有女人，没有鸟，没有文字。
 ```
 English:
 ```
-Exactly the same art style, colours, character, composition and camera as the reference image. Change only the following.
+This is an edit of the reference image, not a new picture. Keep the camera, the framing and the straight-on view exactly as they are, and keep every detail of the setting exactly as it is: the cream wall, the window frame, the sill and the room inside. Keep the man's face, hair and clothes. Add nothing and redesign nothing. Change only the following.
 The same man (dark tousled hair, dark navy sweater, white shirt collar, a pale blue envelope tucked into the neck) leans most of his body out of the window toward the right of the frame, both fists clenched at his chest, his eyes following something off-frame to the right, his whole face glowing with a hopeful grin.
 There is no pigeon on the sill, only one small peanut.
 The woman is not in the frame. No birds. No text.
