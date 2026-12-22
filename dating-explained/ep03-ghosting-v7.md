@@ -588,8 +588,8 @@ Two smaller faults, also fixed in the prompt: the letter he read out of the blue
 What worked: the style held, there is one bird throughout, the splat, the kiss and the whip pan all read, and it ends on frame F.
 
 
-**第二条（14 秒，2026-12-22）**：能用，不用拆段。所有动作都看得见，花生那一拍从 0.4 秒变成约 1.5 秒；他读的信是蓝色的；全程一只鸟；停在 F 帧上。四处小毛病，提示词已经改好，重跑时才用得上：
-**Second take (14 s, 2026-12-22)**: usable, no need to split. Every action reads, the peanut beat goes from 0.4 s to about 1.5 s, the letter he reads is blue, there is one bird, and it ends on F. Four small faults, already fixed in the prompt in case of a re-roll:
+**第二条（14 秒，2026-12-22）**：Jackie 定用这条（文件名 `Clip_1_v2_3d0030ce.mp4`，480p，还要放大）。不用拆段。所有动作都看得见，花生那一拍从 0.4 秒变成约 1.5 秒；他读的信是蓝色的；全程一只鸟；停在 F 帧上。四处小毛病，提示词已经改好，重跑时才用得上：
+**Second take (14 s, 2026-12-22)**: Jackie chose this one (file `Clip_1_v2_3d0030ce.mp4`, 480p, still to be upscaled). No need to split. Every action reads, the peanut beat goes from 0.4 s to about 1.5 s, the letter he reads is blue, there is one bird, and it ends on F. Four small faults, already fixed in the prompt in case of a re-roll:
 
 1. 0.7–1.4 秒，鸽子正好贴在她脸前面，她吓一跳的表情被挡住。
    0.7–1.4 s: the pigeon lands right in front of her face and hides her startled look.
