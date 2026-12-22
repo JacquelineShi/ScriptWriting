@@ -539,7 +539,7 @@ Vertical 9:16 2D animation in exactly the flat editorial illustration style of t
 The woman: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
 The pigeon: one plump, round white carrier pigeon with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 
-Setting held throughout: two connected places, both in bright clear light. Above ground: her open window in the flat cobalt blue wall on the right side of the frame, slightly angled, a dim room behind her; on her stone ledge a small hatch outlined in the stone at the left and a round red button at the right; open blue sky above the street on the left, the skyline small and low. Below ground, directly under it: the city cut open like a flat cross-section, pale sandy earth, one silver subway train with a blue stripe, thin red tubes, and a vast peach-coloured cavern holding a mountain of love letters. The hatch leads into one of the red tubes and can swallow anything, however big. It stays shut until the red button is pressed, and then drops open downward like a trapdoor; it never lifts up like a lid.
+Setting held throughout: two connected places, both in bright clear light. Above ground: her open window in the flat cobalt blue wall on the right side of the frame, slightly angled, a dim room behind her; on her stone ledge a small hatch outlined in the stone at the left and a round red button at the right; open blue sky above the street on the left, the skyline small and low. Below ground, directly under it: the city cut open like a flat cross-section, pale sandy earth, one silver subway train with a blue stripe, thin red tubes, and a vast peach-coloured cavern holding a mountain of love letters. The hatch leads into one of the red tubes and can swallow anything, however big. It stays shut until the red button is pressed. Then its panel falls away downward, out of sight below the ledge, like a floor giving way; no panel ever rises above the ledge.
 
 Transition in: the clip opens in mid-flight: the pigeon is already in the lower left of the frame, wings straining, still travelling from left to right, the giant pink envelope hanging below it on its red string. She is already in the middle of a long, slow sip of coffee.
 
@@ -548,7 +548,7 @@ Transition in: the clip opens in mid-flight: the pigeon is already in the lower 
 [0:03.2–0:04.4] With one last desperate heave the pigeon clears the edge of the ledge, and the envelope swings up on its string in an arc over the pigeon's head. The pigeon has no strength left and drops flat onto the closed hatch in a puff of dust. The envelope comes down flat on top of it and hides it completely. It covers the hatch and stops short of the red button.
 [0:04.4–0:05.2] Everything lies still except one orange leg, sticking out from under the envelope on the side facing us, waving. Her face is still turned away. She takes another lazy sip.
 [0:05.2–0:06] The hatch is still shut. Without looking, she lifts the elbow that is resting beside the red button and plants it squarely on the button, on purpose, and leans on it. Click.
-[0:06–0:07] Only now, as the button goes down, the hatch drops open under the pigeon. The pigeon falls straight through the hole, eyes going wide. The string on its leg snaps tight and yanks the giant envelope, still sealed, down after it, crumpling through the small hole like a handkerchief through a ring. The hatch swings shut.
+[0:06–0:07] Only now, as the button goes down, the hatch panel falls away beneath the pigeon and the floor is simply gone. The pigeon falls straight through the hole, eyes going wide. The string on its leg snaps tight and yanks the giant envelope, still sealed, down after it, crumpling through the small hole like a handkerchief through a ring. The hatch swings shut.
 [0:07–0:07.7] With her free hand she slides the window down without a glance, the cup still in her other hand.
 [0:07.7–0:09.2] The camera drops: down the side of the building, through the pavement and into the cross-section, where it catches up with them inside a red tube shown in cutaway. The pigeon shoots down on its back, holding its cap on with one wing, the envelope squashed into a tight pink roll behind it. The tube passes behind the subway train.
 [0:09.2–0:10.2] The tube spits the pigeon out of its open mouth, then the envelope, which springs flat again in mid-air. The pigeon lands on the summit of the letter mountain in a puff of paper. The envelope plants itself upright in the pile beside it. The red string comes loose from its leg.
@@ -628,6 +628,23 @@ All three of Jackie's notes check out frame by frame.
 The cause was the prompt: pressing the button, the hatch opening, the letter being sucked in and the window closing were all in one sentence with 2 s between them, and the model shuffled them. The fix: one beat per action; before the press the prompt states that the hatch is still shut and the letter still in her hand; the hatch is a trapdoor that drops downward; she lets go, the letter falls in top first and its tail snaps in like a tape measure. The pigeon's wait alone goes from 3.6 s to about 1.8 s. 9 s in all.
 
 第 4 段也有"按按钮，活板门打开"，同样的两句保险已经加进去了。
+
+**第二条（9 秒，2026-12-22）**：Jackie 说的三处都解决了。
+**Second take (9 s, 2026-12-22)**: all three of Jackie's notes are fixed.
+
+| 动作 | 片中时间 | 用时 |
+|---|---|---|
+| 信纸掉开 | 0.5–1.1 | 0.6 秒 |
+| 愣住 | 1.1–2.4 | 1.3 秒 |
+| 哈欠 | 2.5–3.8 | 1.3 秒 |
+| 对鸽子笑，拍帽子 | 4.0–4.5 | 0.5 秒 |
+| 按红色按钮，活板门还关着 | 4.8 | 0.1 秒 |
+| 活板门打开，信从上端进去，尾巴甩进去 | 4.9–5.5 | 0.6 秒 |
+| 关窗，走开 | 5.8–6.7 | 0.9 秒 |
+| 鸽子一个人等，开始下雪 | 6.8–9.0 | 2.2 秒 |
+
+剩下一处和提示词不一样：活板门还是往上掀开的。这一段里不影响，信是从前面的洞掉进去的。第 4 段鸽子就躺在活板门上，往上掀会把它顶起来，所以第 4 段的提示词改成"门板往下掉，像地板突然没了"。
+One thing still differs from the prompt: the hatch lifts up. It does no harm here, since the letter goes in through the hole in front of it. In clip 4 the pigeon lies on the hatch and a lifting lid would throw it up, so that prompt now says the panel falls away like a floor giving way.
 Clip 4 has the same press-then-open moment, and the same two safeguards are now in it.
 
 ## 第 1、3、4 段的逻辑检查 · Logic check of clips 1, 3 and 4 (2026-12-22)
