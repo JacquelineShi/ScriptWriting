@@ -43,6 +43,8 @@ Jackie, 2026-12-22:
   He kisses her reply the instant he gets it; that is what shows how eager he is. After the kiss he opens and reads it and writes back at once; only after that does he tuck her letter into his sweater and tip the pigeon with the peanut. Even an exaggerated satire cannot do without logic.
 - 那封大信是他早就写好的，直接搬出来，不用演他写：第二封没等到回信，他手里本来就有一封。
   The giant letter is one he had already written; he just brings it out and we do not watch him write it. The second letter got no answer, so he had one ready.
+- 画风用她发来的参考图（`ep03/style-ref.webp`）。鸽子保留图里的样子：已经够圆了，撞到窗上才变成饼。
+  The art style is her reference image (`ep03/style-ref.webp`). The pigeon stays as it is in that image: it is round enough already, and only turns into a pancake when it hits the window.
 - 花生藏在帽子里：鸽子接住花生塞进帽子，后来被倒过来一晃，帽子掉了，花生滚出来。
   The peanut lives under the cap: the pigeon stows it there, and when it is tipped over and shaken the cap falls off and the peanut rolls out.
 - 撞玻璃从背后拍，看到的是一张贴在玻璃上的白色圆饼，脸上的反应给玻璃后面的她。
@@ -77,8 +79,8 @@ Jackie, 2026-12-22:
 2026-12-22：这一版按 Jackie 的话直接在 V6 上改，没有另存 V7。改之前的 V6 在 git 的上一次提交里。
 Edited in place on 2026-12-22 at Jackie's word, with no V7. The V6 from before this edit is in the previous git commit.
 
-剧本里没有待定的了。画风用 Jackie 发来的参考图，鸽子的样子等她确认。
-Nothing in the script is open any more. The art style follows Jackie's reference image; the pigeon's design is waiting for her yes.
+剧本和画风都没有待定的了。
+Nothing in the script or the art style is open any more.
 
 ---
 
@@ -100,12 +102,12 @@ Waiting for a reply; waiting again; waiting in the snow; from under the letter; 
 
 ## 设计 · Design
 
-- **她 · The woman**（右窗，钴蓝色的楼 · right window, cobalt building）：黑色长直发、齐刘海，黑色高领毛衣，很长的红围巾。明亮、迷人、漫不经心，不坏。
-  Long straight black hair with blunt bangs, black turtleneck, a very long red scarf. Bright, charming and breezy, never mean.
+- **她 · The woman**（右窗，钴蓝色的楼 · right window, cobalt building）：按参考图：黑色长发、齐刘海，黑色高领毛衣，红围巾，金色耳环。明亮、迷人、漫不经心，不坏。
+  As in the reference image: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
 - **他 · The man**（左窗，奶油色的楼 · left window, cream building）：深色头发，深海军蓝毛衣，白衬衫领子；第一段之后领口一直塞着一封蓝色的信。英俊、真诚、上头。
   Dark hair, dark navy sweater, white shirt collar; from the end of clip 1 a blue envelope stays tucked in the neck. Handsome, earnest, lovesick.
-- **鸽子 · The pigeon**：一个白色的椭圆加几根线，圆得像汤圆，橙色小嘴和短腿，黑点眼睛，蓝色小邮差帽，短翅膀当小胳膊用。
-  A white oval and a few lines, round as a dumpling, small orange beak and short legs, dot eyes, a tiny blue postman's cap, stubby wings used like little arms.
+- **鸽子 · The pigeon**：按参考图。圆滚滚的白鸽，白色翅膀，橙色的嘴和腿，蓝色邮差帽。翅膀当胳膊用。
+  As in the reference image: a plump round white pigeon, white wings, orange beak and legs, a blue postman's cap. It uses its wings like arms.
 - **信 · Letters**：情书是粉色加红心封口（他寄的），回信是浅蓝色（她回的，只有一封）。信纸上只有波浪线。
   Love letters are pink with a red heart seal (his); the reply is pale blue (hers, only one). Letter paper shows wavy lines only.
 - **红色按钮和活板门 · The red button and the hatch**：在她窗外的石窗台上，掉进去的都走红色滑梯。围巾、红心、按钮、滑梯是同一种红。
@@ -123,60 +125,64 @@ On 2026-12-22 Jackie sent an image and asked whether this style would do. It is 
 用它做全片的画风和人物参考。A 帧用它图生图，其余四张再用 A 图生图。这张图本身不是 A 帧：它两扇窗都开着，V6 的开场是她的窗关着。
 It is the style and character reference for the whole film. Frame A is made image-to-image from it, and the other four from A. The image itself is not frame A: both its windows are open, and V6 opens on her window shut.
 
-出 A 帧时改三处：
-Three things change when making frame A:
+鸽子保留参考图里的样子。出 A 帧时只改两处：
+The pigeon stays as it is in the reference. Only two things change when making frame A:
 
-1. **鸽子重新设计，等 Jackie 确认。** 参考图里是一只翅膀张得很开、羽毛画得很细的白鸽。这一集它要被压成圆饼、摊翅膀、把花生藏进帽子，所以改成圆得像汤圆的一团，翅膀又小又短，像两只小胳膊。
-   **The pigeon is redesigned, waiting for Jackie's yes.** The reference shows a white dove with wide, finely feathered wings. In this episode it is squashed into a pancake, shrugs and hides a peanut under its cap, so it becomes a round dumpling with small stubby wings like little arms.
-2. **他的表情。** 参考图里他眼睛半闭、挑着眉，像在得意。这一集他是真诚、上头的那个：眉毛高扬，眼睛睁大，咧嘴大笑。
+1. **他的表情。** 参考图里他眼睛半闭、挑着眉，像在得意。这一集他是真诚、上头的那个：眉毛高扬，眼睛睁大，咧嘴大笑。
    **His expression.** In the reference his eyes are half closed and one brow is raised, which reads as smug. Here he is the earnest, lovesick one: eyebrows high, eyes wide, a huge grin.
-3. **她的窗关着**，她在玻璃后面发呆。
-   **Her window is shut**, and she is daydreaming behind the glass.
+2. **她的窗关着**，她在玻璃后面发呆；鸽子换到快要撞上玻璃的位置。
+   **Her window is shut**, and she is daydreaming behind the glass; the pigeon moves to where it is about to hit the glass.
 
 这个画风偏雅，大表情要靠每张图和每段视频的提示词顶上去。参考图里她的捧脸已经够大，说明这个画风撑得住。
 The style leans elegant, so the big expressions have to be pushed in every frame and clip prompt. Her hands-on-cheeks face in the reference is already big enough, which shows the style can carry it.
 
 ---
 
-## 画面 · Frames（5 张 · five）
+## 画面 · Frames（8 张 · eight）
 
-先只出 A。A 定了画风和三个角色，其余四张都用 A 图生图。
-Make A first and alone. Once A fixes the style and the three characters, the other four are image-to-image from it.
+每一段都有首帧和尾帧。这些都是图生图的提示词：挂上参考图，只写这一张里有什么。先只出 A，A 满意了再出其他的。
+Every clip has a start and an end frame. All of these are image-to-image prompts: attach the reference and describe only what is in this frame. Make A first and alone; go on to the others once A is right.
 
-| 帧 | 用在 | 来源 |
+| 帧 | 用在 | 挂哪张图 |
 |---|---|---|
-| A 两扇窗 | 第 1 段首帧 | 图生图，自画风参考图 `ep03/style-ref.webp` |
-| B 他的窗 | 第 3 段首帧 | 图生图，自 A |
-| C 她的窗 | 第 2 段首帧 | 图生图，自 A |
-| D 她看着大信飞来 | 第 4 段首帧 | 图生图，自 C |
-| E 情书山 | 第 4 段尾帧 | 图生图，自 A |
+| A 两扇窗 | 第 1 段首帧 | 画风参考图 `ep03/style-ref.webp` |
+| F 他写完信 | 第 1 段尾帧 | B |
+| C 她的窗 | 第 2 段首帧 | A |
+| G 雪里的鸽子 | 第 2 段尾帧，也是封面 | C |
+| B 他的窗 | 第 3 段首帧 | A |
+| H 他目送大信 | 第 3 段尾帧 | B |
+| D 她看着大信飞来 | 第 4 段首帧 | C |
+| E 情书山 | 第 4 段尾帧 | A |
 
-第 1、2、3 段没有写尾帧。如果 TapNow 一定要尾帧：第 1 段加一张"他领口塞着蓝色信封，粉色信纸垂在窗台外，鸽子站在窗台上，一只翅膀按着帽子"（用 B 图生图）；第 2 段加一张"关着的窗外，鸽子伸着腿，帽子上一小堆雪"的特写（正好也是封面）；第 3 段加一张"他探出身，双拳紧握，鸽子不在画面里"。
-Clips 1, 2 and 3 have no end frame. If TapNow insists on one: for clip 1, him with the blue envelope in the neck of his sweater, pink paper hanging over the sill, the pigeon on the sill with one wing on its cap (image-to-image from B); for clip 2, a close-up of the pigeon outside the closed window, leg out, snow on its cap (also the cover image); for clip 3, him leaning out, fists clenched, no pigeon in frame.
+出图顺序：A，然后 B、C、E，然后 D、F、G、H。
+Order: A, then B, C and E, then D, F, G and H.
 
-### A · 两扇窗 · Two windows（图生图，自画风参考图 · image-to-image from the style reference）
+如果想少出几张：F 和 H 可以不出，对应那段的 End frame 留空。G 建议出，它是全片最要紧的一个画面。
+To make fewer images: F and H can be skipped, leaving that clip's end frame empty. G is worth making, since it is the most important picture in the film.
+
+### A · 两扇窗 · Two windows（挂画风参考图 · attach the style reference）
 
 中文：
 ```
-画风、颜色、纸张颗粒、构图、两栋楼，以及两个人的长相、发型和衣服，全部和参考图完全一致。只改下面三处。
+画风、颜色、纸张颗粒、构图、两栋楼，两个人的长相、发型和衣服，还有鸽子的样子，全部和参考图完全一致。只改下面三处。
 
 一、右边那扇窗是关着的。隔着玻璃能清楚看到同一个女人（黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环），她一只手托着腮在发呆，眼睛看着别处，完全没注意到窗外。她窗台上的红色按钮和方形活板门的细线保持不变。
 
 二、左边窗口，同一个男人（深色卷发，深海军蓝毛衣，白衬衫领子）大半个身子探出窗外，朝右边伸着，一只拳头举在半空给鸽子加油。他的表情真诚、满怀期待：眉毛高高扬起，眼睛睁大，咧着嘴大笑。不要半闭的眼睛，不要挑眉，不要得意的笑。
 
-三、鸽子重新设计。一只胖乎乎的白色信鸽，身体圆得像一只汤圆，就是一个白色的圆球加几根线，翅膀又小又短，像两只小胳膊；不要张开的大翅膀，不要一根根画出来的羽毛。橙色小嘴，黑点眼睛，橙色短腿，同一顶蓝色小邮差帽。它正全速朝右冲向那扇关着的玻璃，离玻璃只有一个身位，身体因为速度被拉长，身后拖着长长的速度线。同样的粉色信封用短红线挂在它腿上，封口是一颗红心，飘在它身后。
+三、同一只鸽子，样子不变，只换位置和姿势：它正全速朝右冲向那扇关着的玻璃，离玻璃只有一个身位，身后拖着长长的速度线。同样的粉色信封用短红线挂在它腿上，封口是一颗红心，飘在它身后。
 
 整个画面里只有这一只鸟。没有文字。
 ```
 English:
 ```
-Keep the art style, colours, paper grain, composition and both buildings exactly as in the reference image, and keep both people's faces, hair and clothes. Change only these three things.
+Keep the art style, colours, paper grain, composition and both buildings exactly as in the reference image, and keep both people's faces, hair and clothes and the look of the pigeon. Change only these three things.
 
 One. The window on the right is closed. The same woman (long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring) is clearly visible behind the glass, chin in her hand, daydreaming, eyes elsewhere, completely unaware of what is outside. The red button and the thin square outline of the hatch on her ledge stay as they are.
 
 Two. In the left window the same man (dark tousled hair, dark navy sweater, white shirt collar) leans most of his body out toward the right, one fist raised, cheering the pigeon on. His expression is earnest and full of hope: eyebrows high, eyes wide open, a huge open grin. No half-closed eyes, no raised single brow, no smug smile.
 
-Three. Redesign the pigeon. A plump white carrier pigeon with a body as round as a dumpling, just a white ball and a few lines, with small stubby wings like two little arms; no wide spread wings, no individually drawn feathers. Small orange beak, black dot eyes, short orange legs, the same tiny blue postman's cap. It is flying right at full speed toward the closed glass, one body length away from it, its body stretched by speed, long speed lines behind it. The same pink envelope with a red heart seal hangs from its leg on a short red string and trails behind it.
+Three. The same pigeon, unchanged in design, in a new place and pose: it is flying right at full speed toward the closed glass, one body length away from it, long speed lines behind it. The same pink envelope with a red heart seal hangs from its leg on a short red string and trails behind it.
 
 There is exactly one bird in the whole image. No text.
 ```
@@ -185,14 +191,14 @@ There is exactly one bird in the whole image. No text.
 
 中文：
 ```
-和参考图完全一致的画风、颜色和人物。同一个男人：深色短发，深海军蓝毛衣，白衬衫领子。竖版 9:16，明亮的白天。
+和参考图完全一致的画风、颜色和人物。同一个男人：深色卷发，深海军蓝毛衣，白衬衫领子。竖版 9:16，明亮的白天。
 镜头推近到左边奶油色楼的那扇窗，正面中景。他从敞开的窗户里大大地探出身来，张开双臂，咧着嘴笑，眉毛高高扬起，满脸期待地看着窗台上的鸽子。一封浅蓝色信封塞在他毛衣的领口，露出一半。
 同一只胖乎乎的白色信鸽站在他面前的窗台上，两只脚着地，戴着蓝色小邮差帽，面无表情，腿上什么都没有挂。
 画面里没有女人，只有这一只鸟，没有文字。
 ```
 English:
 ```
-Exactly the same art style, colours and characters as the reference image. The same man: short dark hair, dark navy sweater, white shirt collar. Vertical 9:16, a bright day.
+Exactly the same art style, colours and characters as the reference image. The same man: dark tousled hair, dark navy sweater, white shirt collar. Vertical 9:16, a bright day.
 Closer on the open window of the cream building on the left, a straight-on medium shot. He leans far out of the window, arms thrown wide, a huge grin, eyebrows high, looking at the pigeon on his sill full of expectation. A pale blue envelope is tucked into the neck of his sweater, half showing.
 The same plump white carrier pigeon stands on the sill in front of him, both feet down, in its tiny blue postman's cap, deadpan, nothing hanging from its legs.
 The woman is not in the frame. Exactly one bird. No text.
@@ -202,14 +208,14 @@ The woman is not in the frame. Exactly one bird. No text.
 
 中文：
 ```
-和参考图完全一致的画风、颜色和人物。同一个女人：黑色长直发，齐刘海，细长的丹凤眼，黑色高领毛衣，很长的红围巾。竖版 9:16，明亮的白天。
+和参考图完全一致的画风、颜色和人物。同一个女人：黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环。竖版 9:16，明亮的白天。
 镜头推近到右边钴蓝色楼的那扇窗，正面中景，窗户现在是敞开的。她靠在窗口，一只手举着一叠厚厚的粉色信纸，折得像合起来的手风琴，还没有打开。她看着它，嘴角是一点礼貌的、不太上心的笑。
 她窗外的石窗台上：左边站着同一只胖乎乎的白色信鸽，戴着蓝色小邮差帽，面朝我们，一条腿笔直地向旁边伸出去；右边是那颗圆圆的红色按钮和一块方形活板门的细线。
 画面里没有男人，只有这一只鸟，没有文字。
 ```
 English:
 ```
-Exactly the same art style, colours and characters as the reference image. The same woman: long straight black hair, blunt bangs, narrow phoenix eyes, black turtleneck, a very long red scarf. Vertical 9:16, a bright day.
+Exactly the same art style, colours and characters as the reference image. The same woman: long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring. Vertical 9:16, a bright day.
 Closer on the window of the cobalt blue building on the right, a straight-on medium shot. The window is now open. She leans in the window holding up a thick pink letter folded like a closed accordion, not opened yet. She looks at it with a small, polite, not very interested smile.
 On the stone ledge outside her window: on the left stands the same plump white carrier pigeon in its tiny blue postman's cap, facing us, one leg stuck straight out to the side; on the right are the round red button and the thin square outline of the hatch.
 The man is not in the frame. Exactly one bird. No text.
@@ -220,7 +226,7 @@ The man is not in the frame. Exactly one bird. No text.
 中文：
 ```
 和参考图完全一致的画风、颜色、人物、构图和机位。只改下面这些。
-窗户敞开着。同一个女人（黑色长直发，齐刘海，黑色高领毛衣，很长的红围巾）懒洋洋地趴在窗口，一只手托着腮，另一只手端着一杯咖啡，手肘搭在窗台上，离那颗红色按钮很近。她眼皮半垂，百无聊赖地看着画面左边的远处。她手里没有信，没有笔。
+窗户敞开着。同一个女人（黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环）懒洋洋地趴在窗口，一只手托着腮，另一只手端着一杯咖啡，手肘搭在窗台上，离那颗红色按钮很近。她眼皮半垂，百无聊赖地看着画面左边的远处。她手里没有信，没有笔。
 窗台上是空的，没有鸽子；红色按钮和活板门的细线还在。
 画面左边远处的半空中，同一只胖乎乎的白色信鸽（蓝色小邮差帽）正吃力地朝这边飞来，画得很小，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得往下沉。
 只有这一只鸟，没有男人，没有文字。
@@ -228,7 +234,7 @@ The man is not in the frame. Exactly one bird. No text.
 English:
 ```
 Exactly the same art style, colours, character, composition and camera as the reference image. Change only the following.
-The window is open. The same woman (long straight black hair, blunt bangs, black turtleneck, very long red scarf) lounges in the window, chin propped on one hand, a coffee cup in the other, her elbow resting on the ledge close to the round red button. Her eyelids are half lowered; bored, she looks off into the distance at the left of the frame. She holds no letter and no pen.
+The window is open. The same woman (long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring) lounges in the window, chin propped on one hand, a coffee cup in the other, her elbow resting on the ledge close to the round red button. Her eyelids are half lowered; bored, she looks off into the distance at the left of the frame. She holds no letter and no pen.
 The ledge is empty, no pigeon on it; the red button and the thin outline of the hatch are still there.
 Far off in mid-air at the left of the frame, drawn small, the same plump white carrier pigeon (tiny blue postman's cap) labours toward her, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down.
 Exactly one bird, no man, no text.
@@ -242,7 +248,7 @@ Exactly one bird, no man, no text.
 
 竖版 9:16。一张城市的剖面图，像把城市从中间切开，正面平视，没有透视。
 
-最上面约六分之一是地面以上：天蓝色的天空和同样的两栋楼，画得很小。左边奶油色的楼，窗户开着，同一个男人（深色短发，深海军蓝毛衣，领口塞着一封浅蓝色信封）瘫趴在窗台上，托着下巴，看着右边那扇窗。右边钴蓝色的楼，窗户关着，看不到人，窗台上有红色按钮。一条人行道线把地上和地下分开。
+最上面约六分之一是地面以上：天蓝色的天空和同样的两栋楼，画得很小。左边奶油色的楼，窗户开着，同一个男人（深色卷发，深海军蓝毛衣，领口塞着一封浅蓝色信封）瘫趴在窗台上，托着下巴，看着右边那扇窗。右边钴蓝色的楼，窗户关着，看不到人，窗台上有红色按钮。一条人行道线把地上和地下分开。
 
 人行道线以下：几块平涂的浅色土层，一列画得很简单的地铁横穿画面。一条巨大的红色滑梯从右边那栋楼的窗台正下方出发，拐一个大 S 弯往下。另外三条同样的红色滑梯从画面外别的楼的方向伸下来，全部通向同一个地方。
 
@@ -258,7 +264,7 @@ Exactly the same art style, colours and characters as the reference image. Repla
 
 Vertical 9:16. A cross-section of the city, as if it were sliced open, seen straight on with no perspective.
 
-The top sixth is above ground: a sky-blue sky and the same two buildings, drawn small. On the left, the cream building with its window open: the same man (short dark hair, dark navy sweater, a pale blue envelope tucked into the neck) is slumped over the sill, chin in his hand, staring at the window on the right. On the right, the cobalt blue building with its window closed, nobody visible, the red button on the ledge. A sidewalk line divides above ground from below.
+The top sixth is above ground: a sky-blue sky and the same two buildings, drawn small. On the left, the cream building with its window open: the same man (dark tousled hair, dark navy sweater, a pale blue envelope tucked into the neck) is slumped over the sill, chin in his hand, staring at the window on the right. On the right, the cobalt blue building with its window closed, nobody visible, the red button on the ledge. A sidewalk line divides above ground from below.
 
 Below the line: a few flat pale planes of earth and one very simple subway train crossing the frame. A giant red slide starts directly under the right building's ledge and sweeps down in one big S-curve. Three more identical red slides come down from other buildings outside the frame, all leading to the same place.
 
@@ -267,6 +273,57 @@ The lower half is a vast daylit cavern holding a mountain made of love letters, 
 On the summit stands the same plump white carrier pigeon in its tiny blue postman's cap, small in the frame, facing us, one leg stuck straight out to the side, deadpan. Beside it a pink envelope twice its size, with a red heart seal, stands planted upright.
 
 There is exactly one bird in the whole image, none anywhere else, above or below ground. No people other than the man at his window. No text.
+```
+
+### F · 他写完信 · He has written his answer（挂 B · attach B）
+
+中文：
+```
+和参考图完全一致的画风、颜色、人物、构图和机位。只改下面这些。
+同一个男人（深色卷发，深海军蓝毛衣，白衬衫领子，领口塞着一封浅蓝色信封）趴在窗台上，一只手还握着笔，满脸幸福地咧嘴笑着，看着窗台上的鸽子。一长条粉色信纸从他手边一折一折垂到窗台外面，纸上只有波浪线。
+同一只白色信鸽站在窗台上，一只翅膀按在蓝色邮差帽上，面无表情，腿上什么都没有挂。
+画面里没有女人，只有这一只鸟，没有可读的文字。
+```
+English:
+```
+Exactly the same art style, colours, characters, composition and camera as the reference image. Change only the following.
+The same man (dark tousled hair, dark navy sweater, white shirt collar, a pale blue envelope tucked into the neck) leans on the sill, a pen still in one hand, beaming with a huge happy grin at the pigeon on the sill. A long strip of pink letter paper hangs from beside his hand over the sill and down, fold after fold, covered in wavy lines only.
+The same white pigeon stands on the sill with one wing pressed on its blue postman's cap, deadpan, nothing hanging from its legs.
+The woman is not in the frame. Exactly one bird. No readable text.
+```
+
+### G · 雪里的鸽子 · The pigeon in the snow（挂 C · attach C）
+
+中文：
+```
+和参考图完全一致的画风、颜色和鸽子。竖版 9:16，明亮的白天，空中飘着几片雪花。
+镜头推到窗台上那只鸽子的特写。同一只圆滚滚的白色信鸽，戴着蓝色邮差帽，站在钴蓝色楼的石窗台上，面朝我们，一条腿笔直地向旁边伸出去，嘴微微张开，眼睛木然地直视前方。它的帽子上积着整整齐齐的一小堆雪，窗台的边上也有薄薄的一条雪。
+它身后的窗户关着，玻璃后面没有人。红色按钮在它旁边的窗台上。
+画面里没有人，只有这一只鸟，没有文字。
+```
+English:
+```
+Exactly the same art style, colours and pigeon as the reference image. Vertical 9:16, a bright day, a few snowflakes in the air.
+A close-up of the pigeon on the ledge. The same plump round white pigeon in its blue postman's cap stands on the stone ledge of the cobalt blue building, facing us, one leg stuck straight out to the side, beak slightly open, staring blankly straight ahead. A neat little pile of snow sits on its cap, and a thin line of snow lies along the edge of the ledge.
+The window behind it is closed, with nobody behind the glass. The red button is on the ledge beside it.
+No people. Exactly one bird. No text.
+```
+
+### H · 他目送大信 · He watches the giant letter go（挂 B · attach B）
+
+中文：
+```
+和参考图完全一致的画风、颜色、人物、构图和机位。只改下面这些。
+同一个男人（深色卷发，深海军蓝毛衣，白衬衫领子，领口塞着一封浅蓝色信封）大半个身子探出窗外，朝画面右边伸着，两只拳头紧握在胸前，眼睛追着画面外右边的什么东西，满脸放光，充满希望地咧嘴笑。
+窗台上没有鸽子，只有一颗小小的花生。
+画面里没有女人，没有鸟，没有文字。
+```
+English:
+```
+Exactly the same art style, colours, character, composition and camera as the reference image. Change only the following.
+The same man (dark tousled hair, dark navy sweater, white shirt collar, a pale blue envelope tucked into the neck) leans most of his body out of the window toward the right of the frame, both fists clenched at his chest, his eyes following something off-frame to the right, his whole face glowing with a hopeful grin.
+There is no pigeon on the sill, only one small peanut.
+The woman is not in the frame. No birds. No text.
 ```
 
 ---
@@ -279,7 +336,7 @@ TapNow: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, change it), 4
 中文内容看上面的四段表，下面是贴进 TapNow 的英文。
 The Chinese reading version is the four-clip table above; these are the English prompts to paste.
 
-### 第 1 段 · 回信 · Clip 1 · The reply（11 s，A）
+### 第 1 段 · 回信 · Clip 1 · The reply（11 s，A → F）
 
 ```
 EP03 Ghosting · Clip 1 · The reply · 0:00–0:11
@@ -287,13 +344,13 @@ EP03 Ghosting · Clip 1 · The reply · 0:00–0:11
 Length: 11 s
 Format: vertical 9:16
 Start frame: [A, two windows]
-End frame: none
+End frame: [F, he has written his answer]
 
 Prompt:
 2D animation in exactly the illustration style of the start frame: the same linework, shapes and colours from the first frame to the last, bright clear daylight, never night. Style, faces and clothes follow the start frame. Not Ghibli, not shoujo anime, not Disney, not 3D. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts. One continuous shot, no cuts. No dialogue, no text anywhere, no morphing.
-The woman, right window, cobalt blue building: long straight black hair with blunt bangs, black turtleneck, a very long red scarf. Bright, charming and breezy, never mean.
-The man, left window, cream building: short dark hair, dark navy sweater, white shirt collar. Handsome, earnest and lovesick; every feeling shows on his face.
-The pigeon: one plump white carrier pigeon, round as a dumpling, simply drawn, orange beak and legs, dot eyes, a tiny blue postman's cap, stubby wings used like little arms. It is the only bird: no other birds anywhere.
+The woman, right window, cobalt blue building: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
+The man, left window, cream building: dark tousled hair, dark navy sweater, white shirt collar. Handsome, earnest and lovesick; every feeling shows on his face.
+The pigeon: the plump, round white carrier pigeon of the start frame, with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 The letters: his love letters are pink envelopes with a red heart seal, her replies are pale blue; a letter hangs from the pigeon's leg on a short red string.
 
 0:00–0:01 The pigeon is already at full speed. It shoots right, the camera racing with it, and splats flat against the glass of her closed window. We see it from behind: a round white pancake stuck to the glass, its blue cap popping up into the air. The camera stops dead with the impact on a medium shot of her window. Behind the glass she leaps out of her daydream, eyes huge, mouth a round "oh".
@@ -313,7 +370,7 @@ The letters: his love letters are pink envelopes with a red heart seal, her repl
 Sound: no music, sound effects only: a fast whoosh, a flat rubbery splat on glass, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh, a loud kiss, paper tearing, furious pen scratching, a tiny crunch.
 ```
 
-### 第 2 段 · 哈欠 · Clip 2 · The yawn（8 s，C）
+### 第 2 段 · 哈欠 · Clip 2 · The yawn（8 s，C → G）
 
 ```
 EP03 Ghosting · Clip 2 · The yawn · 0:11–0:19
@@ -321,12 +378,12 @@ EP03 Ghosting · Clip 2 · The yawn · 0:11–0:19
 Length: 8 s
 Format: vertical 9:16
 Start frame: [C, her window]
-End frame: none
+End frame: [G, the pigeon in the snow]
 
 Prompt:
 2D animation in exactly the illustration style of the start frame: the same linework, shapes and colours from the first frame to the last, bright clear daylight, never night. Style, faces and clothes follow the start frame. Not Ghibli, not shoujo anime, not Disney, not 3D. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts. One continuous shot, no cuts. No dialogue, no text anywhere, no morphing.
-The woman, right window, cobalt blue building: long straight black hair with blunt bangs, black turtleneck, a very long red scarf. Bright, charming and breezy, never mean.
-The pigeon: one plump white carrier pigeon, round as a dumpling, simply drawn, orange beak and legs, dot eyes, a tiny blue postman's cap, stubby wings used like little arms. It is the only bird: no other birds anywhere.
+The woman, right window, cobalt blue building: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
+The pigeon: the plump, round white carrier pigeon of the start frame, with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 The red button and the hatch are on the stone ledge outside her window.
 
 0:00–0:03 The pigeon stands on the ledge with one leg held out, waiting. With a small polite smile she lets go of the folded pink letter, and it drops open like an accordion, fold after fold after fold, spilling over the ledge and down the wall. Her eyes follow it down, and down, and down, and her smile sinks with it. An enormous bored yawn takes over her whole face and body.
@@ -338,7 +395,7 @@ The red button and the hatch are on the stone ledge outside her window.
 Sound: no music, sound effects only: paper unfolding faster and faster, one long theatrical yawn, a button click, a slurp, the hatch clunking, the window thudding shut. Then silence and a light wind.
 ```
 
-### 第 3 段 · 花生 · Clip 3 · The peanut（8 s，B）
+### 第 3 段 · 花生 · Clip 3 · The peanut（8 s，B → H）
 
 ```
 EP03 Ghosting · Clip 3 · The peanut · 0:19–0:27
@@ -346,18 +403,18 @@ EP03 Ghosting · Clip 3 · The peanut · 0:19–0:27
 Length: 8 s
 Format: vertical 9:16
 Start frame: [B, his window]
-End frame: none
+End frame: [H, he watches the giant letter go]
 
 Prompt:
 2D animation in exactly the illustration style of the start frame: the same linework, shapes and colours from the first frame to the last, bright clear daylight, never night. Style, faces and clothes follow the start frame. Not Ghibli, not shoujo anime, not Disney, not 3D. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts. One continuous shot, no cuts. No dialogue, no text anywhere, no morphing.
-The man, left window, cream building: short dark hair, dark navy sweater, white shirt collar. Handsome, earnest and lovesick; every feeling shows on his face. A pale blue envelope is tucked into the neck of his sweater.
-The pigeon: one plump white carrier pigeon, round as a dumpling, simply drawn, orange beak and legs, dot eyes, a tiny blue postman's cap, stubby wings used like little arms. It is the only bird: no other birds anywhere.
+The man, left window, cream building: dark tousled hair, dark navy sweater, white shirt collar. Handsome, earnest and lovesick; every feeling shows on his face. A pale blue envelope is tucked into the neck of his sweater.
+The pigeon: the plump, round white carrier pigeon of the start frame, with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 
 0:00–0:02 He leans far out, arms wide, grinning at the pigeon on his sill. He lifts one of its legs, then the other, then both wings at once: nothing. With each check his eyebrows climb higher and the grin freezes a little more.
 
 0:02–0:04 He turns the pigeon upside down and gives it one hopeful shake, like a piggy bank. The cap falls off and one peanut drops out, bounces on the sill and stops. He stares at the peanut and his jaw drops. The pigeon hangs upside down, deadpan, completely unbothered.
 
-0:04–0:06 He sets it upright. It puts its cap back on and spreads both stubby wings in a shrug. His whole body goes limp and he folds over the sill like a wet towel, arms dangling. One beat of dead stillness.
+0:04–0:06 He sets it upright. It puts its cap back on and spreads both wings in a shrug. His whole body goes limp and he folds over the sill like a wet towel, arms dangling. One beat of dead stillness.
 
 0:06–0:08 He springs back up, eyes blazing with a new idea, and hauls up from behind the sill a pink heart-sealed envelope twice the pigeon's size, already written and sealed, and hooks it to the pigeon's leg. The pigeon looks slowly up at it, then heaves into the air like an overloaded cargo plane, cheeks puffed, and labours out of the right edge of the frame. He leans after it, both fists clenched, glowing with hope.
 
@@ -376,8 +433,8 @@ End frame: [E, letter mountain]
 
 Prompt:
 2D animation in exactly the illustration style of the start frame: the same linework, shapes and colours from the first frame to the last, bright clear daylight, never night. Style, faces and clothes follow the start frame. Not Ghibli, not shoujo anime, not Disney, not 3D. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts. One continuous shot, no cuts. No dialogue, no text anywhere, no morphing.
-The woman, right window, cobalt blue building: long straight black hair with blunt bangs, black turtleneck, a very long red scarf. Bright, charming and breezy, never mean.
-The pigeon: one plump white carrier pigeon, round as a dumpling, simply drawn, orange beak and legs, dot eyes, a tiny blue postman's cap, stubby wings used like little arms. It is the only bird: no other birds anywhere.
+The woman, right window, cobalt blue building: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
+The pigeon: the plump, round white carrier pigeon of the start frame, with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 The red button and the hatch are on the stone ledge outside her window.
 
 0:00–0:02.5 She lounges in her open window, sipping coffee, bored. Far off to the left the pigeon labours toward her like an overloaded cargo plane, the giant pink envelope dragging it down, growing larger as it comes. She sees it: her eyebrows lift, her eyelids drop halfway, her cheeks puff out in one long weary breath. What is this man writing now. She rolls her eyes, turns her face away to the right and takes another lazy sip.
@@ -421,7 +478,7 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 ## 片尾和封面 · End card and cover（候选，未定 · candidates, not decided）
 
 - 片尾词条 · End card: ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting."
-- 封面画面 · Cover image: 第 2 段结尾，鸽子在关着的窗外伸着腿，帽子上一小堆雪。
-  The end of clip 2: the pigeon outside the closed window, leg out, a little pile of snow on its cap.
+- 封面画面 · Cover image: G 帧，鸽子在关着的窗外伸着腿，帽子上一小堆雪。
+  Frame G: the pigeon outside the closed window, leg out, a little pile of snow on its cap.
 - 封面那一行 · Cover line: "still waiting on that reply" / "read. no reply."
 - YouTube 标题 · YouTube title: `What Ghosting Looks Like | Dating, Explained Ep. 3`
