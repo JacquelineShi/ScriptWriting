@@ -173,7 +173,7 @@ Every clip has a start and an end frame. All of these are image-to-image prompts
 | B 他的窗 | 第 3 段首帧 | A |
 | H 他目送大信 | 第 3 段尾帧 | B |
 | D 她看着大信飞来 | 第 4 段首帧 | A |
-| E 情书山 | 第 4 段尾帧 | A |
+| E 情书山 | 第 4 段尾帧 | A（画风）和 `ep03/frame-E-layout.webp`（构图） |
 
 出图顺序：A，然后 B、C、D、E，然后 F、G、H。
 Order: A, then B, C, D and E, then F, G and H.
@@ -271,39 +271,49 @@ In mid-air at the left edge of the frame the same white carrier pigeon (blue pos
 Exactly one bird, no man, no text.
 ```
 
-### E · 情书山 · The letter mountain（图生图，自 A · image-to-image from A）
+### E · 情书山 · The letter mountain（挂 A 定画风，挂构图参考图定构图 · attach A for style and the layout reference for composition）
+
+构图按 Jackie 2026-12-22 发来的图，存在 `dating-explained/ep03/frame-E-layout.webp`。之前那版提示词写的是"最上面六分之一是两栋小楼"，出不来这个效果，已换掉。
+The composition follows the image Jackie sent on 2026-12-22, saved as `dating-explained/ep03/frame-E-layout.webp`. The earlier prompt put two small buildings in the top sixth and did not produce this; it is replaced.
+
+那张图的画法比 A 帧细，有明暗和光泽。E 是第 4 段的尾帧，画风要和首帧 D 一致，不然视频最后一秒画风会变，所以提示词要求照 A 帧的平涂来画。
+That image is rendered in more detail than frame A, with shading and gloss. E is clip 4's end frame and has to match its start frame D in style, or the style shifts in the last second of the video, so the prompt asks for frame A's flat look.
 
 中文：
 ```
-和参考图完全一致的画风、颜色和人物。构图和场景全部换掉。地下和地上一样简化成几块色面，整张图是明亮的，地下不是黑的。
+挂两张参考图。图 1（A 帧）定画风：平涂色块，干净简单的形状，纸张颗粒，同样的暖奶油色、钴蓝色和天蓝色，还有男人和鸽子的样子。图 2 只定构图：照它的布局、比例和机位来，不要照它的画法。所有东西都画得和图 1 一样平、一样简单：窗户是简单的长方形，不要有光泽的明暗，不要细小的装饰。
 
-竖版 9:16。一张城市的剖面图，像把城市从中间切开，正面平视，没有透视。
+竖版 9:16。一张图分上下两部分，中间偏上有一条平直的人行道线把它们分开。
 
-最上面约六分之一是地面以上：天蓝色的天空和同样的两栋楼，画得很小，中间隔着一条街。左边奶油色的楼，窗户开着，同一个男人（深色卷发，深海军蓝毛衣，领口塞着一封浅蓝色信封）瘫趴在窗台上，托着下巴，看着右边那扇窗。右边钴蓝色的楼，窗户关着，看不到人，窗台上有红色按钮。一条人行道线把地上和地下分开。
+上半部分，约占画面高度的 47%：从街面平视的一条纽约街道，一点透视，正对着街道的尽头。左边是暖奶油色的公寓楼，右边是钴蓝色的公寓楼，都是七层，各占画面宽度约三成，楼面向中间退远。两栋楼之间是晴朗的天蓝色天空，街道尽头低处是远处小小的天际线，有一座尖顶高楼和一个水塔。街道在两条人行道之间向远处延伸，街上只有一辆停着的车，左边有一盏路灯。两栋楼在街面各有一扇大门。
+奶油色那栋楼的高处，从上往下数第二层、最靠街的那扇窗里，同一个男人（深色卷发，深海军蓝毛衣）探出身来，很小，瘫趴在窗台上，一只手托着下巴，望着街对面。正对面，蓝色那栋楼同样高度的那扇窗关着，窗口没有人，石窗台上是那颗小小的红色按钮。
 
-人行道线以下：几块平涂的浅色土层，一列画得很简单的地铁横穿画面。一条巨大的红色滑梯从右边那栋楼的窗台正下方出发，拐一个大 S 弯往下。另外三条同样的红色滑梯从画面外别的楼的方向伸下来，全部通向同一个地方。
+下半部分：地面像剖面图一样被切开，正面平视，没有透视，分三层。
+第一层，紧贴人行道下面：浅沙色的土层，几道柔和的平涂色带。一根细细的红色管道从蓝色那栋楼的人行道下面钻出来，在土里向左下方拐下去。
+第二层：一条横贯整个画面的地铁隧道，深海军蓝色，一列画得很简单的银色地铁带着一道蓝色条纹，从左到右把隧道填满。
+第三层，画面最下面的 35%：一个巨大的地下空洞，洞壁是温暖的浅桃色，明亮，不是黑的。四根红色管道从洞顶伸下来，末端是敞开的管口：左边两根，中间一根，右边一根。右边那根的管口正飘下来一封小小的信。
+从画面底部堆起一座巨大的情书山：成千上万个小信封和散开的信纸，粉色、奶油色和白色，有些带着小小的红心。山脚铺满整个画面的宽度，山顶在正中间，就在管口下方。
+山顶上，在画面里很小：同一只圆滚滚的白色信鸽，戴着蓝色邮差帽，面朝我们，一条腿笔直地向旁边伸出去，表情木然。它旁边竖着插着一封粉色信封，封口是一颗红心，大约是鸽子的三倍大。
 
-下半部分是一个被日光照亮的巨大空洞，里面是一座由情书堆成的山，有拆开过的信封，有摊开的信纸，也有没拆的，奶油色、白色和粉色，堆得很高。信纸上只有波浪线。另一条滑梯的出口，有一封信正飘下来。
-
-山顶上站着同一只胖乎乎的白色信鸽，戴着蓝色小邮差帽，很小，面朝我们，一条腿笔直地向旁边伸出去，表情木然。它旁边竖着插着一封比它大两倍的粉色信封，封口是一颗红心。
-
-整个画面里只有这一只鸟，地上地下都没有别的鸟。除了窗口的男人没有别的人。没有文字。
+整个画面里只有这一只鸟。除了窗口那个很小的男人没有别的人。没有可读的文字。
 ```
 English:
 ```
-Exactly the same art style, colours and characters as the reference image. Replace the composition and setting entirely. The underground is reduced to a few planes of colour, like the street; the whole image is bright and the underground is not dark.
+Use two reference images. Image 1 (frame A) sets the art style: flat colour blocks, clean simple shapes, paper grain, the same warm cream, cobalt blue and sky blue, and the look of the man and the pigeon. Image 2 sets the composition only: copy its layout, proportions and camera, not its rendering. Draw everything as flat and simple as image 1: plain rectangular windows, no glossy shading, no small decorative detail.
 
-Vertical 9:16. A cross-section of the city, as if it were sliced open, seen straight on with no perspective.
+Vertical 9:16. One picture in two parts, divided by a straight horizontal sidewalk line a little above the middle of the frame.
 
-The top sixth is above ground: a sky-blue sky and the same two buildings, drawn small, a street apart. On the left, the cream building with its window open: the same man (dark tousled hair, dark navy sweater, a pale blue envelope tucked into the neck) is slumped over the sill, chin in his hand, staring at the window on the right. On the right, the cobalt blue building with its window closed, nobody visible, the red button on the ledge. A sidewalk line divides above ground from below.
+Upper part, about 47 percent of the height: a New York street seen from street level in one-point perspective, looking straight down the street. On the left stands the warm cream apartment building and on the right the cobalt blue one, both seven storeys tall and each filling about 30 percent of the width, their fronts receding toward the middle. Between them is a clear sky-blue sky, and at the far end of the street, low down, a small distant skyline with one tall spire and a water tower. The street runs away from us between two sidewalks, empty except for one parked car and one street lamp on the left. Each building has a front door at street level.
+High on the cream building, in the window nearest the street on the second floor from the top, the same man (dark tousled hair, dark navy sweater) leans out, tiny, slumped on the sill with his chin in his hand, staring across the street. Directly opposite, at the same height on the blue building, her window is closed with nobody at it, and the small red button sits on its stone ledge.
 
-Below the line: a few flat pale planes of earth and one very simple subway train crossing the frame. A giant red slide starts directly under the right building's ledge and sweeps down in one big S-curve. Three more identical red slides come down from other buildings outside the frame, all leading to the same place.
+Lower part: the ground cut open like a cross-section, seen straight on with no perspective, in three bands.
+First band, just under the sidewalk: pale sandy earth in a few soft flat layers. One thin red tube comes out of the ground under the blue building's sidewalk and curves down and to the left through the earth.
+Second band: a subway tunnel running the full width of the frame, dark navy, filled from edge to edge by one simple silver subway train with a blue stripe.
+Third band, the bottom 35 percent of the frame: a vast cavern with warm pale peach walls, brightly lit, not dark. Four red tubes come down through its ceiling and end in open mouths: two on the left, one in the middle, one on the right. From the mouth of the right-hand tube one small letter is fluttering down.
+Rising from the bottom of the frame is a huge mountain of love letters: thousands of small envelopes and loose pages in pink, cream and white, some with tiny red hearts, its base filling the whole width and its peak in the centre, just below the tube mouths.
+On the very top of the mountain, small in the frame: the same plump white pigeon in its blue postman's cap, facing us, one leg stuck straight out to the side, deadpan. Right beside it a pink envelope with a red heart seal, about three times the pigeon's size, stands planted upright in the pile.
 
-The lower half is a vast daylit cavern holding a mountain made of love letters, opened envelopes, unfolded pages and some still sealed, cream, white and pink, piled very high. The letters show wavy lines only. At the mouth of another slide one letter is fluttering down.
-
-On the summit stands the same plump white carrier pigeon in its tiny blue postman's cap, small in the frame, facing us, one leg stuck straight out to the side, deadpan. Beside it a pink envelope twice its size, with a red heart seal, stands planted upright.
-
-There is exactly one bird in the whole image, none anywhere else, above or below ground. No people other than the man at his window. No text.
+There is exactly one bird in the whole image. No people other than the tiny man at his window. No readable text.
 ```
 
 ### F · 他写完信 · He has written his answer（挂 B · attach B）
@@ -478,9 +488,9 @@ The two buildings face each other across a New York street. His building is out 
 
 0:03–0:05.5 The pigeon finally reaches the ledge and crash-lands right on the small hatch in a puff of dust; the giant envelope, far bigger than the hatch, flops flat on top of it, hiding it completely; only one orange leg sticks out on the side facing us, held out, waving. She does not look at any of it. Eyes still turned away, face blank and lazy, she lifts her elbow and plants it squarely on the red button, on purpose, and leans on it. The hatch flips open under the pigeon: it drops straight through, eyes going wide, and the red string on its leg yanks the giant envelope, still sealed, down after it, crumpling through the small opening like a handkerchief through a ring. The hatch snaps shut.
 
-0:05.5–0:06.5 As the camera starts to drop after them she slides the window shut without a glance. The camera falls through the pavement into a bright, flat cross-section of the city underground. They shoot down a giant red slide, the pigeon on its back holding its cap on, the camera racing alongside.
+0:05.5–0:06.5 As the camera starts to drop after them she slides the window shut without a glance. The camera falls through the pavement into a bright, flat cross-section of the city underground. They shoot down a red tube slide, shown in cutaway, the pigeon on its back holding its cap on, the camera racing alongside past a subway train.
 
-0:06.5–0:10 The slide spits them into a vast daylit cavern: a mountain of love letters, cream, white and pink. The pigeon lands on the summit in a puff of paper and the giant envelope plants itself upright beside it. The camera swoops in to a medium shot. The pigeon sits up, dusts itself off with both wings, sags in one long sigh, and then sticks one leg straight out and stares ahead, deadpan. Hold one beat.
+0:06.5–0:10 The tube spits them out of its open mouth into a vast, brightly lit cavern: a mountain of love letters, pink, cream and white. The pigeon lands on the summit in a puff of paper and the giant envelope plants itself upright beside it. The camera swoops in to a medium shot. The pigeon sits up, dusts itself off with both wings, sags in one long sigh, and then sticks one leg straight out and stares ahead, deadpan. Hold one beat.
 
 0:10–0:11 The camera cranes up and back in one smooth move and settles on the end frame, the pigeon tiny on the summit, leg still out. Hold in silence.
 
