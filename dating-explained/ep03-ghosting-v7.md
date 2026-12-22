@@ -629,8 +629,8 @@ The cause was the prompt: pressing the button, the hatch opening, the letter bei
 
 第 4 段也有"按按钮，活板门打开"，同样的两句保险已经加进去了。
 
-**第二条（9 秒，2026-12-22）**：Jackie 说的三处都解决了。
-**Second take (9 s, 2026-12-22)**: all three of Jackie's notes are fixed.
+**第二条（9 秒，2026-12-22）**：Jackie 定用这条（文件名 `Video_d07fba18.mp4`，480p，还要放大）。她说的三处都解决了。
+**Second take (9 s, 2026-12-22)**: Jackie chose this one (file `Video_d07fba18.mp4`, 480p, still to be upscaled). All three of her notes are fixed.
 
 | 动作 | 片中时间 | 用时 |
 |---|---|---|
@@ -649,8 +649,8 @@ Clip 4 has the same press-then-open moment, and the same two safeguards are now 
 
 ## 第 1、3、4 段的逻辑检查 · Logic check of clips 1, 3 and 4 (2026-12-22)
 
-两条 Draft 之后，按同一个标准把还没生成的提示词逐个动作走了一遍。时长是我加的，等 Jackie 点头：第 3 段 10 秒变 13 秒，第 4 段 12 秒变 15 秒，全片约 51 秒。
-After two drafts, every action in the prompts not yet generated was walked through against the same standard. The longer lengths are mine and wait for Jackie's yes: clip 3 from 10 s to 13 s, clip 4 from 12 s to 15 s, about 51 s in all.
+两条 Draft 之后，按同一个标准把还没生成的提示词逐个动作走了一遍。时长：第 3 段 10 秒变 13 秒（Jackie 已同意），第 4 段 12 秒变 15 秒（我加的，等她点头），全片约 51 秒。
+After two drafts, every action in the prompts not yet generated was walked through against the same standard. Lengths: clip 3 from 10 s to 13 s (Jackie agreed), clip 4 from 12 s to 15 s (mine, waiting for her yes), about 51 s in all.
 
 | 段 | 原来的问题 | 改成 |
 |---|---|---|
