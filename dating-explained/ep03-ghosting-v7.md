@@ -41,8 +41,10 @@ Jackie, 2026-12-22:
   Clip 4 opens on a medium-wide shot: she takes up about the right 40 percent, the pigeon crosses the whole street from the left, her eyes follow it up and down, and it only arrives as she finishes one sip of coffee.
 - 第 3 段加两秒，全片 40 秒。鸽子慢慢抬头看那封大信，单独停一拍。
   Clip 3 gets two more seconds, 40 s in all. The pigeon's slow look up at the giant letter gets a beat of its own.
-- 2026-12-22，图出来以后我对着图检查了四段视频提示词，改了第 2 段和第 4 段（见"视频"一节开头）。结尾拉远多给了 1 秒，全片 41 秒；这一秒是我加的，等 Jackie 点头。
-  On 2026-12-22, once the frames existed, I checked the four video prompts against them and changed clips 2 and 4 (see the top of the Video section). The final pull-back gets one more second, 41 s in all; that second is mine and waits for Jackie's yes.
+- 2026-12-22，图出来以后我对着图检查了四段视频提示词，改了第 2 段和第 4 段（见"视频"一节开头）。第 4 段结尾拉远多给了 1 秒；这一秒是我加的，等 Jackie 点头。
+  On 2026-12-22, once the frames existed, I checked the four video prompts against them and changed clips 2 and 4 (see the top of the Video section). The final pull-back in clip 4 gets one more second; that second is mine and waits for Jackie's yes.
+- 第 1 段 14 秒，全片约 44 秒。第一条 11 秒的 Draft 把结尾五个动作挤没了，Jackie 2026-12-22 同意加到 14 秒。
+  Clip 1 is 14 s and the film about 44 s. The first 11 s draft crushed the last five actions, and Jackie agreed to 14 s on 2026-12-22.
 - A 帧已出，Jackie 2026-12-22 发来，存在 `dating-explained/ep03/frame-A.webp`。
   Frame A is made; Jackie sent it on 2026-12-22 and it is saved as `dating-explained/ep03/frame-A.webp`.
 - 奖励花生和倒过来摇出花生都保留，只删掰开鸽子的嘴。
