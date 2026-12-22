@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.3 (Claude edition)
+Version 1.4 (Claude edition)
 
 ## Purpose and format
 
@@ -131,41 +131,74 @@ End at story approval. Do not generate a separate scene breakdown at this stage.
 
 ### Output 2 — Storyboard Prompt Pack
 
-Produce one independently paste-ready block per required frame. Clearly separate reference attachment instructions from the text to paste. Use the original approved character/style assets plus relevant earlier scene images. For future scene references, specify that the earlier frame must be generated and approved first. No need to rewrite the script or reproduce the scene's audio instructions in an image prompt; sound remains defined in Output 1 and must be carried forward to Output 3.
+**First the cuts, then the frames.** Before writing any image prompt, write a cut-by-cut table: for every cut, what the last picture of one clip and the first picture of the next have in common (an object, a gesture, a direction, a stillness) and how the sound crosses. Every start and end frame is chosen from that table. Working out transitions after the frames exist risks wasting them (Jackie, 2026-12-22).
 
-```markdown
-### Scene [N] — [Frame name / opening or ending frame if relevant]
-References to attach: [exact asset names or placeholders and what each controls.]
-Image prompt:
-Preserve the exact characters and art style from the references.
-[Single visible moment: location, composition, framing, character placement, pose, expression, necessary props/wardrobe/lighting and transition-matching state.]
-Vertical 9:16.
+Produce one independently paste-ready block per required frame, in exactly this layout. For future scene references, specify that the earlier frame must be generated and approved first. No need to rewrite the script or reproduce the scene's audio instructions in an image prompt; sound remains defined in Output 1 and must be carried forward to Output 3.
+
+````markdown
+### [Frame id] — [Frame name] | [start / end frame of which clip]
+
 ```
+[Image 1: exact asset name] Controls: [art style, camera, place, light, outfits: say which]. Keep exactly: [name each fixed detail: wall, window, furniture, props, light, character position and size].
+[Image 2: exact asset name] Controls: [this character's face, hair and build only]. Outfit as written below.
 
-Only add another frame when the approved story or transition requires it. An approved existing image may be reused without regeneration. Stop for frame approval.
+Vertical 9:16, one single still image.
+
+[Same place, same or later moment.] Change only the following; everything else stays exactly as in image 1.
+[Each character: outfit, position, pose, hands, eyes, expression.]
+[Props: exactly where each one is and what state it is in.]
+[Transition state: what this frame must share with the frame on the other side of the cut.]
+[What must not appear.] No text, captions, borders or readable screens.
+```
+````
+
+Rules for image prompts:
+
+- Say what every attached image controls. "Same style, colours and character" is not enough: the model redraws whatever is not named.
+- A frame of a place that already has an approved image is written as an edit of that image, with the fixed details named one by one. If it needs a closer view, crop the approved image first and attach the crop; do not ask for "a close-up", which moves the camera and redraws the set.
+- One still moment, one possible reading. Say where an object is, not what is being done to it ("the cap is on its head", not "it presses its cap down").
+- If the user gives a composition reference, describe that composition with its real proportions.
+- Only add another frame when the approved story or transition requires it. An approved existing image may be reused without regeneration. Never ask to regenerate an approved frame for the sake of a transition; write the transition from the frames that exist. Stop for frame approval.
 
 ### Output 3 — Final Scene Prompt Pack
 
 This is the combined detailed director's scene breakdown and video generation prompt. Write one block per scene (or clearly numbered sub-clip when technically necessary). Include reference instructions outside the paste-ready prompt, and all necessary generation instructions inside it. No separate duplicate scene breakdown, camera sheet, transition document or sound-design document.
 
-```markdown
-### Scene [N] — [Location / dramatic beat] | [global start–end]
-Length: [X] seconds | Format: vertical 9:16
-References to attach:
-- Character / style: [approved assets or exact previous scene references and roles]
-- Environment / outfit: [specific prior scene or intended new setting]
-- Storyboard / start frame / ending frame / UI: [role and exact asset if available]
+This is the layout Jackie set on 2026-12-15 and confirmed on 2026-12-22. Use it for every video prompt, with every line present and in this order. When she asks for prompts in chat, paste the whole block, header lines included.
 
-Video prompt:
-Preserve the exact characters and art style from the references.
-Setting: [only new or necessary setting and continuity details.]
-0:00–[time] — [opening state, framing, action, expression and exact dialogue.]
-[time]–[time] — [next beat; include camera movement and ending state.]
-Sound: [exact dialogue and delivery, ambience, synchronized SFX, silence, music/narration and bridge timing.]
-Transition in/out: [match previous ending and next opening; specify visible and audible cues.]
+````markdown
+### [Clip id] · [Name] ｜[global start–end]
 
-Post: [minimum necessary; or None. Outside generation prompt if it is an editing instruction.]
+[One line in Chinese: what happens.]
+
 ```
+[Clip id] · [Location, moment] · [global start–end]
+
+Length: [X] s · Format: vertical 9:16
+Start frame: [插入 frame]            (write "Storyboard frame: … (first frame)" when only a first frame is used)
+End frame: [插入 frame]              (only if the model takes one)
+References: [character images and what each controls, or "none"]
+
+Prompt
+[Style line approved for the series.] One continuous shot: no cuts, fades or dissolves inside the clip. No on-screen text. [One line per character: hair, outfit, accent, manner.]
+
+Setting held throughout: [the place, light and every fixed object with its position; who is where; what stays exactly as drawn; what must not appear.]
+
+Transition in: [what is already happening on the very first frame: pose, motion, expression, sound level.]
+
+[0:00–0:02] [Shot size and camera. Action. Expression and how it changes. Exact dialogue.]
+[0:02–0:04] [Next beat, with its camera.]
+[0:04–0:05] Transition out: [the last thing the picture does before the cut, and the pose or motion it ends on. Hold.]
+
+Sound: [dialogue and delivery, ambience, synchronised effects, silences, what is sounding on the first and on the last frame. Music or no music.]
+```
+
+剪辑：[where to cut, if anything needs saying.]
+````
+
+With more than one clip, open the pack with the cut-by-cut table (接点 / 画面怎么接 / 声音怎么接), from the first frame of the film to the end card; both sides of each row must match the clips' Transition out and Transition in. Full worked examples: `episodes/ep03/tapnow-video-prompts-v6.md`; for clips with a start and an end frame, `dating-explained/ep03-ghosting-v7.md`.
+
+"Dating, Explained." uses the same two layouts with its own style line and motion rules (`dating-explained/motion-style.md`). Those exaggerated motion rules do not apply to Love & Other Uncertainties.
 
 For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
 
@@ -174,7 +207,9 @@ For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescr
 - Total edited runtime and dialogue/reading time are feasible.
 - Each scene has a clear purpose and exact approved references wired to the correct role.
 - Same locations, outfits, prop positions and immediate actions match; intentional time jumps are clear.
-- Every transition has matching outgoing/incoming cues; no accidental flashback confusion.
+- The cut-by-cut table was written before the frames, and every transition has matching outgoing/incoming cues; no accidental flashback confusion.
+- Every image prompt says what each attached image controls, names what stays fixed and lists only what changes.
+- Every video prompt has all of: title with timecode, Length, Format, frames, References, style line, characters, Setting held throughout, Transition in, timed beats with camera, Transition out, Sound.
 - Sound and dialogue are planned in Output 1 and included in each Output 3 prompt as needed, including silence and bridge timing.
 - Output 3 is the sole detailed scene breakdown/video prompt deliverable; no duplicated production documents.
 - The requested stage is delivered and the relevant approval gate is respected.
