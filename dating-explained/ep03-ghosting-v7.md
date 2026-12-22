@@ -499,7 +499,7 @@ The pigeon: the plump, round white carrier pigeon of the start frame, with white
 
 0:04–0:06 He sets it upright. It puts its cap back on and spreads both wings in a shrug. His whole body goes limp and he folds over the sill like a wet towel, arms dangling. One beat of dead stillness.
 
-0:06–0:07.5 He springs back up, eyes blazing with a new idea, and hauls up from behind the sill a giant pink heart-sealed envelope, about half as wide as the window ledge, already written and sealed. He stands it on its short end beside the pigeon, almost twice the pigeon's height, and ties it to the pigeon's leg with a short red string.
+0:06–0:07.5 He springs back up, eyes blazing with a new idea, and hauls up from behind the sill a giant pink heart-sealed envelope, its long side about half the width of the window ledge, already written and sealed. He stands it on its short end beside the pigeon, almost twice the pigeon's height, and ties it to the pigeon's leg with a short red string.
 
 0:07.5–0:09 Nothing else moves. The camera eases in on the pigeon and the envelope. The pigeon slowly tilts its head back and looks up, and up, to the top of the envelope towering over it. It holds that look for one full beat, deadpan. One small gulp.
 
