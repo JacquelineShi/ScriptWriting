@@ -16,7 +16,7 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 **标签 · Hashtags**
 ```
-#datinglife #situationship #datinginyour30s #datingstories #animatedseries
+#dating #relationships #datinglife #datingstories #animatedseries
 ```
 
-核实情况 · Verification: #mamasboy left out. Third-party sites list about 5M to 5.9M Instagram posts (undated), but its related tags are parenting ones (#boymom, #boymama). #datinglife takes its slot; it was checked for EP2. The other four are EP1's set; #animatedseries not checked.
+核实情况 · Verification: #situationship removed (this episode is not about one) and #datinginyour30s removed (not only people in their thirties meet this), both Jackie, 2026-12-22. Replaced by two large tags: #dating, third-party sites list about 5.4M to 23.3M Instagram posts; #relationships, about 23.3M (undated, not official). #mamasboy left out: about 5M to 5.9M posts, but its related tags are parenting ones (#boymom, #boymama). #datinglife and #datingstories were checked for earlier episodes. #animatedseries not checked.
