@@ -695,6 +695,33 @@ Jackie chose this one (file `Video_aa60295a.mp4`, 480p, still to be upscaled; sp
 3. 大信的长边约是鸽子身长的 3.3 倍，D 帧里约 2 倍。切到第 4 段时信会显得小一些；景别同时从中景变成中广景，不容易注意到。
    The letter's long side is about 3.3 times the pigeon's length here and about twice in frame D. It looks smaller after the cut to clip 4; the shot also widens there, which hides most of it.
 
+## 第 4 段第一条的复盘 · Clip 4, first take (15 s, 2026-12-22)
+
+能用（文件名 `Video_3bc97e51.mp4`），等 Jackie 定。
+Usable (file `Video_3bc97e51.mp4`); waiting for Jackie's word.
+
+| 动作 | 片中时间 |
+|---|---|
+| 鸽子吃力地飞，她边喝边跟着看 | 0.0–2.0 |
+| 放下杯子，翻白眼，把脸转开 | 2.0–3.1 |
+| 信甩过头顶，鸽子摔在活板门上，信盖下来 | 3.0–3.7 |
+| 静止，一条腿露在外面，她又喝一口 | 3.7–4.8 |
+| 手肘压下按钮，门板往下掉 | 5.2 |
+| 鸽子掉下去，大信皱成一团被拽进去 | 5.3–5.8 |
+| 关窗 | 6.0–6.8 |
+| 镜头往下掉，红色管道，地铁 | 6.9–8.5 |
+| 鸽子落到山顶，信弹出来插好 | 8.6–9.6 |
+| 坐起来，拍灰，叹气，站起来伸腿 | 10.0–12.6 |
+| 镜头往后拉，停在 E 帧 | 12.7–15.0 |
+
+她转开脸以后没有再看信；活板门这次是往下掉的；鸽子一直留在画面里。480p 里远处的他只剩一小块深色，放大以后如果还糊，最后一秒可以用 E 帧原图盖上。
+Once she turns away she never looks at the letter; the hatch does fall downward; the pigeon stays in the picture. At 480p the man far off is only a small dark shape; if the upscale does not bring him back, frame E can cover the last second.
+
+## 粗剪 · Rough cut (2026-12-22)
+
+四段 480p 直接硬切，第 3 段 8.25–10.4 秒加快到 1.4 秒，全长 50.3 秒。没有音乐，没有片尾卡。
+The four 480p takes with hard cuts; 8.25–10.4 s of clip 3 sped up to 1.4 s; 50.3 s in all. No music, no end card.
+
 ## 转场总表 · Cut by cut
 
 都是硬切，段内没有淡入淡出。每一处的出点和入点都写进了对应那段的 Transition out 和 Transition in。
