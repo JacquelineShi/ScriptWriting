@@ -1,4 +1,4 @@
-"""add_explainer.py slug: put a Dating, Explained. episode on its pattern page, the way EP1 sits on /patterns/breadcrumbing/."""
+"""add_explainer.py slug (after web_video.py has written explained.mp4 and explained-cover.jpg is in place): put a Dating, Explained. episode on its pattern page, the way EP1 sits on /patterns/breadcrumbing/."""
 import re, json, sys, subprocess, colorsys
 from PIL import Image
 R = '/home/user/bondary-waitlist/public/'; slug = sys.argv[1]
@@ -13,7 +13,7 @@ EP = {
 }[slug]
 src = open(R + 'patterns/breadcrumbing/index.html', encoding='utf-8').read(); f = R + f'patterns/{slug}/index.html'; t = open(f, encoding='utf-8').read()
 assert 'class="explainer"' not in t
-base = f'/patterns/{slug}/'; n2 = f"{EP['n']:02d}"; day = '2026-12-22'
+base = f'/patterns/{slug}/'; n2 = f"{EP['n']:02d}"; day = __import__('datetime').date.today().isoformat()
 def one(pat, s): m = re.findall(pat, s, re.S); assert len(m) == 1, (pat[:40], len(m)); return m[0]
 # styles, figure and script come from EP1's page as they are
 css = one(r'(\.lead\{display:grid.*?@media \(max-width:680px\)\{[^\n]*\})\n?</style>', src)
