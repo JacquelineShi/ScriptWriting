@@ -98,6 +98,18 @@ Each window is choreography, not a list of events.
 - **Sound line**: music, one sound per key action (a chime on each catch, a whoosh), and the
   silences.
 
+## 4a. Prompt layout
+
+Jackie, 2026-12-22: video prompts for this series use the layout she set on 2026-12-15
+(full examples in `episodes/ep03/tapnow-video-prompts-v6.md`). In this order:
+title with the clip and its timecode in the film; Length and Format; start and end frame;
+`Prompt` with the style paragraph and one line per character; `Setting held throughout`;
+`Transition in` (what is already happening on the first frame); beats as `[0:00–0:02]`, each
+with its camera; the last beat marked `Transition out` (what the picture and sound are doing
+just before the cut); `Sound`. An episode made of several clips also gets a cut-by-cut table.
+
+Jackie，2026-12-22：这个系列的视频提示词也用她 12 月 15 日定的格式，顺序如上。一集分几段的，再加一张转场总表。
+
 ## 5. What to check, and what not to
 
 Check, before handing over a prompt:
