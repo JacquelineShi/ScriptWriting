@@ -444,16 +444,16 @@ Setting held throughout: two apartment buildings facing each other across a New 
 
 Transition in: cold open, no fade-in. The first frame is already at full speed: the pigeon is in mid-flight with speed lines behind it, one body length from her closed window, and he is already cheering.
 
-[0:00–0:01.5] The camera races right with the pigeon. It splats flat against the glass, seen from behind: a round white pancake stuck to the pane, its blue cap popping up into the air. The camera stops dead with the impact on a medium shot of her window. Behind the glass she leaps out of her daydream, eyes huge, mouth a round "oh". Hold on the splat for one beat.
+[0:00–0:01.5] The camera races right with the pigeon. It splats flat against the left half of the glass, seen from behind: a round white pancake stuck to the pane, its blue cap popping up into the air. The woman is on the right half of the window, so her whole face stays in clear view beside the pigeon. The camera stops dead with the impact on a medium shot of her window. Behind the glass she leaps out of her daydream, eyes huge, mouth a round "oh". Hold on the splat for one beat.
 [0:01.5–0:02.5] The pigeon slides down the glass onto the ledge. She throws the window up. The pigeon pops back into a ball, the cap drops neatly onto its head, and it sticks one leg straight out, strictly professional.
 [0:02.5–0:04] Medium shot, static. She takes the pink envelope off its leg, opens it and reads, her eyes racing down the page, her face lighting up more with each line. At the last line both hands fly to her cheeks.
-[0:04–0:05.5] She snatches up a pen and writes her reply on a pale blue sheet at top speed, the tip of her tongue at the corner of her mouth. The pigeon keeps its leg held out. She pops the reply into a pale blue envelope and hooks it onto the leg.
-[0:05.5–0:06] The camera whips left with the pigeon across the street and lands on a straight-on medium shot of his window. He is hanging halfway out, both hands already reaching.
+[0:04–0:05.5] She snatches up a pen and writes her reply on a pale blue sheet at top speed, beaming with excitement, eyebrows high, the tip of her tongue at the corner of her mouth. The pigeon keeps its leg held out. She pops the reply into a pale blue envelope and hooks it onto the leg.
+[0:05.5–0:06] The camera whips left with the pigeon across the street and lands on a straight-on medium shot of his window. He is hanging halfway out, both hands already reaching. The pigeon lands neatly on the sill, cap on its head.
 [0:06–0:07] He snatches the blue envelope and plants one enormous kiss on it, eyes squeezed shut, before he has even opened it.
 [0:07–0:08] He pulls a pale blue letter out of it and reads it in one gulp, his eyes popping wider with joy.
-[0:08–0:09.5] He grabs a pen and writes his answer on pink paper at once, faster and faster, the pink paper spilling over the sill fold after fold. The pigeon watches it pile up.
+[0:08–0:09.5] He grabs a pen and writes his answer on pink paper at once, faster and faster, the pink paper spilling over the sill until three folds hang down the wall. It keeps exactly that length to the end of the clip. The pigeon watches it pile up.
 [0:09.5–0:10.5] He stops writing. He slips her letter back into its blue envelope and tucks the envelope into the neck of his sweater, blissful.
-[0:10.5–0:13] The camera eases in on the pigeon and his hand. Slowly and clearly, one thing at a time. He holds up one big peanut in its shell between finger and thumb. He tosses it in a small arc. The pigeon catches it in its beak. With one wing it lifts its own cap, flicks the peanut up out of its beak onto the top of its head, and lowers the cap over it. Deadpan throughout. The cap stays in the pigeon's wing the whole time; it never flies off.
+[0:10.5–0:13] The camera eases in on the pigeon and his hand. Slowly and clearly, one thing at a time. He grins at the pigeon the whole time, eyes wide and bright. He holds up one big peanut in its shell between finger and thumb. He tosses it in a small arc. The pigeon catches it in its beak. With one wing it lifts its own cap, flicks the peanut up out of its beak onto the top of its head, and lowers the cap over it. Deadpan throughout. The cap stays in the pigeon's wing the whole time; it never flies off.
 [0:13–0:14] Transition out: the camera eases back to the framing of the end frame. His pen drops back onto the paper for one more line and he beams at the pigeon, the long pink letter hanging in the centre of the picture. Hold.
 
 Sound: no music, sound effects only. Rushing wings at full level from the first frame, a rubbery splat, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh across the street, one loud kiss, paper rustling, furious pen scratching, one soft pat, a tiny tok as the peanut is caught. His pen is scratching again on the last frame.
@@ -587,8 +587,19 @@ Two smaller faults, also fixed in the prompt: the letter he read out of the blue
 做得好的：画风没跑，全程只有一只鸟，撞玻璃、亲信和甩镜头都成立，最后停在 F 帧上。
 What worked: the style held, there is one bird throughout, the splat, the kiss and the whip pan all read, and it ends on frame F.
 
-如果 14 秒的版本结尾还是被挤，再把这一段在甩镜头处切成两段。
-If the 14 s version still crushes the ending, split the clip in two at the whip pan.
+
+**第二条（14 秒，2026-12-22）**：能用，不用拆段。所有动作都看得见，花生那一拍从 0.4 秒变成约 1.5 秒；他读的信是蓝色的；全程一只鸟；停在 F 帧上。四处小毛病，提示词已经改好，重跑时才用得上：
+**Second take (14 s, 2026-12-22)**: usable, no need to split. Every action reads, the peanut beat goes from 0.4 s to about 1.5 s, the letter he reads is blue, there is one bird, and it ends on F. Four small faults, already fixed in the prompt in case of a re-roll:
+
+1. 0.7–1.4 秒，鸽子正好贴在她脸前面，她吓一跳的表情被挡住。
+   0.7–1.4 s: the pigeon lands right in front of her face and hides her startled look.
+2. 4.7–5.5 秒，她写回信时皱着眉，像在使坏，不像惊喜。
+   4.7–5.5 s: she frowns as she writes and looks scheming, not thrilled.
+3. 10.1–10.3 秒，粉色长信最下面两折断开掉了，因为他写得比 F 帧里的长。
+   10.1–10.3 s: the last two folds of the pink letter break off, because he had written more than frame F shows.
+4. 11.3–13 秒，他给花生时眼皮半垂，像在得意。
+   11.3–13 s: his eyelids are half lowered as he gives the peanut, which looks smug.
+
 
 ## 第 2 段第一条 Draft 的复盘 · Clip 2, first draft (2026-12-22)
 
