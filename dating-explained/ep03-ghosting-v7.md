@@ -759,15 +759,34 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 - 每条出来先数鸟，再看脸有没有往迪士尼或吉卜力跑。
   In every take count the birds first, then check that the faces have not drifted toward Disney or Ghibli.
 
-## 片尾和封面 · End card and cover（2026-12-22 做好，等 Jackie 选 · made, waiting for Jackie's choice）
+## 片尾和封面 · End card and cover (2026-12-22)
 
 四段视频和粗剪 Jackie 已定，正在放大。
 The four clips and the rough cut are approved; Jackie is upscaling them.
 
-- 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting."
-- 封面三选一 · Three covers, in `ep03/post/cover_options/`, same layout as EP01 and EP02:
-  - A：G 帧，鸽子顶着雪伸着腿，"still waiting on that reply"（我推荐 · my pick）
-  - B：同一张图 · the same picture，"delivered, never answered"
-  - C：D 帧，她喝着咖啡，大信飞来 · frame D，"still waiting on that reply"
-- 排版数值存在 · Layout values: `ep03/post/cover_params.json`, `ep03/post/endcard_params.json`
-- YouTube 标题 · YouTube title: `What Ghosting Looks Like | Dating, Explained Ep. 3`
+- 封面 · Cover: Jackie 选了 C · chose C. `ep03/post/EP03_cover.png`, frame D (she sips her coffee, the giant letter flies in), "still waiting on that reply". A 和 B 留在 · A and B are kept in `ep03/post/cover_options/`.
+- 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting." 0.3 秒淡入，停 0.7 秒，和前两集一样 · fades in over 0.3 s, holds 0.7 s, as before.
+- 排版数值 · Layout values: `ep03/post/cover_params.json`, `ep03/post/endcard_params.json`
+
+## 发布 · Publishing（草稿，等 Jackie 定 · draft, waiting for Jackie）
+
+One shared Metricool post for all three platforms, same as EP1 and EP2. The YouTube title goes in its own field.
+
+**YouTube 标题 · YouTube title**
+```
+What Ghosting Looks Like | Dating, Explained Ep. 3
+```
+
+**文案 · Caption**
+```
+this is what ghosting feels like. everything was fine, and then one day nobody wrote back.
+
+Dating, Explained is an animated series that puts a name to the patterns of modern dating, from the team behind Bondary.
+```
+
+**标签 · Hashtags**
+```
+#ghosting #datinglife #datinginyour30s #datingstories #animatedseries
+```
+
+核实情况 · Verification: #ghosting and #animatedseries not checked. The other three were checked for earlier episodes.
