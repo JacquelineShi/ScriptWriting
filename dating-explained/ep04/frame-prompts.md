@@ -163,3 +163,7 @@ Change only these two things:
 
 The mother has exactly two hands: one on his hair, one holding the nugget. The man has exactly two hands, both on the bib. Nothing else is added, moved or redrawn. No text.
 ```
+
+---
+
+2026-12-22：B 第三张存为 `frame-B-final.webp`，妈妈的左手举着咬过的鸡块，两张图都定稿。视频提示词在 `video-prompt.md`。
