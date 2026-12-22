@@ -3,8 +3,8 @@
 无对白。他的信越写越大，她看信的时间越来越短。第一封，她从头读到尾，双手捧脸，马上写回信。第二封长得拖到楼下，她打了个哈欠，按红色按钮丢掉。第三封比鸽子大两倍，她远远看见它飞过来，懒洋洋地喝着咖啡，看都不看，用手肘按下了按钮。替他送信的胖信鸽每次都伸出一条腿等回信，最后和那封没拆的信一起掉进城市地下，落在一座情书堆成的山顶上，拍拍灰，叹口气，又伸出了腿。
 No dialogue. His letters keep getting bigger and the time she gives them keeps getting shorter. The first: she reads it to the last line, both hands on her cheeks, and writes back at once. The second is so long it trails down the building; she yawns and drops it down the hatch with a red button. The third is twice the pigeon's size; she sees it coming from far off, lazily sipping her coffee, and without a look presses the button with her elbow. The plump carrier pigeon that delivers them sticks out one leg for the reply every time, and in the end falls with the unopened letter down under the city, lands on a mountain of love letters, dusts itself off, sighs, and sticks its leg out again.
 
-状态 · Status (2026-12-22): Version 6，四段，约 36 秒，还没出帧。剧本里等你点头的几处都已确认。画风待定（见"画风"）。前五版在 `ep03-ghosting-v1.md`（27 秒一镜到底）、`ep03-ghosting-v2.md`（四段，37 秒）、`ep03-ghosting-v3.md`（四段，34 秒）、`ep03-ghosting-v4.md`（四段，34 秒）和 `ep03-ghosting-v5.md`（四段，37 秒）。
-Version 6, four clips, about 36 s, no frames generated yet. Every point of the script that was waiting for a yes or no is confirmed. Art style still open (see Art style). Earlier versions: `ep03-ghosting-v1.md` (one 27 s take), `ep03-ghosting-v2.md` (four clips, 37 s), `ep03-ghosting-v3.md` (four clips, 34 s), `ep03-ghosting-v4.md` (four clips, 34 s) and `ep03-ghosting-v5.md` (four clips, 37 s).
+状态 · Status (2026-12-22): Version 6，四段，约 39 秒，还没出帧。剧本里等你点头的几处都已确认。画风待定（见"画风"）。前五版在 `ep03-ghosting-v1.md`（27 秒一镜到底）、`ep03-ghosting-v2.md`（四段，37 秒）、`ep03-ghosting-v3.md`（四段，34 秒）、`ep03-ghosting-v4.md`（四段，34 秒）和 `ep03-ghosting-v5.md`（四段，37 秒）。
+Version 6, four clips, about 39 s, no frames generated yet. Every point of the script that was waiting for a yes or no is confirmed. Art style still open (see Art style). Earlier versions: `ep03-ghosting-v1.md` (one 27 s take), `ep03-ghosting-v2.md` (four clips, 37 s), `ep03-ghosting-v3.md` (four clips, 34 s), `ep03-ghosting-v4.md` (four clips, 34 s) and `ep03-ghosting-v5.md` (four clips, 37 s).
 
 ## 已经定的 · Decided
 
@@ -39,8 +39,8 @@ Jackie, 2026-12-22:
   The splat on the glass stays. The second letter that trails down the building stays.
 - 第一封：她要先看信，看完再写回信，鸽子再送回去。不能连看都没看就回。
   The first letter: she reads it first, then writes her reply, then the pigeon carries it back. She cannot answer a letter she has not read.
-- 他收到回信的第一时间就亲信，这才表现出他的急迫。
-  He kisses her reply the instant he gets it; that is what shows how eager he is.
+- 他收到回信的第一时间就亲信，这才表现出他的急迫。亲完再拆开读，读完再写回信。就算是夸张的讽刺喜剧，也不能没有逻辑。
+  He kisses her reply the instant he gets it; that is what shows how eager he is. After the kiss he opens and reads it, and only then writes back. Even an exaggerated satire cannot do without logic.
 - 花生藏在帽子里：鸽子接住花生塞进帽子，后来被倒过来一晃，帽子掉了，花生滚出来。
   The peanut lives under the cap: the pigeon stows it there, and when it is tipped over and shaken the cap falls off and the peanut rolls out.
 - 撞玻璃从背后拍，看到的是一张贴在玻璃上的白色圆饼，脸上的反应给玻璃后面的她。
@@ -56,10 +56,26 @@ Jackie, 2026-12-22:
 
 | | V5 | V6 |
 |---|---|---|
-| 他收到回信 | 抽出信一口气读完，再亲 | 一把抓过来，第一时间狠狠亲一口，连拆都没拆 |
-| 第 1 段 | 10 秒 | 9 秒 |
-| 总长 | 37 秒 | 36 秒 |
+| 他收到回信 | 抽出信一口气读完，再亲 | 第一时间狠狠亲一口，然后拆开一口气读完，塞进领口，赏鸽子一颗花生，马上趴下写回信，粉色信纸一折一折垂出窗外 |
+| 第 1 段怎么结束 | 他张开双臂，狂喜 | 他在奋笔疾书 |
+| 那封大信 | 他直接搬出来 | 先看到他写，笔在一张大得垂出窗外的信纸上飞，再折成大信封 |
+| 第 1 段 | 10 秒 | 11 秒 |
+| 第 3 段 | 8 秒 | 9 秒 |
+| 总长 | 37 秒 | 39 秒 |
 | 等你点头的六处 | 列在文件里 | 全部确认，并进了"已经定的" |
+
+**每个人做每件事之前，原因都在画面里 · Every action has its cause on screen**
+
+| | 先 | 后 |
+|---|---|---|
+| 她，第一封 | 拆开，读到底 | 写回信，挂到鸽子腿上 |
+| 他，回信 | 亲，拆开，读完 | 写下一封，越写越长 |
+| 她，第二封 | 打开，太长，没读完，哈欠 | 按按钮丢掉 |
+| 他，没有回信 | 搜遍鸽子，只摇出自己给的花生 | 写一封更大的 |
+| 她，第三封 | 远远看见又是他，又这么大 | 看都不看，手肘按按钮 |
+
+2026-12-22：这一版按 Jackie 的话直接在 V6 上改，没有另存 V7。改之前的 V6 在 git 的上一次提交里。
+Edited in place on 2026-12-22 at Jackie's word, with no V7. The V6 from before this edit is in the previous git commit.
 
 剧本里没有待定的了。还没定的只有画风。
 Nothing in the script is open any more. Only the art style is.
@@ -72,10 +88,10 @@ Nothing in the script is open any more. Only the art style is.
 
 | 段 | 秒 | 发生什么 | 她对这封信 |
 |---|---|---|---|
-| 1 回信 | 0-9 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口，连拆都没拆，塞进毛衣领口，扔给鸽子一颗花生。鸽子接住，藏进帽子里。 | 从头读到尾，马上写回信 |
-| 2 哈欠 | 9-17 | 鸽子又伸着腿等。她礼貌地笑一下，打开第二封，信纸一折一折掉下去，一直拖到楼下。她的眼睛跟着往下看，往下看，笑容也跟着掉下去，打了一个全身的大哈欠。她对鸽子笑笑，拍拍帽子，按下红色按钮，长长的信像面条一样被吸进活板门。关窗。全片急停。鸽子举着腿，影子一遍一遍扫过墙面，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 没看完，打哈欠，丢掉 |
-| 3 花生 | 17-25 | 他张开双臂等着。两条腿，没有；两边翅膀，没有。笑容一点一点僵住。他把鸽子倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉了，滚出一颗花生。他下巴掉下来。鸽子戴好帽子，摊开翅膀。他像湿毛巾一样瘫在窗台上。停一拍。他猛地弹起来，以为是信不够大，搬出一封比鸽子大两倍的。鸽子慢慢抬头看它，像超载的货机一样飞出画面。 | （她不在这一段） |
-| 4 情书山 | 25-36 | 她懒洋洋地趴在窗口喝咖啡，远远看见鸽子吊着一封巨大的信，吃力地朝她飞过来。眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻了个白眼，把脸转开，接着喝。鸽子咚地砸在窗台上，被大信整个盖住，只有一条腿朝着我们伸出来晃。她看都不看，手肘稳稳地压在红色按钮上。没拆的信和鸽子一起掉下去，她头也不回地关上窗。红色滑梯，情书山。鸽子落在山顶，拍拍灰，叹口气，伸出了腿。镜头拉远。 | 看见它飞来就够了，看都不看，丢掉 |
+| 1 回信 | 0-11 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口。然后他拆开，一口气读完，眼睛越读越亮。他把信塞进毛衣领口，扔给鸽子一颗花生，鸽子接住，藏进帽子里。他抓起笔马上写回信，越写越快，粉色信纸一折一折垂出窗外。 | 从头读到尾，马上写回信 |
+| 2 哈欠 | 11-19 | 鸽子又伸着腿等。她礼貌地笑一下，打开第二封，信纸一折一折掉下去，一直拖到楼下。她的眼睛跟着往下看，往下看，笑容也跟着掉下去，打了一个全身的大哈欠。她对鸽子笑笑，拍拍帽子，按下红色按钮，长长的信像面条一样被吸进活板门。关窗。全片急停。鸽子举着腿，影子一遍一遍扫过墙面，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 没看完，打哈欠，丢掉 |
+| 3 花生 | 19-28 | 他张开双臂等着。两条腿，没有；两边翅膀，没有。笑容一点一点僵住。他把鸽子倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉了，滚出一颗花生。他下巴掉下来。鸽子戴好帽子，摊开翅膀。他像湿毛巾一样瘫在窗台上。停一拍。他猛地弹起来，以为是信不够大，又趴下去写，笔在一张大得垂出窗外的信纸上飞，折成一封比鸽子大两倍的信，拍上一颗红心。鸽子慢慢抬头看它，像超载的货机一样飞出画面。 | （她不在这一段） |
+| 4 情书山 | 28-39 | 她懒洋洋地趴在窗口喝咖啡，远远看见鸽子吊着一封巨大的信，吃力地朝她飞过来。眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻了个白眼，把脸转开，接着喝。鸽子咚地砸在窗台上，被大信整个盖住，只有一条腿朝着我们伸出来晃。她看都不看，手肘稳稳地压在红色按钮上。没拆的信和鸽子一起掉下去，她头也不回地关上窗。红色滑梯，情书山。鸽子落在山顶，拍拍灰，叹口气，伸出了腿。镜头拉远。 | 看见它飞来就够了，看都不看，丢掉 |
 
 **伸腿一共五次 · The leg, five times**：等回信；又等回信；等到下雪；压在信底下；对着空气。
 Waiting for a reply; waiting again; waiting in the snow; from under the letter; to nobody.
@@ -130,13 +146,13 @@ Make A first and alone. Once A fixes the style and the three characters, the oth
 | 帧 | 用在 | 来源 |
 |---|---|---|
 | A 两扇窗 | 第 1 段首帧 | 文生图，挂 EP1 起始帧只用来认她 |
-| B 他的窗 | 第 1 段尾帧，第 3 段首帧 | 图生图，自 A |
+| B 他的窗 | 第 3 段首帧 | 图生图，自 A |
 | C 她的窗 | 第 2 段首帧 | 图生图，自 A |
 | D 她看着大信飞来 | 第 4 段首帧 | 图生图，自 C |
 | E 情书山 | 第 4 段尾帧 | 图生图，自 A |
 
-第 2、3 段没有写尾帧。如果 TapNow 一定要尾帧，第 2 段加一张"关着的窗外，鸽子伸着腿，帽子上一小堆雪"的特写（正好也是封面），第 3 段加一张"他探出身，双拳紧握，鸽子不在画面里"。
-Clips 2 and 3 have no end frame. If TapNow insists on one, add a close-up of the pigeon outside the closed window, leg out, snow on its cap (also the cover image) for clip 2, and him leaning out, fists clenched, no pigeon in frame, for clip 3.
+第 1、2、3 段没有写尾帧。如果 TapNow 一定要尾帧：第 1 段加一张"他趴在窗台上飞快地写，粉色信纸一折一折垂出窗外，鸽子站在旁边，领口塞着蓝色信封"（用 B 图生图）；第 2 段加一张"关着的窗外，鸽子伸着腿，帽子上一小堆雪"的特写（正好也是封面）；第 3 段加一张"他探出身，双拳紧握，鸽子不在画面里"。
+Clips 1, 2 and 3 have no end frame. If TapNow insists on one: for clip 1, him bent over the sill writing fast, pink paper hanging out of the window fold after fold, the pigeon beside him, the blue envelope in the neck of his sweater (image-to-image from B); for clip 2, a close-up of the pigeon outside the closed window, leg out, snow on its cap (also the cover image); for clip 3, him leaning out, fists clenched, no pigeon in frame.
 
 ### A · 两扇窗 · Two windows
 
@@ -271,15 +287,15 @@ TapNow: Kling 4.5 Preview, Frames mode, 9:16 (the default is 16:9, change it), 4
 中文内容看上面的四段表，下面是贴进 TapNow 的英文。
 The Chinese reading version is the four-clip table above; these are the English prompts to paste.
 
-### 第 1 段 · 回信 · Clip 1 · The reply（9 s，A → B）
+### 第 1 段 · 回信 · Clip 1 · The reply（11 s，A）
 
 ```
-EP03 Ghosting · Clip 1 · The reply · 0:00–0:09
+EP03 Ghosting · Clip 1 · The reply · 0:00–0:11
 
-Length: 9 s
+Length: 11 s
 Format: vertical 9:16
 Start frame: [A, two windows]
-End frame: [B, his window]
+End frame: none
 
 Prompt:
 2D animation in exactly the illustration style of the start frame: the same linework, shapes and colours from the first frame to the last, bright clear daylight, never night. Style, faces and clothes follow the start frame. Not Ghibli, not shoujo anime, not Disney, not 3D. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts. One continuous shot, no cuts. No dialogue, no text anywhere, no morphing.
@@ -296,15 +312,17 @@ The letters: his love letters are pink envelopes with a red heart seal, her repl
 
 0:04.5–0:06.5 She snatches up a pen and writes her reply at top speed, the pen a blur, the tip of her tongue at the corner of her mouth. The pigeon keeps its leg held out, waiting, its head following the pen left and right. She pops the reply into a pale blue envelope and hooks it onto the pigeon's leg.
 
-0:06.5–0:09 The camera whips left with the pigeon to a medium shot of his window. He is hanging halfway out, both hands already reaching. The instant the pigeon arrives he snatches the blue envelope and, before anything else, plants one enormous kiss on it, eyes squeezed shut; he has not even opened it. He tucks it into the neck of his sweater. He tosses the pigeon a peanut; it catches the peanut and stows it under its cap. He throws his arms wide, grinning, and the shot settles on the end frame.
+0:06.5–0:08.5 The camera whips left with the pigeon to a medium shot of his window in the cream building. He is hanging halfway out, both hands already reaching. The instant the pigeon arrives he snatches the blue envelope and plants one enormous kiss on it, eyes squeezed shut, before he has even opened it. Then he tears it open and reads it in one gulp, his eyes popping wider with joy at every line.
 
-Sound: no music, sound effects only: a fast whoosh, a flat rubbery splat on glass, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh, a loud kiss.
+0:08.5–0:11 He tucks it, envelope and all, into the neck of his sweater and flips the pigeon a peanut; it catches the peanut and stows it under its cap. Then he grabs a pen and starts writing his answer at once, faster and faster, the pink paper spilling over the sill fold after fold. The pigeon watches the paper pile up. Hold on him writing.
+
+Sound: no music, sound effects only: a fast whoosh, a flat rubbery splat on glass, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh, a loud kiss, paper tearing, furious pen scratching.
 ```
 
 ### 第 2 段 · 哈欠 · Clip 2 · The yawn（8 s，C）
 
 ```
-EP03 Ghosting · Clip 2 · The yawn · 0:09–0:17
+EP03 Ghosting · Clip 2 · The yawn · 0:11–0:19
 
 Length: 8 s
 Format: vertical 9:16
@@ -326,12 +344,12 @@ The red button and the hatch are on the stone ledge outside her window.
 Sound: no music, sound effects only: paper unfolding faster and faster, one long theatrical yawn, a button click, a slurp, the hatch clunking, the window thudding shut. Then silence and a light wind.
 ```
 
-### 第 3 段 · 花生 · Clip 3 · The peanut（8 s，B）
+### 第 3 段 · 花生 · Clip 3 · The peanut（9 s，B）
 
 ```
-EP03 Ghosting · Clip 3 · The peanut · 0:17–0:25
+EP03 Ghosting · Clip 3 · The peanut · 0:19–0:28
 
-Length: 8 s
+Length: 9 s
 Format: vertical 9:16
 Start frame: [B, his window]
 End frame: none
@@ -347,15 +365,15 @@ The pigeon: one plump white carrier pigeon, round as a dumpling, simply drawn, o
 
 0:04–0:06 He sets it upright. It puts its cap back on and spreads both stubby wings in a shrug. His whole body goes limp and he folds over the sill like a wet towel, arms dangling. One beat of dead stillness.
 
-0:06–0:08 He springs back up, eyes blazing with a new idea, heaves a pink heart-sealed envelope twice the pigeon's size onto the sill and hooks it to its leg. The pigeon looks slowly up at it, then heaves into the air like an overloaded cargo plane, cheeks puffed, and labours out of the right edge of the frame. He leans after it, both fists clenched, glowing with hope.
+0:06–0:09 He springs back up, eyes blazing with a new idea. He writes again, the pen flying across a pink sheet so big it hangs out of the window, folds it into an envelope twice the pigeon's size, slaps a red heart on it and hooks it to the pigeon's leg. The pigeon looks slowly up at it, then heaves into the air like an overloaded cargo plane, cheeks puffed, and labours out of the right edge of the frame. He leans after it, both fists clenched, glowing with hope.
 
-Sound: no music, sound effects only: small rustles, one shake, the peanut bouncing, tok, tok; a wet flop as he folds; a heavy thump of paper; slow, straining wing beats.
+Sound: no music, sound effects only: small rustles, one shake, the peanut bouncing, tok, tok; a wet flop as he folds; furious pen scratching; a heavy thump of paper; slow, straining wing beats.
 ```
 
 ### 第 4 段 · 情书山 · Clip 4 · The mountain（11 s，D → E）
 
 ```
-EP03 Ghosting · Clip 4 · The mountain · 0:25–0:36
+EP03 Ghosting · Clip 4 · The mountain · 0:28–0:39
 
 Length: 11 s
 Format: vertical 9:16
@@ -388,7 +406,7 @@ Three hard cuts, each at a change of place, each after the beat has finished.
 
 | 切 | 从 | 到 |
 |---|---|---|
-| 1 到 2 | 他张开双臂，狂喜 | 她礼貌地看着下一封，鸽子又伸着腿 |
+| 1 到 2 | 他在奋笔疾书，信纸垂出窗外 | 她礼貌地看着这封厚厚的信，鸽子又伸着腿 |
 | 2 到 3 | 鸽子顶着雪，一动不动，安静 | 他张开双臂，还在笑 |
 | 3 到 4 | 大信摇摇晃晃飞出画面右边 | 她在窗口喝咖啡，远处大信正摇摇晃晃飞过来 |
 
@@ -397,8 +415,8 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 
 ## 风险 · Risk
 
-- 第 1 段最难：撞玻璃、读信、写信、甩到他的窗口。不行就在甩镜头那里切成两段。她的部分用 A 做首帧；他的部分要多出一张首帧（他探在窗外，鸽子带着蓝色信封刚到），B 做尾帧。
-  Clip 1 is the hardest: the splat, the reading, the writing, the whip to his window. If it fails, cut it in two at the whip. Her half starts from A; his half needs one more start frame (him leaning out as the pigeon arrives with the blue envelope) and ends on B.
+- 第 1 段最难，动作也最多：撞玻璃，她读信写信，甩到他的窗口，他亲信、读信、写信。不行就在甩镜头那里切成两段。她的部分用 A 做首帧；他的部分要多出一张首帧（他探在窗外，鸽子带着蓝色信封刚到）。
+  Clip 1 is the hardest and the fullest: the splat, her reading and writing, the whip to his window, his kiss, his reading, his writing. If it fails, cut it in two at the whip. Her half starts from A; his half needs one more start frame (him leaning out as the pigeon arrives with the blue envelope).
 - 第 4 段最要紧的是两件事。一，大信落地以后她的眼睛不能再看它；模型如果让她低头看信或者伸手去拿，这条不能用。二，手肘按按钮要像故意的、懒洋洋的，不能像不小心碰到；如果看起来像碰到，把第 4 段加到 12 秒，让这一下慢下来。
   Two things matter most in clip 4. First, once the giant letter has landed her eyes must never go to it; if the model has her look down at it or reach for it, the take is unusable. Second, the elbow on the button has to read as deliberate and lazy, not as an accident; if it looks like a bump, take clip 4 to 12 s so that the press can slow down.
 - 第 2 段的长信容易变形。不行就改成"信纸往下掉三折"，不拖到楼下。
