@@ -91,4 +91,5 @@ Sound: Light jazz and restaurant murmur. Every CLICK is a loud mechanical ratche
 
 第一条（45 秒，480p）Jackie 定稿，不重抽。39 拍基本都演出来了。已知小问题：人形洞只有头那么大；36 秒脐带从妈妈脖子前横过。
 下一步：TapNow 用 Topaz 放大（两个码率选项都选 Adaptive）。拼接用 `post/assemble.py`：最后一帧多停 0.8 秒，再接片尾卡（0.3 秒淡入，停 0.5 秒），全长 46.6 秒，已用 480p 那条试过。
-片尾卡：`post/EP04_endcard.png`，"Single. / Some strings / still attached."，等 Jackie 确认文字。
+片尾卡：`post/EP04_endcard.png`，"Single. / Some strings / still attached."，Jackie 已定。
+封面草稿：`post/cover_options/`，A 飞行 "great first date, mom has notes"，B 接吻 "table for two, plus his mother"，C 人形洞 "he had to be home for dinner"。用 480p 截的，选定后用放大的视频重做。
