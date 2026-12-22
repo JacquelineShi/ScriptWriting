@@ -93,3 +93,6 @@ Sound: Light jazz and restaurant murmur. Every CLICK is a loud mechanical ratche
 下一步：TapNow 用 Topaz 放大（两个码率选项都选 Adaptive）。拼接用 `post/assemble.py`：最后一帧多停 0.8 秒，再接片尾卡（0.3 秒淡入，停 0.5 秒），全长 46.6 秒，已用 480p 那条试过。
 片尾卡：`post/EP04_endcard.png`，"Single. / Some strings / still attached."，Jackie 已定。
 封面草稿：`post/cover_options/`，A 飞行 "great first date, mom has notes"，B 接吻 "table for two, plus his mother"，C 人形洞 "he had to be home for dinner"。用 480p 截的，选定后用放大的视频重做。
+
+放大版（1086x1918）已接成片：46.6 秒，1080x1920，24 帧；片尾卡淡入 0.3 秒，停 0.5 秒。
+A、B、C 三张封面 Jackie 不满意（B 稍好）。新的三张从高清版截：D 喝牛奶（20.9 秒）"he brought his own dinner"，E 接吻时他睁大眼睛（25.3 秒）"mom is definitely watching"，F 望远镜（34.9 秒）"great first date, mom has notes"。等她选。
