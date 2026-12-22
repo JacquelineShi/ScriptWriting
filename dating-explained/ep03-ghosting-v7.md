@@ -127,8 +127,8 @@ Waiting for a reply; waiting again; waiting in the snow; from under the letter; 
   As in the reference image: a plump round white pigeon, white wings, orange beak and legs, a blue postman's cap. It uses its wings like arms.
 - **信 · Letters**：情书是粉色加红心封口（他寄的），回信是浅蓝色（她回的，只有一封）。信纸上只有波浪线。
   Love letters are pink with a red heart seal (his); the reply is pale blue (hers, only one). Letter paper shows wavy lines only.
-- **红色按钮和活板门 · The red button and the hatch**：都在她窗外的石窗台上，样子和 A 帧一样：活板门是一块细线勾出的小长方形，红色按钮在窗台右端。活板门会把上面的东西吸进去，再大也吸得进，都走红色滑梯。围巾、红心、按钮、滑梯是同一种红。
-  Both are on the stone ledge outside her window, as in frame A: the hatch is a small rectangle outlined in thin lines and the red button sits at the right end of the ledge. The hatch sucks in whatever is over it, however big, and it all goes down the red slide. Scarf, heart, button and slide share one red.
+- **红色按钮和活板门 · The red button and the hatch**：都在她窗外的石窗台上，样子和 A 帧一样：活板门是一块细线勾出的小长方形，红色按钮在窗台右端。活板门会把上面的东西吸进去，再大也吸得进，都走红色管道。围巾、红心、按钮、滑梯是同一种红。
+  Both are on the stone ledge outside her window, as in frame A: the hatch is a small rectangle outlined in thin lines and the red button sits at the right end of the ledge. The hatch sucks in whatever is over it, however big, and it all goes down a red tube. Scarf, heart, button and slide share one red.
 - **距离 · Distance**：两栋楼隔着一条纽约的街，带一点纵深。画面里左边的楼和右边的楼各占约四分之一，中间将近一半是天。鸽子平时一两秒就飞到；大信那一趟慢，是因为重。
   The two buildings stand across a New York street, with a little depth. Each building takes about a quarter of the frame and almost half is sky. A normal trip takes the pigeon a second or two; the trip with the giant letter is slow because of the weight.
 - **亮度 · Light**：全程明亮的白天，地下也是亮的。
