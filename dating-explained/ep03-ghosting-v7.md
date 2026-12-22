@@ -669,6 +669,32 @@ After two drafts, every action in the prompts not yet generated was walked throu
 | 4 | 鸽子坐着就伸腿 | 先站起来，再伸腿 |
 | 4 | "镜头升过管口、地铁回到街面"会把鸽子甩出画面，和尾帧矛盾 | 镜头一直往后拉，鸽子留在画面里越来越小 |
 
+## 第 3 段第一条的复盘 · Clip 3, first take (13 s, 2026-12-22)
+
+能用，等 Jackie 定。
+Usable; waiting for Jackie's word.
+
+| 动作 | 片中时间 |
+|---|---|
+| 张开双臂，查两条腿、两边翅膀 | 0.0–2.6 |
+| 倒过来晃，帽子掉，花生掉 | 2.7–3.6 |
+| 盯着花生，下巴掉下来 | 3.8–4.7 |
+| 放回鸽子，他瘫倒，鸽子戴帽子、摊翅膀 | 4.8–6.3 |
+| 弹起来，搬出大信，立好 | 6.4–7.5 |
+| 把红线系到鸽子腿上 | 7.6–8.1 |
+| 鸽子抬头看大信，停住 | 8.2–10.4 |
+| 鼓腮，转身，起飞，大信被拽走，飞出画面 | 10.5–12.7 |
+| 他握拳目送，窗台上只剩花生 | 12.4–13.0 |
+
+三处要知道 · Three things to know:
+
+1. 鸽子抬头那一拍约 2.2 秒，比写的长，抬头幅度又不大，略拖。合并时把 8.2–10.4 秒加快到约 1.4 秒就行，不用重跑。
+   The pigeon's look up lasts about 2.2 s, longer than written, and the tilt is small, so it drags a little. Speed up 8.2–10.4 to about 1.4 s when joining; no re-roll.
+2. 逐帧看，花生是从嘴边掉出来的，不是从头顶。正常速度下只看到帽子和花生先后掉下来。
+   Frame by frame the peanut leaves from the beak, not the top of the head. At normal speed one only sees the cap and then the peanut fall.
+3. 大信的长边约是鸽子身长的 3.3 倍，D 帧里约 2 倍。切到第 4 段时信会显得小一些；景别同时从中景变成中广景，不容易注意到。
+   The letter's long side is about 3.3 times the pigeon's length here and about twice in frame D. It looks smaller after the cut to clip 4; the shot also widens there, which hides most of it.
+
 ## 转场总表 · Cut by cut
 
 都是硬切，段内没有淡入淡出。每一处的出点和入点都写进了对应那段的 Transition out 和 Transition in。
