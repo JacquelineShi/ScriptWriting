@@ -6,6 +6,8 @@
 
 2026-12-22：Seedream 出的第一张 A 没有用。人脸接近参考图，但背景画细了（光束、渐变、地砖、云），构图也不对（窗在桌子后面，他身后没有空地，右下角多一把椅子）。下面是改过的 A：加回一段平涂的文字，构图写死。B 也加了同一段。
 
+2026-12-22：改过的提示词在 Seedream 里守住了平涂。提示词里原来写了"底部一条钴蓝色地板"，模型把它画成了地板下面单独一块蓝，已从提示词里删掉；图里那块蓝直接补成了米色地板，没有重新生成，存为 `ep04/frame-A.png`，等 Jackie 确认。桌上没有刀叉，视频提示词要写明叉子从哪里来。
+
 出图顺序：先出 A。A 满意了，再挂着 A 出 B。两张用同一个模型。
 
 ---
@@ -23,7 +25,7 @@ Vertical 9:16, one single still image.
 
 Draw it as flat as image 1, like a cut-paper poster for adults. Every surface is one solid flat colour with at most one hard-edged shadow shape. The background is as simple as the wall and sky in image 1: large empty areas of flat colour. No light beams, no glow, no soft gradients, no shiny highlights, no floor tiles, no wall mouldings, no clouds. Not Disney, not Pixar, not a storybook. Both are adults in their early thirties with small, narrow, half-closed eyes and tiny dark irises: no big round eyes, no long eyelashes, no blush, no round cheeks.
 
-A restaurant, seen straight from the side like a flat stage set. Three flat areas only: a plain cream wall, a plain cobalt blue floor strip along the bottom, and on the right a tall floor-to-ceiling window that takes up the right quarter of the picture. The window is one large clean pane of glass running from the floor to the top of the picture, at the same slight angle as the windows in image 1. Through it: flat sky blue and a few pale blue building silhouettes, low down.
+A restaurant, seen straight from the side like a flat stage set. Three flat areas only: a plain cream wall, a plain cream floor that fills the picture down to its bottom edge, and on the right a tall floor-to-ceiling window that takes up the right quarter of the picture. The window is one large clean pane of glass running from the floor to the top of the picture, at the same slight angle as the windows in image 1. Through it: flat sky blue and a few pale blue building silhouettes, low down.
 
 The table and the two people stand in the left three quarters of the picture. From left to right: the woman, a small round table, the man, a stretch of empty floor, the window.
 
