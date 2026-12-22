@@ -4,6 +4,8 @@
 
 一镜到底，片子里没有切点，唯一的接点是最后一帧接词典卡：画面停稳一秒，然后淡入。
 
+2026-12-22：Seedream 出的第一张 A 没有用。人脸接近参考图，但背景画细了（光束、渐变、地砖、云），构图也不对（窗在桌子后面，他身后没有空地，右下角多一把椅子）。下面是改过的 A：加回一段平涂的文字，构图写死。B 也加了同一段。
+
 出图顺序：先出 A。A 满意了，再挂着 A 出 B。两张用同一个模型。
 
 ---
@@ -15,19 +17,23 @@
 挂图：Image 1 = `dating-explained/ep03/style-ref.webp`
 
 ```
-[Image 1: style-ref] Controls: the art style, the colour palette, the paper grain, and both people's faces, hair and build. Keep exactly: her long black hair with blunt bangs, black turtleneck, red scarf and gold hoop earring; his dark tousled hair, thick eyebrows, face shape, half-lidded eyes and charming closed-mouth smile. Do not take from image 1: the buildings, the window ledges, the plant, the bird, the letter, the red button, his sweater.
+[Image 1: style-ref] Controls: the art style, the colour palette, and both people's faces, hair and build. Keep exactly: her long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring and narrow half-closed eyes; his dark tousled hair, thick straight eyebrows, long angular face, half-closed eyes and closed-mouth smile. Do not take from image 1: the buildings, the window ledges, the plant, the bird, the letter, the red button, his sweater.
 
 Vertical 9:16, one single still image.
 
-A new place: a bright, elegant restaurant on an upper floor, on a sunny day. Seen from the side at eye level, a medium-wide shot that shows both people seated, the whole table, the chairs and the floor. The back wall is plain warm cream with one simple pendant lamp above the table. The right quarter of the picture is a tall floor-to-ceiling window, one single large pane from floor to ceiling, drawn at the same slight angle as the windows in image 1 so that we can see its glass surface. The glass is whole and clean. Through it: clear sky blue and a flat, pale blue New York skyline far below.
+Draw it as flat as image 1, like a cut-paper poster for adults. Every surface is one solid flat colour with at most one hard-edged shadow shape. The background is as simple as the wall and sky in image 1: large empty areas of flat colour. No light beams, no glow, no soft gradients, no shiny highlights, no floor tiles, no wall mouldings, no clouds. Not Disney, not Pixar, not a storybook. Both are adults in their early thirties with small, narrow, half-closed eyes and tiny dark irises: no big round eyes, no long eyelashes, no blush, no round cheeks.
 
-The woman sits on the left, facing right, towards the man and the window behind him. Her chin rests on one hand, elbow on the table. Her other hand lies relaxed on the tablecloth, near the middle of the table. She looks at him with warm interest and a small smile.
+A restaurant, seen straight from the side like a flat stage set. Three flat areas only: a plain cream wall, a plain cobalt blue floor strip along the bottom, and on the right a tall floor-to-ceiling window that takes up the right quarter of the picture. The window is one large clean pane of glass running from the floor to the top of the picture, at the same slight angle as the windows in image 1. Through it: flat sky blue and a few pale blue building silhouettes, low down.
 
-The man sits on the right, facing left, towards her, his back to the window. He wears a well-cut dark navy suit, a white shirt and a dark red tie, the jacket buttoned. He sits upright, both hands resting on the edge of the table on his own side. He looks into her eyes with the charming smile from image 1.
+The table and the two people stand in the left three quarters of the picture. From left to right: the woman, a small round table, the man, a stretch of empty floor, the window.
 
-On the small round table with a cream tablecloth: a thick grilled steak on a white plate in front of him, with a fork and a knife beside it; a white plate with a few green salad leaves in front of her; two glasses of red wine, one near each of them. A smart brown leather briefcase, closed, stands upright on the floor beside his chair, clearly visible. The floor between his chair and the window is empty.
+The woman sits on the left, facing right. Her chin rests on one hand, elbow on the table. Her other hand lies on the tablecloth near the middle of the table. She looks at him with a small, knowing smile. Her scarf hangs down, still.
 
-Only these two people. No waiter, no other guests, no bird, no phone. No text, captions, borders or readable signs.
+The man sits facing left, towards her, his back to the window. Dark navy suit, white shirt, dark red tie. Both hands rest on the edge of the table on his own side. He looks at her with the smile from image 1.
+
+On the table, simple shapes only: one white plate with a steak in front of him, one empty white plate in front of her, two glasses of red wine. A brown leather briefcase, closed, stands on the floor beside his chair.
+
+Only these two people, only two chairs, nothing in the foreground. No lamp, no bird, no phone. No text, captions, borders or signs.
 ```
 
 出来先看四处：
@@ -35,7 +41,7 @@ Only these two people. No waiter, no other guests, no bird, no phone. No text, c
 1. 落地窗要看得见玻璃面。后面的人形洞就开在这块玻璃上，窗如果画成一条侧边线，洞就看不见了。
 2. 公文包完整露出来，而且是关着的。
 3. 她有一只手空着放在桌上，他的手还在自己那边。
-4. 他身后和椅子下面没有多余的线。
+4. 他椅子和窗户之间有一段空地，后面他要连人带椅滑过去。
 
 ---
 
@@ -51,7 +57,9 @@ Only these two people. No waiter, no other guests, no bird, no phone. No text, c
 
 Vertical 9:16, one single still image.
 
-A new place, later the same day: a cosy, sunny living room high above the city, seen from the front at eye level. The back wall is plain warm cream. A wide mustard-yellow sofa fills the lower half of the picture.
+Draw it as flat as the two reference images, like a cut-paper poster for adults. Every surface is one solid flat colour with at most one hard-edged shadow shape, large empty areas in the background. No light beams, no glow, no soft gradients, no shiny highlights, no clouds, no patterns on the wall, floor or sofa. Not Disney, not Pixar, not a storybook. Small narrow eyes with tiny dark irises, no long eyelashes, no blush, no round cheeks.
+
+A new place, later the same day: a living room high above the city, seen from the front at eye level. The back wall is plain cream. A wide mustard-yellow sofa fills the lower half of the picture.
 
 The mother sits in the middle of the sofa: a kind woman in her sixties, silver-grey hair in a neat bun, a pale blue cardigan, a pearl necklace. She looks down at her son with a tender, completely contented smile.
 
