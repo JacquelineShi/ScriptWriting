@@ -172,11 +172,11 @@ Every clip has a start and an end frame. All of these are image-to-image prompts
 | G 雪里的鸽子 | 第 2 段尾帧，也是封面 | C（只改五处），出图后裁切 |
 | B 他的窗 | 第 3 段首帧 | A |
 | H 他目送大信 | 第 3 段尾帧 | B |
-| D 她看着大信飞来 | 第 4 段首帧 | C（她的窗，原样）和 A（天空） |
+| D 她看着大信飞来（已出，`ep03/frame-D.webp`） | 第 4 段首帧 | A |
 | E 情书山 | 第 4 段尾帧 | A（画风）和 `ep03/frame-E-layout.webp`（构图） |
 
-出图顺序：A，然后 B、C、E，然后 D、G（都挂 C）和 F、H（都挂 B）。
-Order: A, then B, C and E, then D and G (both from C) and F and H (both from B).
+出图顺序：A，然后 B、C、D、E（都挂 A），然后 G（挂 C）和 F、H（都挂 B）。
+Order: A, then B, C, D and E (all from A), then G (from C) and F and H (both from B).
 
 如果想少出几张：F 和 H 可以不出，对应那段的 End frame 留空。G 建议出，它是全片最要紧的一个画面。
 To make fewer images: F and H can be skipped, leaving that clip's end frame empty. G is worth making, since it is the most important picture in the film.
@@ -250,36 +250,31 @@ The stone ledge outside her window, the small hatch outlined on it and the red b
 The man is not in the frame. Exactly one bird. No text.
 ```
 
-### D · 她看着大信飞来 · She watches the giant letter coming（挂 C 和 A · attach C and A）
+### D · 她看着大信飞来 · She watches the giant letter coming（挂 A · attach A）
 
-她的窗要和 C 帧一模一样，所以这一张是把 C 拉远、向左补出天空，窗本身不重画。
-Her window has to be identical to frame C, so this frame zooms out from C and extends it to the left with sky; the window itself is not redrawn.
+D 帧已出（Jackie 2026-12-22，`dating-explained/ep03/frame-D.webp`），用的就是下面这版挂 A 的提示词。它的窗是 A 帧里那个斜一点的角度，C 和 G 是正面的角度；它们在不同的段里，中间隔着第 3 段，是同一扇窗的两个机位。后来写过一版"把 C 拉远"的提示词，没有用上，已删。
+Frame D is made (Jackie, 2026-12-22, `dating-explained/ep03/frame-D.webp`) with the prompt below, attached to A. Its window has the slightly angled view of frame A, while C and G are straight on; they sit in different clips with clip 3 between them, two camera positions on the same window. A later variant that zoomed out from C was not used and is removed.
+
+图里的大信比提示词写的大，宽度大约是鸽子的四倍。视频提示词按这张图改了。
+The giant letter in the image is bigger than the prompt asked, about four times the pigeon's width. The video prompts now follow the image.
 
 中文：
 ```
-挂两张参考图。图 1（C 帧）是她的窗。图 1 里的一切都原样保留，还是正面平视：没有砖缝、没有线条的纯色钴蓝墙面，顶上横着三个小格子的奶油色窗框，石窗台，细线勾出的活板门，红色按钮，屋里的台灯、书架和墙上那块方形的光，还有她的脸、头发、围巾、耳环和衣服。不要重新设计其中任何一样，不要添加细节。图 2（A 帧）提供天空、远处的天际线和鸽子飞行时的样子。
-
-从图 1 拉远，把画面向左边延伸。竖版 9:16。图 1 里整扇窗连同窗台缩小，放在画面右边约 45% 的位置。它左边的钴蓝色墙面以一条笔直的竖边结束，画面左半边是街道上空的天蓝色天空，低处是远处小小的天际线，和图 2 一样。画面里没有别的楼。
-
-只改下面三处：
-1. 她手里没有信了。她懒洋洋地趴在窗口，一只手托着腮，另一只手把咖啡杯端在嘴边，手肘搭在窗台上，紧挨着红色按钮。她眼皮半垂，百无聊赖，眼睛越过杯沿看着从左边飞过来的鸽子。
-2. 鸽子不在窗台上了。窗台是空的。
-3. 画面左边缘的天空里，同一只戴蓝帽子的白色信鸽正朝她飞来，样子按图 2 里飞行时的画法，扑着翅膀，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得比窗台还低。
-
-整个画面里只有这一只鸟。没有男人。没有文字。
+画风、颜色、人物和鸽子和参考图完全一致。构图换成下面这样。
+竖版 9:16，明亮的白天。中广景：右边钴蓝色的楼和她的窗占画面右边约四成，左边六成是街道上空的天蓝色天空，下方是远处的天际线。街对面那栋奶油色的楼不在画面里。
+窗户敞开着。同一个女人（黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环）懒洋洋地趴在窗口，一只手托着腮，另一只手把咖啡杯端在嘴边，手肘搭在窗台右端，紧挨着红色按钮。她眼皮半垂，百无聊赖，眼睛越过杯沿看着左边飞过来的鸽子。她手里没有信，没有笔。
+她的石窗台、细线勾出的小活板门和窗台右端的红色按钮，大小和位置都和参考图一模一样；窗台上是空的。
+画面左边缘的半空中，同一只白色信鸽（蓝色邮差帽）正吃力地飞过街道朝这边来，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得比窗台还低。
+只有这一只鸟，没有男人，没有文字。
 ```
 English:
 ```
-Use two reference images. Image 1 (frame C) is her window. Keep everything in it exactly as it is, in the same flat straight-on view: the plain flat cobalt blue wall with no bricks and no lines, the cream window frame with its three small panes across the top, the stone ledge, the outlined hatch, the red button, the room inside with its lamp, its shelf of books and the square of light on the wall, and the woman's face, hair, scarf, earring and clothes. Do not redesign any of it and do not add detail. Image 2 (frame A) gives the sky, the distant skyline and the look of the pigeon in flight.
-
-Zoom out from image 1 and extend the picture to the left. Vertical 9:16. The whole window from image 1, with its ledge, now sits smaller in the right-hand 45 percent of the frame. To the left of it the cobalt wall ends in a straight vertical edge, and the left half of the frame is open sky-blue sky above the street, with the small distant skyline low down, as in image 2. No other building is in the frame.
-
-Change only these three things:
-1. The woman no longer holds a letter. She lounges on the sill, chin propped on one hand, the other hand holding a coffee cup at her lips, her elbow resting on the ledge right beside the red button. Her eyelids are half lowered; bored, she watches over the rim of the cup as the pigeon comes in from the left.
-2. The pigeon is no longer on the ledge. The ledge is empty.
-3. In the sky at the left edge of the frame the same white pigeon in its blue cap flies toward her, drawn as it is in image 2, wings beating, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down below the level of the ledge.
-
-Exactly one bird. No man. No text.
+Exactly the same art style, colours, character and pigeon as the reference image. Replace the composition with the following.
+Vertical 9:16, a bright day. A medium-wide shot: the cobalt blue building on the right, with her window, takes about the right 40 percent of the frame; the left 60 percent is sky-blue sky above the street, with the distant skyline low down. The cream building across the street is not in the frame.
+The window is open. The same woman (long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring) lounges in the window, chin propped on one hand, the other holding a coffee cup at her lips, her elbow resting on the right end of the ledge, right beside the red button. Her eyelids are half lowered; bored, she watches over the rim of the cup as the pigeon comes in from the left. She holds no letter and no pen.
+Her stone ledge, the small hatch outlined on it and the red button at its right end are exactly as in the reference image, the same size and position; the ledge is empty.
+In mid-air at the left edge of the frame the same white carrier pigeon (blue postman's cap) labours across the street toward her, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down below the level of the ledge.
+Exactly one bird, no man, no text.
 ```
 
 ### E · 情书山 · The letter mountain（挂 A 定画风，挂构图参考图定构图 · attach A for style and the layout reference for composition）
@@ -493,7 +488,7 @@ The pigeon: the plump, round white carrier pigeon of the start frame, with white
 
 0:04–0:06 He sets it upright. It puts its cap back on and spreads both wings in a shrug. His whole body goes limp and he folds over the sill like a wet towel, arms dangling. One beat of dead stillness.
 
-0:06–0:07.5 He springs back up, eyes blazing with a new idea, and hauls up from behind the sill a pink heart-sealed envelope twice the pigeon's size, already written and sealed. He stands it on the sill beside the pigeon and hooks it to the pigeon's leg.
+0:06–0:07.5 He springs back up, eyes blazing with a new idea, and hauls up from behind the sill a pink heart-sealed envelope about four times as wide as the pigeon, already written and sealed. He stands it on the sill beside the pigeon and hooks it to the pigeon's leg.
 
 0:07.5–0:09 Nothing else moves. The pigeon slowly tilts its head back and looks up, and up, to the top of the envelope towering over it. It holds that look for one full beat, deadpan. One small gulp.
 
