@@ -169,7 +169,7 @@ Every clip has a start and an end frame. All of these are image-to-image prompts
 | A 两扇窗（已出，`ep03/frame-A.webp`） | 第 1 段首帧 | 画风参考图 `ep03/style-ref.webp` |
 | F 他写完信 | 第 1 段尾帧 | B |
 | C 她的窗（已出，`ep03/frame-C.webp`） | 第 2 段首帧 | A |
-| G 雪里的鸽子 | 第 2 段尾帧，也是封面 | C（只改五处），出图后裁切 |
+| G 雪里的鸽子 | 第 2 段尾帧，也是封面 | `ep03/frame-G-base.webp`（从 C 裁出的近景） |
 | B 他的窗 | 第 3 段首帧 | A |
 | H 他目送大信 | 第 3 段尾帧 | B |
 | D 她看着大信飞来（已出，`ep03/frame-D.webp`） | 第 4 段首帧 | A |
@@ -339,46 +339,38 @@ The same white pigeon stands on the sill with one wing pressed on its blue postm
 The woman is not in the frame. Exactly one bird. No readable text.
 ```
 
-### G · 雪里的鸽子 · The pigeon in the snow（两步：先在 C 上改，再裁切 · two steps: edit C, then crop）
+### G · 雪里的鸽子 · The pigeon in the snow（挂近景底图 · attach the close-shot base）
 
-2026-12-22：第一版提示词写的是"一个鸽子的特写"，等于让模型换了机位。它把墙、窗框、窗台和鸽子全部重画了一遍，和 C 完全对不上。近景不能让模型去画，只能从同一张图里裁出来。
-On 2026-12-22 the first prompt asked for "a close-up of the pigeon", which told the model to move the camera. It redrew the wall, the window frame, the ledge and the pigeon, and nothing matched C. A close-up cannot be drawn by the model; it has to be cropped out of the same picture.
+近景已经从 C 帧裁好，存在 `dating-explained/ep03/frame-G-base.webp`。挂这张图，一步出图：取景不用模型去找，它只要去掉她、关上窗、加上雪。
+The close shot is already cropped out of frame C and saved as `dating-explained/ep03/frame-G-base.webp`. Attach it and make the frame in one step: the model does not have to find the framing, it only removes her, shuts the window and adds the snow.
 
-第一步，挂 C 出一张和 C 取景完全一样的"下雪版"：
-Step one, attach C and make a snow version with exactly C's framing:
+第一版提示词写的是"一个鸽子的特写"，等于让模型换机位，它把墙、窗框、窗台和鸽子全部重画了，和 C 对不上（2026-12-22）。
+The first prompt asked for "a close-up of the pigeon", which told the model to move the camera; it redrew the wall, the window frame, the ledge and the pigeon, and nothing matched C (2026-12-22).
 
 中文：
 ```
-这是在参考图上做修改，不是画一张新图。机位、取景和正面平视的角度完全不变，场景里的每一个细节也完全不变：没有砖缝、没有线条的纯色钴蓝墙面，顶上横着三个小格子的奶油色窗框，形状不变、下面没有托架的石窗台，细线勾出的活板门，红色按钮，还有屋里的台灯、书架和墙上那块方形的光。鸽子的位置和大小不变，圆滚滚的身体、蓝色的帽子和伸向一边的那条腿都不变。不要添加任何东西，不要重新设计任何东西。
+修改这张图。取景和图里的一切都原样不变：墙面、窗框、窗台、活板门的细线、屋里的台灯和书架，还有鸽子的位置、大小、身体、帽子和伸出去的那条腿。
 
-只改下面五处：
-1. 女人不在了，粉色的信也不在了。屋里没有人。
-2. 下面那扇窗关上了：窗口现在是一整块玻璃，透过玻璃隐约看得到同一个房间。
-3. 鸽子的脸：嘴闭着，眼睛木然地直视前方。不要笑，不要腮红。
-4. 雪：鸽子的帽子顶上有整整齐齐的一小堆雪；窗框顶上和窗台的前沿各有薄薄的一条雪。
-5. 空中飘着几片雪花。仍然是明亮的白天，颜色不变。
+只改这些：
+1. 去掉女人。屋里没有人。
+2. 窗户关上了：窗口是一块玻璃，透过它隐约看得到同一个房间。
+3. 鸽子的嘴闭着，木然地直视前方。
+4. 鸽子的帽子上有整整齐齐的一小堆雪，窗台的前沿有薄薄的一条雪，空中飘着几片雪花。仍然是明亮的白天。
 
-整个画面里只有这一只鸟。没有人。没有文字。
+只有一只鸟。没有人。没有文字。
 ```
 English:
 ```
-This is an edit of the reference image, not a new picture. Keep the camera, the framing and the flat straight-on view exactly as they are, and keep every detail of the setting exactly as it is: the plain flat cobalt blue wall with no bricks and no lines, the cream window frame with its three small panes across the top, the stone ledge with the same shape and no bracket under it, the outlined hatch, the red button, and the room inside with its lamp, its shelf of books and the square of light on the wall. Keep the pigeon in the same place and at the same size, with the same round body, the same blue cap and the same leg stuck out to the side. Add nothing and redesign nothing.
+Edit this image. Keep the framing and everything in it exactly as it is: the wall, the window frame, the ledge, the hatch outline, the lamp and the shelf inside, and the pigeon's position, size, body, cap and outstretched leg.
 
-Change only these five things:
-1. The woman is gone, and so is the pink letter. Nobody is in the room.
-2. The lower window is shut: a pane of glass now closes the opening, and the same room is dimly visible through it.
-3. The pigeon's face: beak closed, eyes staring blankly straight ahead. No smile, no blush.
-4. Snow: a neat little pile of snow sits on top of the pigeon's cap, and a thin line of snow lies along the top of the window frame and along the front edge of the ledge.
-5. A few snowflakes are falling. It is still a bright day and the colours are unchanged.
+Change only this:
+1. Remove the woman. The room is empty.
+2. The window is shut: glass closes the opening, with the same room dimly visible behind it.
+3. The pigeon's beak is closed and it stares blankly straight ahead.
+4. A neat little pile of snow sits on the pigeon's cap, a thin line of snow lies along the front edge of the ledge, and a few snowflakes are falling. It is still a bright day.
 
-Exactly one bird. No people. No text.
+One bird. No people. No text.
 ```
-
-第二步，把这张下雪版裁成 9:16 的近景，就是 G：取左下角，宽度约为原图的六成，鸽子占画面宽度三分之一多，窗台和它下面一点墙都留着。裁切不经过模型，细节不会变。
-Step two, crop that snow version to a 9:16 close shot, which is G: the lower left, about 60 percent of the original width, the pigeon a little over a third of the frame wide, keeping the ledge and a little wall below it. A crop does not go through the model, so no detail changes.
-
-第 2 段的视频从 C 开始，到 G 结束，镜头的推近正好就是这次裁切。
-Clip 2 starts on C and ends on G, and the camera's push-in is exactly this crop.
 
 ### H · 他目送大信 · He watches the giant letter go（挂 B · attach B）
 
