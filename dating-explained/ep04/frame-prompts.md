@@ -72,6 +72,8 @@ Nothing else is added or moved. No plants. No text.
 
 2026-12-22：Jackie 觉得平涂那几张还不如 Seedream 的第一张，除了地砖的颜色，其他都可以。改回第一张（`A-first-take.webp`），只改地板，再去掉右下角挡路的椅子。窗在他身后偏右，正对镜头，人形洞反而看得更清楚：他往右后方飞出窗外，镜头从洞里追出去，视频提示词按这个方向写。A2 和两张配色小样先放着。这张定稿后，B 要照它的画法重写，去掉"平涂"那一段。
 
+出图结果：地板和椅子都改对了，人物没有变，存为 `frame-A-final.webp`，建议定稿。
+
 挂图：只挂 Image 1 = `dating-explained/ep04/A-first-take.webp`
 
 ```
@@ -92,27 +94,25 @@ Nothing else is added, moved or redrawn. No text.
 
 客厅。他像个大号婴儿横躺在妈妈怀里，双手刚捋平小熊围兜，露出和约会时一样的笑。望远镜在左，收线器在右，粉色脐带连着他的肚子。
 
-挂图：Image 1 = 定稿的 A 帧；Image 2 = `dating-explained/ep03/style-ref.webp`
+挂图：Image 1 = `dating-explained/ep04/frame-A-final.webp`（定稿的 A）；Image 2 = `dating-explained/ep03/style-ref.webp`。按定稿 A 的画法重写，去掉了平涂那一段；妈妈家的墙改成浅灰绿，和米色的餐厅分开。
 
 ```
-[Image 1: approved frame A] Controls: the art style, the colour palette, the paper grain, the bright daylight, and the man's outfit. Keep exactly: his dark navy suit, white shirt, dark red tie, his hair and his build. Do not take from image 1: the restaurant, the table, the woman.
-[Image 2: style-ref] Controls: the man's face and expression only: half-lidded eyes, one eyebrow slightly raised, charming closed-mouth smile. Outfit as written below. Do not take anything else from image 2.
+[Image 1: approved frame A] Controls: the art style, the brushy paper texture, the warm daylight with clear-edged patches of sun, the level of detail, and the man's outfit. Keep exactly: his navy suit, white shirt, dark red tie, his tousled dark brown hair, his build. Do not take from image 1: the restaurant, the table, the food, the woman.
+[Image 2: style-ref] Controls: the man's face seen from the front and his expression only: long angular face, thick eyebrows, half-closed eyes, one eyebrow slightly raised, charming closed-mouth smile. Do not take anything else from image 2.
 
 Vertical 9:16, one single still image.
 
-Draw it as flat as the two reference images, like a cut-paper poster for adults. Every surface is one solid flat colour with at most one hard-edged shadow shape, large empty areas in the background. No light beams, no glow, no soft gradients, no shiny highlights, no clouds, no patterns on the wall, floor or sofa. Not Disney, not Pixar, not a storybook. Small narrow eyes with tiny dark irises, no long eyelashes, no blush, no round cheeks.
-
-A new place, later the same day: a living room high above the city, seen from the front at eye level. The back wall is plain cream. A wide mustard-yellow sofa fills the lower half of the picture.
+A new place on the same sunny day: a cosy living room high above the city, seen from the front at eye level. The wall is plain soft sage green with one patch of sunlight on it. The floor is plain warm light brown. A wide mustard-yellow sofa fills the lower half of the picture.
 
 The mother sits in the middle of the sofa: a kind woman in her sixties, silver-grey hair in a neat bun, a pale blue cardigan, a pearl necklace. She looks down at her son with a tender, completely contented smile.
 
-The man, a full-grown adult and as large as he is in image 1, lies on his back across her lap like an oversized baby. His head is on the left, resting in the crook of her arm; his long legs hang over the right arm of the sofa, in black dress shoes. His face is turned to us. A tiny white baby bib with a simple brown bear face is tied around his neck, on top of his suit and tie, much too small for his broad chest. Both his hands lie flat on the two sides of the bib, exactly as if he were smoothing the lapels of his jacket. He looks straight at us with the same charming smile as in image 2, proud and at ease, a few golden breadcrumbs at the corner of his mouth. The mother's free hand rests on his hair.
+The man, a full-grown adult and bigger than his mother, lies on his back across her lap like an oversized baby. His head is on the left, resting in the crook of her arm; his long legs hang over the right arm of the sofa, in black dress shoes. His face is turned to us. A tiny white baby bib with a simple brown bear face is tied around his neck, on top of his shirt and tie, much too small for his broad chest. Both his hands lie flat on the two sides of the bib, as if he were smoothing the lapels of his jacket. He looks straight at us with the smile from image 2, proud and at ease, a few golden breadcrumbs at the corner of his mouth. The mother's free hand rests on his hair.
 
-His jacket is open. From his belly button, through his white shirt, comes one long, clean, pink coiled cord, like an old telephone cord. It runs in one unbroken line up and to the right, into a giant cord reel that stands behind the right end of the sofa and is taller than the sofa: a simple round drum with the same pink cord wound around it.
+His jacket is open. From the middle of his belly, over his navel, comes one long, clean, pink coiled cord, like an old telephone cord. It runs in one unbroken line up and to the right, into a giant cord reel that stands behind the right end of the sofa and is taller than the sofa: a simple round drum with the same pink cord wound around it.
 
-On the left, behind the sofa, a wide open window with clear blue sky and the pale blue skyline. A huge brass telescope on a tripod stands at this window and points out of it, to the left.
+On the left, behind the sofa, a wide open window with blue sky and the same hazy blue New York skyline as in image 1. A huge brass telescope on a tripod stands at this window and points out of it, to the left.
 
-In the lower left corner, a small round side table with a plate of golden dinosaur-shaped chicken nuggets and one round red push button.
+In the lower left corner, in front of the sofa, a small round side table with a plate of golden dinosaur-shaped chicken nuggets and one round red push button.
 
 Only these two people. Exactly one cord. No bird, no other woman. No text, captions, borders or readable signs.
 ```
