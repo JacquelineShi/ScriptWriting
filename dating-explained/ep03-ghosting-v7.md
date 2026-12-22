@@ -697,8 +697,8 @@ Jackie chose this one (file `Video_aa60295a.mp4`, 480p, still to be upscaled; sp
 
 ## 第 4 段第一条的复盘 · Clip 4, first take (15 s, 2026-12-22)
 
-能用（文件名 `Video_3bc97e51.mp4`），等 Jackie 定。
-Usable (file `Video_3bc97e51.mp4`); waiting for Jackie's word.
+Jackie 定用这条（文件名 `Video_3bc97e51.mp4`）。
+Jackie chose this one (file `Video_3bc97e51.mp4`).
 
 | 动作 | 片中时间 |
 |---|---|
@@ -759,10 +759,15 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 - 每条出来先数鸟，再看脸有没有往迪士尼或吉卜力跑。
   In every take count the birds first, then check that the faces have not drifted toward Disney or Ghibli.
 
-## 片尾和封面 · End card and cover（候选，未定 · candidates, not decided）
+## 片尾和封面 · End card and cover（2026-12-22 做好，等 Jackie 选 · made, waiting for Jackie's choice）
 
-- 片尾词条 · End card: ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting."
-- 封面画面 · Cover image: G 帧，鸽子在关着的窗外伸着腿，帽子上一小堆雪。
-  Frame G: the pigeon outside the closed window, leg out, a little pile of snow on its cap.
-- 封面那一行 · Cover line: "still waiting on that reply" / "read. no reply."
+四段视频和粗剪 Jackie 已定，正在放大。
+The four clips and the rough cut are approved; Jackie is upscaling them.
+
+- 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting."
+- 封面三选一 · Three covers, in `ep03/post/cover_options/`, same layout as EP01 and EP02:
+  - A：G 帧，鸽子顶着雪伸着腿，"still waiting on that reply"（我推荐 · my pick）
+  - B：同一张图 · the same picture，"delivered, never answered"
+  - C：D 帧，她喝着咖啡，大信飞来 · frame D，"still waiting on that reply"
+- 排版数值存在 · Layout values: `ep03/post/cover_params.json`, `ep03/post/endcard_params.json`
 - YouTube 标题 · YouTube title: `What Ghosting Looks Like | Dating, Explained Ep. 3`
