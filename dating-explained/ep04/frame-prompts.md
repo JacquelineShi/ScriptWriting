@@ -123,3 +123,27 @@ Only these two people. Exactly one cord. No bird, no other woman. No text, capti
 2. 西装、领带、发型和 A 帧一样。
 3. 围兜小，人大。他是成年男人的身材，没有被画成小孩。
 4. 望远镜朝左指向窗外，正好是镜头飞进来的方向。
+
+---
+
+### B2 — 妈妈的腿、脐带、多出来的手 · Four fixes | end frame
+
+2026-12-22：B 第一张（`B-first-take.webp`）的画法、男主的脸和西装都和定稿 A 对得上，不重画，只改四处。Jackie 指出妈妈没有腿：她像是从沙发里长出来的，他也没有真的躺在她腿上。另外三处：收线器左边多出一根线；他左肩后面多出一只手；肚脐是红色的洞，不干净。
+
+挂图：只挂 Image 1 = `dating-explained/ep04/B-first-take.webp`
+
+```
+[Image 1: frame B] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the colours, the light, the room, the window and the city, the telescope, the sofa, the side table with the nuggets and the red button, the mother's face, hair, cardigan and pearls, her hand on his hair, the man's face, expression, hair, suit, pose and both his hands, the bear bib.
+
+Vertical 9:16, one single still image.
+
+Change only these four things:
+1. Give the mother a lap and legs. She sits on the front of the sofa seat with her knees towards us, and the man lies across her thighs. Below his body, directly under her upper body, we see her knees in a long plain grey-blue skirt, then her two lower legs coming down in front of the sofa, with both feet flat on the floor in soft beige slippers. Her legs are in front of the sofa seat and partly cover it.
+2. Only one pink cord. Remove the thin pink cord that leaves the left side of the reel and runs behind the mother. The only cord is the coiled one: it comes straight off the drum of the reel, over the back of the sofa, and down to his belly in one unbroken line.
+3. Remove the extra hand on the sofa behind the man's shoulder, on the left. In its place there is only the yellow sofa cushion.
+4. Where the cord meets his belly: a clean, simple join in plain skin colour and pink. No red, no hole, no body hair.
+
+Nothing else is added, moved or redrawn. No text.
+```
+
+出来先看：她的两条腿和上半身对得上，一共两只脚；他的脸没有变。
