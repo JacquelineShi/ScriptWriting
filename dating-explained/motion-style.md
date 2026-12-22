@@ -108,6 +108,8 @@ title with the clip and its timecode in the film; Length and Format; start and e
 with its camera; the last beat marked `Transition out` (what the picture and sound are doing
 just before the cut); `Sound`. An episode made of several clips also gets a cut-by-cut table.
 
+The templates for both image and video prompts are in `.claude/skills/dating-story-production/SKILL.md`, Output 2 and Output 3.
+
 Jackie，2026-12-22：这个系列的视频提示词也用她 12 月 15 日定的格式，顺序如上。一集分几段的，再加一张转场总表。
 
 ## 5. What to check, and what not to

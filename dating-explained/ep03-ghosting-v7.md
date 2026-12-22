@@ -429,6 +429,7 @@ Clip 1 · Two Windows, the First Letter · 0:00–0:11
 Length: 11 s · Format: vertical 9:16
 Start frame: [插入 A 帧]
 End frame: [插入 F 帧]
+References: none
 
 Prompt
 Vertical 9:16 2D animation in exactly the flat editorial illustration style of the start frame: same linework, same flat shapes, same colours and paper grain from the first frame to the last. Bright clear daylight, never night. Not Ghibli, not shoujo anime, not Disney, not 3D. One continuous shot: no cuts, fades or dissolves inside the clip. No dialogue, no text anywhere, no morphing. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts.
@@ -461,6 +462,7 @@ Clip 2 · Her Window, the Long Letter · 0:11–0:19
 Length: 8 s · Format: vertical 9:16
 Start frame: [插入 C 帧]
 End frame: [插入 G 帧]
+References: none
 
 Prompt
 Vertical 9:16 2D animation in exactly the flat editorial illustration style of the start frame: same linework, same flat shapes, same colours and paper grain from the first frame to the last. Bright clear daylight, never night. Not Ghibli, not shoujo anime, not Disney, not 3D. One continuous shot: no cuts, fades or dissolves inside the clip. No dialogue, no text anywhere, no morphing. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts.
@@ -487,6 +489,7 @@ Clip 3 · His Window, the Peanut · 0:19–0:29
 Length: 10 s · Format: vertical 9:16
 Start frame: [插入 B 帧]
 End frame: [插入 H 帧]
+References: none
 
 Prompt
 Vertical 9:16 2D animation in exactly the flat editorial illustration style of the start frame: same linework, same flat shapes, same colours and paper grain from the first frame to the last. Bright clear daylight, never night. Not Ghibli, not shoujo anime, not Disney, not 3D. One continuous shot: no cuts, fades or dissolves inside the clip. No dialogue, no text anywhere, no morphing. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts.
@@ -515,6 +518,7 @@ Clip 4 · Her Window, Then Underground · 0:29–0:41
 Length: 12 s · Format: vertical 9:16
 Start frame: [插入 D 帧]
 End frame: [插入 E 帧]
+References: none
 
 Prompt
 Vertical 9:16 2D animation in exactly the flat editorial illustration style of the start frame: same linework, same flat shapes, same colours and paper grain from the first frame to the last. Bright clear daylight, never night. Not Ghibli, not shoujo anime, not Disney, not 3D. One continuous shot: no cuts, fades or dissolves inside the clip. No dialogue, no text anywhere, no morphing. Absurd silent slapstick: the people act like silent-film comedians, with big, clear facial expressions and whole-body gestures; the pigeon stays deadpan. Every action carries the momentum of the one before, with anticipation, squash and stretch, smear frames on fast moves and follow-through on hair, scarf and clothes. Each beat finishes before the next one starts.
