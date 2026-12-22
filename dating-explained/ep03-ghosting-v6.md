@@ -1,7 +1,7 @@
 # Dating, Explained. EP3 · Ghosting · Version 6
 
-无对白。他的信越写越大，她看信的时间越来越短。第一封，她从头读到尾，双手捧脸，马上写回信。第二封长得拖到楼下，她打了个哈欠，按红色按钮丢掉。第三封比鸽子大两倍，她远远看见它飞过来，懒洋洋地喝着咖啡，看都不看，用手肘按下了按钮。替他送信的胖信鸽每次都伸出一条腿等回信，最后和那封没拆的信一起掉进城市地下，落在一座情书堆成的山顶上，拍拍灰，叹口气，又伸出了腿。
-No dialogue. His letters keep getting bigger and the time she gives them keeps getting shorter. The first: she reads it to the last line, both hands on her cheeks, and writes back at once. The second is so long it trails down the building; she yawns and drops it down the hatch with a red button. The third is twice the pigeon's size; she sees it coming from far off, lazily sipping her coffee, and without a look presses the button with her elbow. The plump carrier pigeon that delivers them sticks out one leg for the reply every time, and in the end falls with the unopened letter down under the city, lands on a mountain of love letters, dusts itself off, sighs, and sticks its leg out again.
+无对白。他的信越写越大，她看信的时间越来越短。第一封，她从头读到尾，双手捧脸，马上写回信。第二封长得拖到楼下，她打了个哈欠，按红色按钮丢掉。第三封比鸽子大两倍，她懒洋洋地喝着咖啡，看着它从对面窗口一沉一沉地飞过来，等它落下，看都不看，用手肘按下了按钮。替他送信的胖信鸽每次都伸出一条腿等回信，最后和那封没拆的信一起掉进城市地下，落在一座情书堆成的山顶上，拍拍灰，叹口气，又伸出了腿。
+No dialogue. His letters keep getting bigger and the time she gives them keeps getting shorter. The first: she reads it to the last line, both hands on her cheeks, and writes back at once. The second is so long it trails down the building; she yawns and drops it down the hatch with a red button. The third is twice the pigeon's size; lazily sipping her coffee, she watches it wobble across from the window opposite, and when it lands she presses the button with her elbow without a look. The plump carrier pigeon that delivers them sticks out one leg for the reply every time, and in the end falls with the unopened letter down under the city, lands on a mountain of love letters, dusts itself off, sighs, and sticks its leg out again.
 
 状态 · Status (2026-12-22): Version 6，四段，约 38 秒，还没出帧。剧本里等你点头的几处都已确认。画风用 Jackie 发来的参考图（见"画风"）。前五版在 `ep03-ghosting-v1.md`（27 秒一镜到底）、`ep03-ghosting-v2.md`（四段，37 秒）、`ep03-ghosting-v3.md`（四段，34 秒）、`ep03-ghosting-v4.md`（四段，34 秒）和 `ep03-ghosting-v5.md`（四段，37 秒）。
 Version 6, four clips, about 38 s, no frames generated yet. Every point of the script that was waiting for a yes or no is confirmed. The art style follows Jackie's reference image (see Art style). Earlier versions: `ep03-ghosting-v1.md` (one 27 s take), `ep03-ghosting-v2.md` (four clips, 37 s), `ep03-ghosting-v3.md` (four clips, 34 s), `ep03-ghosting-v4.md` (four clips, 34 s) and `ep03-ghosting-v5.md` (four clips, 37 s).
@@ -33,6 +33,8 @@ Jackie, 2026-12-22:
   Her interest has to cool letter by letter: by the second she is bored and yawns; at the third she sees it is him again, does not look at it and throws it away. She must not be touched by the third letter, and it must not go down by accident, because then it is not ghosting.
 - 第三封怎么演：她远远看到鸽子送来这封大大的信，懒洋洋、若无其事、百无聊赖地喝着咖啡，看也不看，直接用手肘按下红色按钮，信顺着管道滑下去。因为第二封已经巨长无比，第三封又这么大，她想的是"天呐，这个男的要给我写什么"，所以不看就丢。
   How the third letter plays: she sees the pigeon bringing the huge letter from far off, lazily, casually, bored, sipping her coffee, and without a look presses the red button with her elbow; the letter goes down the chute. The second was absurdly long and now the third is this big, so her thought is "god, what is this man writing me now", and she throws it away unread.
+- 两栋楼只隔几米，所以第三封不是"远远"看见的：她是看着它从对面窗口飞过来的。信太重，这几米它飞了很久。（Jackie 2026-12-22 指出"远远"和第一帧的距离对不上。）
+  The two buildings are only a few metres apart, so she does not see the third letter "from far off": she watches it come across from the window opposite. The letter is so heavy that those few metres take a long time. (Jackie pointed out on 2026-12-22 that "far off" did not fit the distance in the first frame.)
 - 奖励花生和倒过来摇出花生都保留，只删掰开鸽子的嘴。
   The reward peanut and shaking the peanut out both stay; only prying the pigeon's beak open is cut.
 - 撞玻璃的开场保留。第二封长得拖到楼下的梗保留。
@@ -74,7 +76,7 @@ Jackie, 2026-12-22:
 | 他，回信 | 亲，拆开，读完 | 写下一封，越写越长 |
 | 她，第二封 | 打开，太长，没读完，哈欠 | 按按钮丢掉 |
 | 他，没有回信 | 搜遍鸽子，只摇出自己给的花生 | 搬出一封早就写好的、更大的信 |
-| 她，第三封 | 远远看见又是他，又这么大 | 看都不看，手肘按按钮 |
+| 她，第三封 | 看着对面窗口又飞来一封，又这么大 | 看都不看，手肘按按钮 |
 
 2026-12-22：这一版按 Jackie 的话直接在 V6 上改，没有另存 V7。改之前的 V6 在 git 的上一次提交里。
 Edited in place on 2026-12-22 at Jackie's word, with no V7. The V6 from before this edit is in the previous git commit.
@@ -93,7 +95,7 @@ Nothing in the script or the art style is open any more.
 | 1 回信 | 0-11 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口。然后他拆开，一口气读完，眼睛越读越亮。他抓起笔马上写回信，越写越快，粉色信纸一折一折垂出窗外。写完，他把她的信塞进毛衣领口，扔给鸽子一颗花生，鸽子接住，藏进帽子里，按了按帽子。 | 从头读到尾，马上写回信 |
 | 2 哈欠 | 11-19 | 鸽子又伸着腿等。她礼貌地笑一下，打开第二封，信纸一折一折掉下去，一直拖到楼下。她的眼睛跟着往下看，往下看，笑容也跟着掉下去，打了一个全身的大哈欠。她对鸽子笑笑，拍拍帽子，按下红色按钮，长长的信像面条一样被吸进活板门。关窗。全片急停。鸽子举着腿，影子一遍一遍扫过墙面，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 没看完，打哈欠，丢掉 |
 | 3 花生 | 19-27 | 他张开双臂等着。两条腿，没有；两边翅膀，没有。笑容一点一点僵住。他把鸽子倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉了，滚出一颗花生。他下巴掉下来。鸽子戴好帽子，摊开翅膀。他像湿毛巾一样瘫在窗台上。停一拍。他猛地弹起来，以为是信不够大，从窗台后面搬出一封早就写好的、比鸽子大两倍的信。鸽子慢慢抬头看它，像超载的货机一样飞出画面。 | （她不在这一段） |
-| 4 情书山 | 27-38 | 她懒洋洋地趴在窗口喝咖啡，远远看见鸽子吊着一封巨大的信，吃力地朝她飞过来。眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻了个白眼，把脸转开，接着喝。鸽子咚地砸在窗台上，被大信整个盖住，只有一条腿朝着我们伸出来晃。她看都不看，手肘稳稳地压在红色按钮上。没拆的信和鸽子一起掉下去，她头也不回地关上窗。红色滑梯，情书山。鸽子落在山顶，拍拍灰，叹口气，伸出了腿。镜头拉远。 | 看见它飞来就够了，看都不看，丢掉 |
+| 4 情书山 | 27-38 | 她懒洋洋地趴在窗口喝咖啡，看着鸽子吊着一封巨大的信从对面窗口飞过来。两扇窗只隔几米，可是信太重，它飞得一沉一沉，差点掉出画面又挣扎着爬上来。眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻了个白眼，把脸转开，接着喝。鸽子咚地砸在窗台上，被大信整个盖住，只有一条腿朝着我们伸出来晃。她看都不看，手肘稳稳地压在红色按钮上。没拆的信和鸽子一起掉下去，她头也不回地关上窗。红色滑梯，情书山。鸽子落在山顶，拍拍灰，叹口气，伸出了腿。镜头拉远。 | 看见它飞来就够了，看都不看，丢掉 |
 
 **伸腿一共五次 · The leg, five times**：等回信；又等回信；等到下雪；压在信底下；对着空气。
 Waiting for a reply; waiting again; waiting in the snow; from under the letter; to nobody.
@@ -112,6 +114,8 @@ Waiting for a reply; waiting again; waiting in the snow; from under the letter; 
   Love letters are pink with a red heart seal (his); the reply is pale blue (hers, only one). Letter paper shows wavy lines only.
 - **红色按钮和活板门 · The red button and the hatch**：在她窗外的石窗台上，掉进去的都走红色滑梯。围巾、红心、按钮、滑梯是同一种红。
   On the stone ledge outside her window; whatever falls in goes down the red slide. Scarf, heart, button and slide share one red.
+- **距离 · Distance**：两栋楼只隔一道窄窄的天，几米远，和画风参考图一样。鸽子平时一两秒就飞到；大信那一趟慢，是因为重。
+  The two buildings are a narrow strip of sky apart, a few metres, as in the style reference. A normal trip takes the pigeon a second or two; the trip with the giant letter is slow because of the weight.
 - **亮度 · Light**：全程明亮的白天，地下也是亮的。
   Bright daylight throughout; the underground is bright too.
 
@@ -226,17 +230,17 @@ The man is not in the frame. Exactly one bird. No text.
 中文：
 ```
 和参考图完全一致的画风、颜色、人物、构图和机位。只改下面这些。
-窗户敞开着。同一个女人（黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环）懒洋洋地趴在窗口，一只手托着腮，另一只手端着一杯咖啡，手肘搭在窗台上，离那颗红色按钮很近。她眼皮半垂，百无聊赖地看着画面左边的远处。她手里没有信，没有笔。
+窗户敞开着。同一个女人（黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环）懒洋洋地趴在窗口，一只手托着腮，另一只手端着一杯咖啡，手肘搭在窗台上，离那颗红色按钮很近。她眼皮半垂，百无聊赖地看着从画面左边飞过来的鸽子。她手里没有信，没有笔。
 窗台上是空的，没有鸽子；红色按钮和活板门的细线还在。
-画面左边远处的半空中，同一只胖乎乎的白色信鸽（蓝色小邮差帽）正吃力地朝这边飞来，画得很小，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得往下沉。
+画面左边缘的半空中，就在窗台外面一点，同一只白色信鸽（蓝色邮差帽）正吃力地朝这边飞来，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得往下沉，快要掉出画面下方。
 只有这一只鸟，没有男人，没有文字。
 ```
 English:
 ```
 Exactly the same art style, colours, character, composition and camera as the reference image. Change only the following.
-The window is open. The same woman (long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring) lounges in the window, chin propped on one hand, a coffee cup in the other, her elbow resting on the ledge close to the round red button. Her eyelids are half lowered; bored, she looks off into the distance at the left of the frame. She holds no letter and no pen.
+The window is open. The same woman (long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring) lounges in the window, chin propped on one hand, a coffee cup in the other, her elbow resting on the ledge close to the round red button. Her eyelids are half lowered; bored, she watches the pigeon coming in from the left of the frame. She holds no letter and no pen.
 The ledge is empty, no pigeon on it; the red button and the thin outline of the hatch are still there.
-Far off in mid-air at the left of the frame, drawn small, the same plump white carrier pigeon (tiny blue postman's cap) labours toward her, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down.
+In mid-air at the left edge of the frame, just beyond the ledge, the same white carrier pigeon (blue postman's cap) labours toward her, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down until it has almost sunk out of the bottom of the frame.
 Exactly one bird, no man, no text.
 ```
 
@@ -437,7 +441,7 @@ The woman, right window, cobalt blue building: long black hair with blunt bangs,
 The pigeon: the plump, round white carrier pigeon of the start frame, with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 The red button and the hatch are on the stone ledge outside her window.
 
-0:00–0:02.5 She lounges in her open window, sipping coffee, bored. Far off to the left the pigeon labours toward her like an overloaded cargo plane, the giant pink envelope dragging it down, growing larger as it comes. She sees it: her eyebrows lift, her eyelids drop halfway, her cheeks puff out in one long weary breath. What is this man writing now. She rolls her eyes, turns her face away to the right and takes another lazy sip.
+0:00–0:02.5 She lounges in her open window, sipping coffee, bored. At the left edge of the frame, only a few wingbeats away, the pigeon labours toward her like an overloaded cargo plane, the giant pink envelope dragging it down; it sinks almost out of the frame and claws its way back up, the short gap taking it forever. She watches it come: her eyebrows lift, her eyelids drop halfway, her cheeks puff out in one long weary breath. What is this man writing now. She rolls her eyes, turns her face away to the right and takes another lazy sip.
 
 0:02.5–0:05 The pigeon crash-lands on the ledge in a puff of dust and the giant envelope flops flat on top of it, hiding it completely; only one orange leg sticks out on the side facing us, held out, waving. She does not look at any of it. Eyes still turned away, face blank and lazy, she lifts her elbow and plants it squarely on the red button, on purpose, and leans on it. The whole ledge drops open like a trapdoor: the envelope, still sealed, and the pigeon fall straight down, the pigeon's eyes going wide.
 
@@ -459,7 +463,7 @@ Three hard cuts, each at a change of place, each after the beat has finished.
 |---|---|---|
 | 1 到 2 | 鸽子把花生藏进帽子，按了按帽子 | 她礼貌地看着这封厚厚的信，鸽子又伸着腿 |
 | 2 到 3 | 鸽子顶着雪，一动不动，安静 | 他张开双臂，还在笑 |
-| 3 到 4 | 大信摇摇晃晃飞出画面右边 | 她在窗口喝咖啡，远处大信正摇摇晃晃飞过来 |
+| 3 到 4 | 大信摇摇晃晃飞出画面右边 | 她在窗口喝咖啡，大信正从画面左边一沉一沉地飞进来 |
 
 四段都写了"不要音乐，只要音效"，不然每段各配各的曲子，接起来会跳。合并的时候铺一条音乐：第 1 段轻快，第 2 段关窗那一下戛然而止，第 3 段弹起来那一下再进，掉进活板门时停。
 All four clips ask for sound effects and no music; otherwise each gets its own tune and the joins jump. Lay one track when joining: light in clip 1, cut dead as the window shuts in clip 2, back in when he springs up in clip 3, out as the ledge drops.
