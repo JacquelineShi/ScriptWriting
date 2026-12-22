@@ -3,8 +3,8 @@
 无对白。他的信越写越大，她看信的时间越来越短。第一封，她从头读到尾，双手捧脸，马上写回信。第二封长得拖到楼下，她打了个哈欠，按红色按钮丢掉。第三封比鸽子大两倍，她懒洋洋地喝着咖啡，看着它从对面窗口一沉一沉地飞过来，等它落下，看都不看，用手肘按下了按钮。替他送信的胖信鸽每次都伸出一条腿等回信，最后和那封没拆的信一起掉进城市地下，落在一座情书堆成的山顶上，拍拍灰，叹口气，又伸出了腿。
 No dialogue. His letters keep getting bigger and the time she gives them keeps getting shorter. The first: she reads it to the last line, both hands on her cheeks, and writes back at once. The second is so long it trails down the building; she yawns and drops it down the hatch with a red button. The third is twice the pigeon's size; lazily sipping her coffee, she watches it wobble across from the window opposite, and when it lands she presses the button with her elbow without a look. The plump carrier pigeon that delivers them sticks out one leg for the reply every time, and in the end falls with the unopened letter down under the city, lands on a mountain of love letters, dusts itself off, sighs, and sticks its leg out again.
 
-状态 · Status (2026-12-22): Version 7，四段，约 44 秒；八张图都齐了。画风用 Jackie 发来的参考图。前六版在 `ep03-ghosting-v1.md` 到 `ep03-ghosting-v6.md`，上一版 V6 是四段、38 秒。
-Version 7, four clips, about 44 s; all eight frames are ready. The art style follows Jackie's reference image. The six earlier versions are `ep03-ghosting-v1.md` to `ep03-ghosting-v6.md`; V6, the previous one, is four clips and 38 s.
+状态 · Status (2026-12-22): Version 7，四段，约 51 秒；八张图都齐了。画风用 Jackie 发来的参考图。前六版在 `ep03-ghosting-v1.md` 到 `ep03-ghosting-v6.md`，上一版 V6 是四段、38 秒。
+Version 7, four clips, about 51 s; all eight frames are ready. The art style follows Jackie's reference image. The six earlier versions are `ep03-ghosting-v1.md` to `ep03-ghosting-v6.md`; V6, the previous one, is four clips and 38 s.
 
 ## 已经定的 · Decided
 
@@ -41,8 +41,10 @@ Jackie, 2026-12-22:
   Clip 4 opens on a medium-wide shot: she takes up about the right 40 percent, the pigeon crosses the whole street from the left, her eyes follow it up and down, and it only arrives as she finishes one sip of coffee.
 - 第 3 段加两秒，全片 40 秒。鸽子慢慢抬头看那封大信，单独停一拍。
   Clip 3 gets two more seconds, 40 s in all. The pigeon's slow look up at the giant letter gets a beat of its own.
-- 2026-12-22，图出来以后我对着图检查了四段视频提示词，改了第 2 段和第 4 段（见"视频"一节开头）。结尾拉远多给了 1 秒，全片 41 秒；这一秒是我加的，等 Jackie 点头。
-  On 2026-12-22, once the frames existed, I checked the four video prompts against them and changed clips 2 and 4 (see the top of the Video section). The final pull-back gets one more second, 41 s in all; that second is mine and waits for Jackie's yes.
+- 2026-12-22，图出来以后我对着图检查了四段视频提示词，改了第 2 段和第 4 段（见"视频"一节开头）。第 4 段结尾拉远多给了 1 秒；这一秒是我加的，等 Jackie 点头。
+  On 2026-12-22, once the frames existed, I checked the four video prompts against them and changed clips 2 and 4 (see the top of the Video section). The final pull-back in clip 4 gets one more second; that second is mine and waits for Jackie's yes.
+- 第 1 段 14 秒，第一条 11 秒的 Draft 把结尾五个动作挤没了，Jackie 2026-12-22 同意加到 14 秒。
+  Clip 1 is 14 s. The first 11 s draft crushed the last five actions, and Jackie agreed to 14 s on 2026-12-22.
 - A 帧已出，Jackie 2026-12-22 发来，存在 `dating-explained/ep03/frame-A.webp`。
   Frame A is made; Jackie sent it on 2026-12-22 and it is saved as `dating-explained/ep03/frame-A.webp`.
 - 奖励花生和倒过来摇出花生都保留，只删掰开鸽子的嘴。
@@ -108,9 +110,9 @@ The first letter comes so fast that the pigeon hits the glass; the third is so h
 | 段 | 秒 | 发生什么 | 她对这封信 |
 |---|---|---|---|
 | 1 回信 | 0-14 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口。然后他拆开，一口气读完，眼睛越读越亮。他抓起笔马上写回信，越写越快，粉色信纸一折一折垂出窗外。写完，他把她的信塞进毛衣领口，扔给鸽子一颗花生，鸽子接住，藏进帽子里，帽子戴回头上。他手里的笔又落回信纸上，再补一行，对着鸽子咧嘴笑。 | 从头读到尾，马上写回信 |
-| 2 哈欠 | 14-22 | 鸽子又伸着腿等。她礼貌地笑一下，打开第二封，信纸一折一折掉下去，一直拖到楼下。她的眼睛跟着往下看，往下看，笑容也跟着掉下去，打了一个全身的大哈欠。她对鸽子笑笑，拍拍帽子，按下红色按钮，长长的信像面条一样被吸进活板门。关窗。全片急停。镜头慢慢推近。鸽子举着腿，它自己的影子在脚边像日晷的指针一样转了一圈又一圈，开始飘雪，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 没看完，打哈欠，丢掉 |
-| 3 花生 | 22-32 | 他张开双臂等着。两条腿，没有；两边翅膀，没有。笑容一点一点僵住。他把鸽子倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉了，滚出一颗花生。他下巴掉下来。鸽子戴好帽子，摊开翅膀。他像湿毛巾一样瘫在窗台上。停一拍。他猛地弹起来，以为是信不够大，从窗台后面搬出一封早就写好的、比鸽子大两倍的信，立在鸽子旁边，挂到它腿上。全场安静。鸽子慢慢仰起头，一直看到信封顶上，停一拍，咽了一下口水。然后它像超载的货机一样飞出画面。 | （她不在这一段） |
-| 4 情书山 | 32-44 | 她懒洋洋地趴在窗口，慢慢喝着一口咖啡。鸽子吊着那封巨大的信从街对面飞过来，信太重，它一沉，猛扑几下爬上来，又一沉。她的眼睛越过杯沿跟着它上上下下，这一口咖啡喝完它才到。眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻了个白眼，把脸转开，接着喝。鸽子咚地砸在活板门上，大信跟着甩上来，啪地把它整个盖住，只有一条腿朝着我们伸出来晃，红色按钮露在外面。她看都不看，手肘稳稳地压在红色按钮上。活板门在鸽子脚下翻开，鸽子直直掉下去，腿上的红线把那封没拆的大信也拽了进去，像手帕穿过戒指。她头也不回地关上窗。红色管道，情书山。鸽子落在山顶，拍拍灰，叹口气，伸出了腿。镜头一路拉高，经过管口、地铁和土层，回到街面，停在整张剖面上，停满一秒。 | 看见它飞来就够了，看都不看，丢掉 |
+| 2 哈欠 | 14-23 | 鸽子又伸着腿等。她礼貌地笑着松开信的下端，信纸像手风琴一样一折一折掉下去，越过窗台，一直垂到画面外。她愣住了：笑还挂在脸上，眼睛顺着信从上看到下，再从下看回上，慢慢眨了一下眼。然后笑容滑下去，一个哈欠慢慢爬上来，越打越大。她看见鸽子还等着，冲它灿烂一笑，拍拍它的帽子。她伸手按下红色按钮，咔哒一声。按钮按下去，活板门才向下打开。她松手，信的上端先掉进去，整封长信跟着往里冲，垂在墙外的尾巴甩过窗台边缘，像卷尺一样缩了进去。活板门合上。她拉下窗，头也不回地走了。全片急停。镜头慢慢推近鸽子，它举着腿，影子在脚边转了一圈又一圈，开始飘雪，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 愣了一下，没读，打哈欠，丢掉 |
+| 3 花生 | 23-36 | 他张开双臂等着，手放下来，开始在鸽子身上找回信。一条腿，没有；另一条腿，没有；两边翅膀，没有。笑容一点一点僵住。他双手捧起鸽子，倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉在窗台上，藏在帽子里的花生跟着滚出来。他还倒提着鸽子，盯着花生，下巴掉下来。他把鸽子放回原处，鸽子捡起帽子戴好，摊开翅膀。他像湿毛巾一样瘫在窗台左半边。停一拍。他猛地弹起来，以为是信不够大，从窗台后面搬出一封早就写好的大信，竖着立在鸽子面前，用红线拴到它腿上。鸽子慢慢仰起头，一直看到信封顶上，停一拍，咽了一下口水。它转过身，拼命扑翅膀，红线绷直，把大信从窗台上拽起来，一沉一沉地往右飞出画面。他探出身，握紧双拳，满脸希望。窗台上只剩那颗花生。 | （她不在这一段） |
+| 4 情书山 | 36-51 | 她懒洋洋地趴在窗口，慢慢喝着一口咖啡。鸽子吊着那封大信从街对面飞过来，一沉，猛扑几下爬上来，又一沉，她的眼睛越过杯沿跟着它上上下下。她眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻个白眼，把脸转开。鸽子拼最后一口气越过窗台边缘，大信被甩到它头顶上，它没力气了，啪地摔在活板门上，大信落下来把它整个盖住，红色按钮露在外面。只有一条腿伸出来晃。她又喝了一口，看都不看。她抬起手肘，稳稳地压在红色按钮上，咔哒一声，活板门这才在鸽子身下打开，鸽子直直掉下去，红线一绷，把没拆的大信也拽了进去，像手帕穿过戒指。她头也不回地拉下窗。镜头往下掉，穿过人行道，在红色管道里追上它们，从地铁后面滑过去。鸽子被吐出来，落在情书山顶，大信展平，插在它旁边，红线在管道里就滑脱了。它坐起来，拍拍灰，叹口气，站起来，伸出了腿。镜头往后拉，管口、地铁、土层、街道和两栋楼依次进入画面，停满一秒。 | 看见它飞来就够了，看都不看，丢掉 |
 
 **伸腿一共五次 · The leg, five times**：等回信；又等回信；等到下雪；压在信底下；对着空气。
 Waiting for a reply; waiting again; waiting in the snow; from under the letter; to nobody.
@@ -442,27 +444,27 @@ Setting held throughout: two apartment buildings facing each other across a New 
 
 Transition in: cold open, no fade-in. The first frame is already at full speed: the pigeon is in mid-flight with speed lines behind it, one body length from her closed window, and he is already cheering.
 
-[0:00–0:01.5] The camera races right with the pigeon. It splats flat against the glass, seen from behind: a round white pancake stuck to the pane, its blue cap popping up into the air. The camera stops dead with the impact on a medium shot of her window. Behind the glass she leaps out of her daydream, eyes huge, mouth a round "oh". Hold on the splat for one beat.
+[0:00–0:01.5] The camera races right with the pigeon. It splats flat against the left half of the glass, seen from behind: a round white pancake stuck to the pane, its blue cap popping up into the air. The woman is on the right half of the window, so her whole face stays in clear view beside the pigeon. The camera stops dead with the impact on a medium shot of her window. Behind the glass she leaps out of her daydream, eyes huge, mouth a round "oh". Hold on the splat for one beat.
 [0:01.5–0:02.5] The pigeon slides down the glass onto the ledge. She throws the window up. The pigeon pops back into a ball, the cap drops neatly onto its head, and it sticks one leg straight out, strictly professional.
 [0:02.5–0:04] Medium shot, static. She takes the pink envelope off its leg, opens it and reads, her eyes racing down the page, her face lighting up more with each line. At the last line both hands fly to her cheeks.
-[0:04–0:05.5] She snatches up a pen and writes her reply on a pale blue sheet at top speed, the tip of her tongue at the corner of her mouth. The pigeon keeps its leg held out. She pops the reply into a pale blue envelope and hooks it onto the leg.
-[0:05.5–0:06] The camera whips left with the pigeon across the street and lands on a straight-on medium shot of his window. He is hanging halfway out, both hands already reaching.
+[0:04–0:05.5] She snatches up a pen and writes her reply on a pale blue sheet at top speed, beaming with excitement, eyebrows high, the tip of her tongue at the corner of her mouth. The pigeon keeps its leg held out. She pops the reply into a pale blue envelope and hooks it onto the leg.
+[0:05.5–0:06] The camera whips left with the pigeon across the street and lands on a straight-on medium shot of his window. He is hanging halfway out, both hands already reaching. The pigeon lands neatly on the sill, cap on its head.
 [0:06–0:07] He snatches the blue envelope and plants one enormous kiss on it, eyes squeezed shut, before he has even opened it.
 [0:07–0:08] He pulls a pale blue letter out of it and reads it in one gulp, his eyes popping wider with joy.
-[0:08–0:09.5] He grabs a pen and writes his answer on pink paper at once, faster and faster, the pink paper spilling over the sill fold after fold. The pigeon watches it pile up.
-[0:09.5–0:10.5] He stops writing. He tucks her blue envelope into the neck of his sweater and pats it once, eyes closed, blissful.
-[0:10.5–0:13] The camera eases in on the pigeon and his hand. Slowly and clearly, one thing at a time. He holds up one big peanut in its shell between finger and thumb. He tosses it in a small arc. The pigeon catches it in its beak. With one wing the pigeon lifts its own cap, sets the peanut on top of its head and lowers the cap back over it. Deadpan throughout. The cap stays in the pigeon's wing the whole time; it never flies off.
+[0:08–0:09.5] He grabs a pen and writes his answer on pink paper at once, faster and faster, the pink paper spilling over the sill until three folds hang down the wall. It keeps exactly that length to the end of the clip. The pigeon watches it pile up.
+[0:09.5–0:10.5] He stops writing. He slips her letter back into its blue envelope and tucks the envelope into the neck of his sweater, blissful.
+[0:10.5–0:13] The camera eases in on the pigeon and his hand. Slowly and clearly, one thing at a time. He grins at the pigeon the whole time, eyes wide and bright. He holds up one big peanut in its shell between finger and thumb. He tosses it in a small arc. The pigeon catches it in its beak. With one wing it lifts its own cap, flicks the peanut up out of its beak onto the top of its head, and lowers the cap over it. Deadpan throughout. The cap stays in the pigeon's wing the whole time; it never flies off.
 [0:13–0:14] Transition out: the camera eases back to the framing of the end frame. His pen drops back onto the paper for one more line and he beams at the pigeon, the long pink letter hanging in the centre of the picture. Hold.
 
 Sound: no music, sound effects only. Rushing wings at full level from the first frame, a rubbery splat, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh across the street, one loud kiss, paper rustling, furious pen scratching, one soft pat, a tiny tok as the peanut is caught. His pen is scratching again on the last frame.
 ```
 
-### 第 2 段 · 哈欠 · Clip 2 · The yawn（8 s，C → G）
+### 第 2 段 · 哈欠 · Clip 2 · The yawn（9 s，C → G）
 
 ```
-Clip 2 · Her Window, the Long Letter · 0:14–0:22
+Clip 2 · Her Window, the Long Letter · 0:14–0:23
 
-Length: 8 s · Format: vertical 9:16
+Length: 9 s · Format: vertical 9:16
 Start frame: [插入 C 帧]
 End frame: [插入 G 帧]
 References: none
@@ -472,24 +474,29 @@ Vertical 9:16 2D animation in exactly the flat editorial illustration style of t
 The woman: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
 The pigeon: one plump, round white carrier pigeon with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 
-Setting held throughout: her window, seen straight on at eye level, on a bright day. A plain flat cobalt blue wall with no bricks and no lines; a cream window frame with three small panes across the top; behind her a warm brown room with a lamp on a low bookshelf at the left. On the stone ledge, from left to right: the pigeon, the small hatch outlined in the stone, the round red button. All of this stays exactly as drawn from the first frame to the last; nothing is added and nothing moves except what is described.
+Setting held throughout: her window, seen straight on at eye level, on a bright day. A plain flat cobalt blue wall with no bricks and no lines; a cream window frame with three small panes across the top; behind her a warm brown room with a lamp on a low bookshelf at the left. On the stone ledge, from left to right: the pigeon, the small hatch outlined in the stone, the round red button. All of this stays exactly as drawn from the first frame to the last; nothing is added and nothing moves except what is described. The hatch stays shut until the red button is pressed. When it opens it drops downward like a trapdoor, leaving a dark square hole in the ledge; it never lifts up like a lid.
 
 Transition in: the clip opens on paper: the pink letter is already in her hands, still folded, and the pigeon's leg is already held out. Her small polite smile is already in place. No settling in.
 
-[0:00–0:03] Medium shot, static. She lets go of the bottom of the letter and it drops open like an accordion, fold after fold after fold, spilling across the ledge and down the wall. Her eyes follow it down, and down, and down, and her smile sinks with it. An enormous bored yawn takes over her whole face and body.
-[0:03–0:05] She notices the pigeon, gives it a quick bright smile and pats its cap. Already turning away, she presses the red button with one finger: the small hatch flips open, slurps the whole long letter in like a noodle, and snaps shut. The pigeon, right beside it, does not move. She slides the window down and walks away; behind the glass the room is empty.
-[0:05–0:07.5] The window hits the ledge and everything stops dead. The camera pushes in slowly and straight on toward the pigeon at the left end of the ledge. Leg still out, beak closed, a blank stare straight ahead; it does not move. Its own shadow swings around its foot like the hand of a sundial, again and again, days passing in seconds. Snowflakes begin to fall; a neat little pile of snow grows on its cap and a thin line of snow settles along the ledge.
-[0:07.5–0:08] Transition out: the push-in arrives at the framing of the end frame and stops. The pigeon blinks once. The leg stays out. Complete stillness, only a few snowflakes falling. Hold.
+[0:00–0:01.2] Medium shot, static. She lets go of the bottom of the letter and it drops open like an accordion, fold after fold after fold, down across the ledge, over its edge and on down the wall, out of the bottom of the frame. She still holds the top end in one hand.
+[0:01.2–0:02.6] The letter stops swinging. She freezes, the polite smile stuck on her face, her eyes wide. Her eyes travel slowly all the way down the letter and all the way back up. One slow blink. Nothing else moves.
+[0:02.6–0:04] The smile slides off her face. A yawn creeps up on her, grows, and takes over her whole face and body: head tipping back, mouth wide open, her free hand patting her mouth.
+[0:04–0:04.8] She notices the pigeon still waiting, gives it a quick bright smile and pats its cap once.
+[0:04.8–0:05.6] The hatch is still shut and the letter still hangs from her hand. She reaches across with her free hand and presses the red button with one finger. Click.
+[0:05.6–0:06.6] Only now, as the button goes down, the hatch drops open. She lets go of the letter over the hole: the top end falls in first and the whole long letter races down after it, its tail whipping up over the edge of the ledge and vanishing into the hole, like a tape measure snapping back. The hatch swings shut, flush with the ledge. The pigeon, right beside it, does not move.
+[0:06.6–0:07.2] She slides the window down and walks away without looking back; behind the glass the room is empty.
+[0:07.2–0:08.6] The window hits the ledge and everything stops dead. The camera pushes in slowly and straight on toward the pigeon at the left end of the ledge. Leg still out, beak closed, a blank stare straight ahead; it does not move. Its own shadow swings around its foot like the hand of a sundial, days passing in seconds. Snowflakes begin to fall; a neat little pile of snow grows on its cap and a thin line of snow settles along the ledge.
+[0:08.6–0:09] Transition out: the push-in arrives at the framing of the end frame and stops. The pigeon blinks once. The leg stays out. Complete stillness, only a few snowflakes falling. Hold.
 
-Sound: no music, sound effects only. A soft rustle of folded paper on the first frame, then paper unfolding faster and faster, one long theatrical yawn, a button click, a slurp, the hatch clunking, the window thudding shut. After the thud, silence with a light wind until the last frame.
+Sound: no music, sound effects only. A soft rustle of folded paper on the first frame, then paper unfolding faster and faster, then silence while she stares. One long theatrical yawn. One click of the button, then the hatch dropping open with a clunk, a fast paper zip, the hatch shutting, the window thudding shut. After the thud, silence with a light wind until the last frame.
 ```
 
-### 第 3 段 · 花生 · Clip 3 · The peanut（10 s，B → H）
+### 第 3 段 · 花生 · Clip 3 · The peanut（13 s，B → H）
 
 ```
-Clip 3 · His Window, the Peanut · 0:22–0:32
+Clip 3 · His Window, the Peanut · 0:23–0:36
 
-Length: 10 s · Format: vertical 9:16
+Length: 13 s · Format: vertical 9:16
 Start frame: [插入 B 帧]
 End frame: [插入 H 帧]
 References: none
@@ -503,22 +510,26 @@ Setting held throughout: his window, seen straight on at eye level, on a bright 
 
 Transition in: the clip opens at full energy with no wind-up: his arms are already thrown wide and his grin is already at its biggest. The pigeon stands side-on on the sill, perfectly still, looking up at him.
 
-[0:00–0:02] Medium shot, static. He lifts one of its legs, then the other, then both wings at once: nothing. With each check his eyebrows climb higher and the grin freezes a little more.
-[0:02–0:04] He turns the pigeon upside down and gives it one hopeful shake, like a piggy bank. The cap falls off and one peanut drops out, bounces on the sill and stops. The camera eases in on his face: he stares at the peanut and his jaw drops. The pigeon hangs upside down, deadpan, completely unbothered. The peanut stays where it landed until the end of the clip.
-[0:04–0:06] The camera eases back. He sets the pigeon upright. It puts its cap back on and spreads both wings in a shrug. His whole body goes limp and he folds over the sill like a wet towel, arms dangling. One beat of dead stillness.
-[0:06–0:07.5] He springs back up, eyes blazing with a new idea, and hauls up from behind the sill a giant pink heart-sealed envelope, already written and sealed, its long side about half the width of the sill. He stands it on its short end beside the pigeon, almost twice the pigeon's height, and ties it to the pigeon's leg with a short red string.
-[0:07.5–0:09] The camera eases in on the pigeon and the envelope. Nothing else moves. The pigeon slowly tilts its head back and looks up, and up, to the top of the envelope towering over it. It holds that look for one full beat, deadpan. One small gulp.
-[0:09–0:10] Transition out: the pigeon heaves into the air like an overloaded cargo plane, cheeks puffed, the envelope swinging below it, and labours from left to right out of the right edge of the frame. The camera eases back to the framing of the end frame. He leans after it to the right, both fists clenched at his chest, eyes following it, glowing with hope; only the peanut is left on the sill. Hold.
+[0:00–0:02.2] Medium shot, static. His arms come down and he searches the pigeon for a reply. He lifts one of its legs: nothing. The other leg: nothing. Both wings: nothing. With each check his eyebrows climb higher and the grin freezes a little more.
+[0:02.2–0:03.6] He picks the pigeon up in both hands, turns it upside down and gives it one hopeful shake, like a piggy bank. The cap falls off and lands on the sill. Then one big peanut, which was under the cap, drops out after it, bounces on the sill and stops.
+[0:03.6–0:04.6] The camera eases in on his face. Still holding the pigeon upside down, he stares at the peanut and his jaw drops. The pigeon hangs there, deadpan, completely unbothered.
+[0:04.6–0:06.2] The camera eases back. He sets the pigeon back on its feet where it stood. It picks its cap up off the sill with one wing, puts it on, and spreads both wings in a shrug. The peanut stays on the sill by its feet and is never touched again.
+[0:06.2–0:07.2] His whole body goes limp and he folds over the left half of the sill like a wet towel, arms dangling. One beat of dead stillness.
+[0:07.2–0:08.4] He springs back up, eyes blazing with a new idea, ducks down behind the sill and hauls up a giant pink envelope, already written and sealed with a red heart, its long side about half the width of the sill. He stands it on its short end on the left half of the sill, right in front of the pigeon's beak, holding it steady from behind. It is almost twice the pigeon's height.
+[0:08.4–0:09.2] A short red string is already tied to the envelope. He loops the other end around the pigeon's leg and pulls it tight.
+[0:09.2–0:10.6] The camera eases in on the pigeon and the envelope. Nothing else moves. The pigeon slowly tilts its head back and looks up, and up, to the top of the envelope towering over it. It holds that look for one full beat, deadpan. One small gulp.
+[0:10.6–0:12.3] The camera eases back. The pigeon turns around to face right and flaps with all its strength, cheeks puffed. It rises; the string snaps tight and drags the envelope up off the sill after it, swinging below it like cargo under an overloaded plane. Sinking and heaving, it labours to the right and out of the right edge of the frame.
+[0:12.3–0:13] Transition out: he leans out after it to the right, both fists clenched at his chest, eyes following it, glowing with hope. The shot rests on the framing of the end frame; only the peanut is left on the sill. Hold.
 
-Sound: no music, sound effects only. Silence on the first frame, then small rustles with each check, one shake, the peanut bouncing, tok, tok; a wet flop as he folds; a heavy thump of paper; one beat of silence, a tiny gulp; then slow, straining wing beats that keep going at full level through the last frame, moving away to the right.
+Sound: no music, sound effects only. Silence on the first frame, then a small rustle with each check, one shake, the cap landing, the peanut bouncing, tok, tok; a wet flop as he folds; a heavy thump of paper; the string pulled tight; one beat of silence, a tiny gulp; then slow, straining wing beats that keep going at full level through the last frame, moving away to the right.
 ```
 
-### 第 4 段 · 情书山 · Clip 4 · The mountain（12 s，D → E）
+### 第 4 段 · 情书山 · Clip 4 · The mountain（15 s，D → E）
 
 ```
-Clip 4 · Her Window, Then Underground · 0:32–0:44
+Clip 4 · Her Window, Then Underground · 0:36–0:51
 
-Length: 12 s · Format: vertical 9:16
+Length: 15 s · Format: vertical 9:16
 Start frame: [插入 D 帧]
 End frame: [插入 E 帧]
 References: none
@@ -528,18 +539,24 @@ Vertical 9:16 2D animation in exactly the flat editorial illustration style of t
 The woman: long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring. Bright, charming and breezy, never mean.
 The pigeon: one plump, round white carrier pigeon with white wings, orange beak and legs and a blue postman's cap; it uses its wings like arms. It is the only bird: no other birds anywhere.
 
-Setting held throughout: two connected places, both in bright clear light. Above ground: her open window in the flat cobalt blue wall on the right side of the frame, slightly angled, a dim room behind her; on her stone ledge a small hatch outlined in the stone at the left and a round red button at the right; open blue sky above the street on the left, the skyline small and low. Below ground, directly under it: the city cut open like a flat cross-section, pale sandy earth, one silver subway train with a blue stripe, thin red tubes, and a vast peach-coloured cavern holding a mountain of love letters. The hatch leads into one of the red tubes and can swallow anything, however big.
+Setting held throughout: two connected places, both in bright clear light. Above ground: her open window in the flat cobalt blue wall on the right side of the frame, slightly angled, a dim room behind her; on her stone ledge a small hatch outlined in the stone at the left and a round red button at the right; open blue sky above the street on the left, the skyline small and low. Below ground, directly under it: the city cut open like a flat cross-section, pale sandy earth, one silver subway train with a blue stripe, thin red tubes, and a vast peach-coloured cavern holding a mountain of love letters. The hatch leads into one of the red tubes and can swallow anything, however big. It stays shut until the red button is pressed. Then its panel falls away downward, out of sight below the ledge, like a floor giving way; no panel ever rises above the ledge.
 
 Transition in: the clip opens in mid-flight: the pigeon is already in the lower left of the frame, wings straining, still travelling from left to right, the giant pink envelope hanging below it on its red string. She is already in the middle of a long, slow sip of coffee.
 
-[0:00–0:03] Medium-wide shot, static. The pigeon labours toward her like an overloaded cargo plane: it sinks, flaps wildly, heaves itself back up, sinks again. Over the rim of her cup her eyes follow it down, up, down. Her eyebrows lift, her eyelids drop halfway: what is this man writing now. She finishes the sip, rolls her eyes and turns her face away to the right.
-[0:03–0:05.5] The pigeon heaves itself up over the edge of the ledge and crash-lands on the small hatch in a puff of dust. The giant envelope swings up after it and flops down flat on top of it, hiding it completely and leaving the red button clear; only one orange leg sticks out on the side facing us, waving. She does not look at any of it. Eyes still turned away, face blank and lazy, she plants her elbow squarely on the red button, on purpose, and leans on it. The hatch flips open: the pigeon drops straight through, eyes going wide, and the string on its leg yanks the giant envelope, still sealed, down after it, crumpling through the small opening like a handkerchief through a ring. The hatch snaps shut.
-[0:05.5–0:06.5] She slides the window shut without a glance as the camera drops after them, down the side of the building, through the pavement and into the cross-section. They shoot down a red tube, shown in cutaway, the pigeon on its back holding its cap on, the camera racing alongside past the subway train.
-[0:06.5–0:10] The tube spits them out of its open mouth into the cavern. The pigeon lands on the summit in a puff of paper and the giant envelope plants itself upright beside it. The camera swoops in to a medium shot. The pigeon sits up, dusts itself off with both wings, sags in one long sigh, then sticks one leg straight out and stares ahead, deadpan. Hold one beat.
-[0:10–0:11] The camera cranes up and back in one smooth move, past the tube mouths, the subway train and the layers of earth to the street above.
-[0:11–0:12] Transition out: the camera settles on the end frame and stops: the street and the two buildings on top, him tiny at his window with his chin in his hand, the pigeon tiny on the summit with its leg still out. Everything is still except one letter fluttering down out of another tube. Hold for the full second, no fade.
+[0:00–0:02] Medium-wide shot, static. The pigeon labours toward her like an overloaded cargo plane: it sinks, flaps wildly, heaves itself back up, sinks again. Over the rim of her cup her eyes follow it down, up, down.
+[0:02–0:03.2] She lowers the cup an inch. Her eyebrows lift, her eyelids drop halfway, a long bored breath out through her nose: what is this man writing now. She rolls her eyes and turns her face away to the right.
+[0:03.2–0:04.4] With one last desperate heave the pigeon clears the edge of the ledge, and the envelope swings up on its string in an arc over the pigeon's head. The pigeon has no strength left and drops flat onto the closed hatch in a puff of dust. The envelope comes down flat on top of it and hides it completely. It covers the hatch and stops short of the red button.
+[0:04.4–0:05.2] Everything lies still except one orange leg, sticking out from under the envelope on the side facing us, waving. Her face is still turned away. She takes another lazy sip.
+[0:05.2–0:06] The hatch is still shut. Without looking, she lifts the elbow that is resting beside the red button and plants it squarely on the button, on purpose, and leans on it. Click.
+[0:06–0:07] Only now, as the button goes down, the hatch panel falls away beneath the pigeon and the floor is simply gone. The pigeon falls straight through the hole, eyes going wide. The string on its leg snaps tight and yanks the giant envelope, still sealed, down after it, crumpling through the small hole like a handkerchief through a ring. The hatch swings shut.
+[0:07–0:07.7] With her free hand she slides the window down without a glance, the cup still in her other hand.
+[0:07.7–0:09] The camera drops: down the side of the building, through the pavement and into the cross-section, where it catches up with them inside a red tube shown in cutaway. The pigeon shoots down on its back, holding its cap on with one wing, the envelope squashed into a tight pink roll behind it. The red string has slipped off its leg. The tube passes behind the subway train.
+[0:09–0:10.3] The tube spits the pigeon out of its open mouth and it lands on its back on the summit of the letter mountain in a puff of paper. Then the envelope pops out after it, springs flat again in mid-air and plants itself upright in the pile right beside the pigeon.
+[0:10.3–0:12.8] The camera swoops in to a medium shot. One thing at a time: the pigeon sits up; it dusts itself off with both wings; its whole body sags in one long sigh; it stands up and sticks one leg straight out. It stares ahead, deadpan. Hold one beat.
+[0:12.8–0:14] The camera pulls straight back, wider and wider, the pigeon staying in the picture and getting smaller: the tube mouths come into frame, then the subway train, the layers of earth, and at last the street and the two buildings on top.
+[0:14–0:15] Transition out: the camera settles on the end frame and stops: him tiny at his window with his chin in his hand, her window shut, the pigeon tiny on the summit with its leg still out. Everything is still except one letter fluttering down out of another tube. Hold for the full second, no fade.
 
-Sound: no music, sound effects only. Slow, straining wing beats already at full level on the first frame, one long lazy sip, a heavy thump, a button click, a loud clunk; one long sliding whoosh dropping in pitch; a soft paper poof; one small sigh. Complete silence from the pull-back to the last frame.
+Sound: no music, sound effects only. Slow, straining wing beats already at full level on the first frame, one long lazy sip, a heavy thump of paper, another small sip, one click of the button, then the hatch dropping open with a clunk, a fast crumple of paper, the window sliding shut; one long sliding whoosh dropping in pitch; a pop out of the tube, a soft paper poof; one small sigh. Complete silence from the pull-back to the last frame.
 ```
 
 ## 第 1 段第一条 Draft 的复盘 · Clip 1, first draft (2026-12-22)
@@ -570,8 +587,140 @@ Two smaller faults, also fixed in the prompt: the letter he read out of the blue
 做得好的：画风没跑，全程只有一只鸟，撞玻璃、亲信和甩镜头都成立，最后停在 F 帧上。
 What worked: the style held, there is one bird throughout, the splat, the kiss and the whip pan all read, and it ends on frame F.
 
-如果 14 秒的版本结尾还是被挤，再把这一段在甩镜头处切成两段。
-If the 14 s version still crushes the ending, split the clip in two at the whip pan.
+
+**第二条（14 秒，2026-12-22）**：Jackie 定用这条（文件名 `Clip_1_v2_3d0030ce.mp4`，480p，还要放大）。不用拆段。所有动作都看得见，花生那一拍从 0.4 秒变成约 1.5 秒；他读的信是蓝色的；全程一只鸟；停在 F 帧上。四处小毛病，提示词已经改好，重跑时才用得上：
+**Second take (14 s, 2026-12-22)**: Jackie chose this one (file `Clip_1_v2_3d0030ce.mp4`, 480p, still to be upscaled). No need to split. Every action reads, the peanut beat goes from 0.4 s to about 1.5 s, the letter he reads is blue, there is one bird, and it ends on F. Four small faults, already fixed in the prompt in case of a re-roll:
+
+1. 0.7–1.4 秒，鸽子正好贴在她脸前面，她吓一跳的表情被挡住。
+   0.7–1.4 s: the pigeon lands right in front of her face and hides her startled look.
+2. 4.7–5.5 秒，她写回信时皱着眉，像在使坏，不像惊喜。
+   4.7–5.5 s: she frowns as she writes and looks scheming, not thrilled.
+3. 10.1–10.3 秒，粉色长信最下面两折断开掉了，因为他写得比 F 帧里的长。
+   10.1–10.3 s: the last two folds of the pink letter break off, because he had written more than frame F shows.
+4. 11.3–13 秒，他给花生时眼皮半垂，像在得意。
+   11.3–13 s: his eyelids are half lowered as he gives the peanut, which looks smug.
+
+
+## 第 2 段第一条 Draft 的复盘 · Clip 2, first draft (2026-12-22)
+
+Jackie 的三条意见逐帧核对都成立。
+All three of Jackie's notes check out frame by frame.
+
+| 动作 | 片中时间 | 用时 |
+|---|---|---|
+| 信纸掉开 | 0.5–1.25 | 0.75 秒 |
+| 她愣住（和信纸掉开同时） | 0.75–1.25 | 0.5 秒 |
+| 哈欠 | 1.25–2.3 | 1 秒 |
+| 对鸽子笑，拍帽子 | 2.4–2.85 | 0.45 秒 |
+| 活板门自己打开，信掉进去 | 2.9–3.3 | 0.4 秒 |
+| 她按红色按钮 | 3.4–3.55 | 0.15 秒 |
+| 关窗，走开 | 3.6–4.4 | 0.8 秒 |
+| 鸽子一个人等 | 4.4–8.0 | 3.6 秒 |
+
+1. 哈欠太快：提示词没写"看到信这么长，先愣一下"这一拍，信一掉开她就打哈欠了。
+   The yawn came too fast: the prompt had no beat for her being stunned at the length, so she yawned as the letter dropped.
+2. 节奏前紧后松：她的戏 4.4 秒就演完了，鸽子独自等了 3.6 秒。
+   Rushed at the front and slack at the back: her part was over in 4.4 s and the pigeon waited alone for 3.6 s.
+3. 顺序反了，动画也不合理：活板门在 2.9 秒自己打开，信掉进去，3.4 秒她才按按钮。活板门像笔记本盖子一样往上掀，垂在窗台下面的那截信纸直接穿过了石头。
+   The order was reversed and the motion was wrong: the hatch opened by itself at 2.9 s, the letter went in, and she pressed the button at 3.4 s. The hatch lifted like a laptop lid, and the part of the letter hanging below the ledge passed straight through the stone.
+
+原因在提示词：按按钮、活板门打开、信被吸进去、关窗，四件事写在同一句里，只给了 2 秒，模型把顺序打乱了。改法：每个动作单独一拍；按按钮之前写明"活板门还关着、信还在她手里"；活板门写成向下打开的活门；她松手，信从上端掉进去，尾巴像卷尺一样缩进去。鸽子独自等的时间从 3.6 秒减到约 1.8 秒。总长 9 秒。
+The cause was the prompt: pressing the button, the hatch opening, the letter being sucked in and the window closing were all in one sentence with 2 s between them, and the model shuffled them. The fix: one beat per action; before the press the prompt states that the hatch is still shut and the letter still in her hand; the hatch is a trapdoor that drops downward; she lets go, the letter falls in top first and its tail snaps in like a tape measure. The pigeon's wait alone goes from 3.6 s to about 1.8 s. 9 s in all.
+
+第 4 段也有"按按钮，活板门打开"，同样的两句保险已经加进去了。
+
+**第二条（9 秒，2026-12-22）**：Jackie 定用这条（文件名 `Video_d07fba18.mp4`，480p，还要放大）。她说的三处都解决了。
+**Second take (9 s, 2026-12-22)**: Jackie chose this one (file `Video_d07fba18.mp4`, 480p, still to be upscaled). All three of her notes are fixed.
+
+| 动作 | 片中时间 | 用时 |
+|---|---|---|
+| 信纸掉开 | 0.5–1.1 | 0.6 秒 |
+| 愣住 | 1.1–2.4 | 1.3 秒 |
+| 哈欠 | 2.5–3.8 | 1.3 秒 |
+| 对鸽子笑，拍帽子 | 4.0–4.5 | 0.5 秒 |
+| 按红色按钮，活板门还关着 | 4.8 | 0.1 秒 |
+| 活板门打开，信从上端进去，尾巴甩进去 | 4.9–5.5 | 0.6 秒 |
+| 关窗，走开 | 5.8–6.7 | 0.9 秒 |
+| 鸽子一个人等，开始下雪 | 6.8–9.0 | 2.2 秒 |
+
+剩下一处和提示词不一样：活板门还是往上掀开的。这一段里不影响，信是从前面的洞掉进去的。第 4 段鸽子就躺在活板门上，往上掀会把它顶起来，所以第 4 段的提示词改成"门板往下掉，像地板突然没了"。
+One thing still differs from the prompt: the hatch lifts up. It does no harm here, since the letter goes in through the hole in front of it. In clip 4 the pigeon lies on the hatch and a lifting lid would throw it up, so that prompt now says the panel falls away like a floor giving way.
+Clip 4 has the same press-then-open moment, and the same two safeguards are now in it.
+
+## 第 1、3、4 段的逻辑检查 · Logic check of clips 1, 3 and 4 (2026-12-22)
+
+两条 Draft 之后，按同一个标准把还没生成的提示词逐个动作走了一遍。时长：第 3 段 10 秒变 13 秒（Jackie 已同意），第 4 段 12 秒变 15 秒（Jackie 已同意），全片约 51 秒。
+After two drafts, every action in the prompts not yet generated was walked through against the same standard. Lengths: clip 3 from 10 s to 13 s (Jackie agreed), clip 4 from 12 s to 15 s (Jackie agreed), about 51 s in all.
+
+| 段 | 原来的问题 | 改成 |
+|---|---|---|
+| 1 | 花生在嘴里，怎么到头顶没写 | 用翅膀掀起帽子，把花生从嘴里往上一抛，落在头顶，再盖上帽子 |
+| 1 | 他读完的蓝色信纸没有下落 | 先装回信封，再把信封塞进领口 |
+| 3 | 帽子掉了，没写掉在哪，后面却"戴回去" | 帽子掉在窗台上，鸽子用翅膀捡起来戴好 |
+| 3 | 花生和帽子一起掉，看不出花生藏在帽子里 | 帽子先掉，花生跟着从里面滚出来 |
+| 3 | 大信立在哪没写，会挡住鸽子或者没地方放 | 立在窗台左半边，正对鸽子的嘴，他从后面扶着 |
+| 3 | 鸽子面朝左，却要往右飞出去 | 先转身朝右，再起飞 |
+| 3 | 大信怎么离开窗台没写 | 鸽子升起来，红线绷直，把信从窗台上拽起来 |
+| 4 | 大信吊在鸽子下面，却落在鸽子上面 | 最后一扑把信甩过头顶，鸽子先摔下去，信再盖下来 |
+| 4 | 按按钮和活板门打开写在同一拍 | 分成两拍，按之前写明活板门还关着 |
+| 4 | 关窗和镜头下坠同时发生，关窗会看不见 | 先关窗，镜头再往下掉 |
+| 4 | 大信那么大，怎么进细管子没写 | 被挤成一卷跟在后面，出管口再弹平 |
+| 4 | 红线一直拴在腿上，尾帧里却没有 | 在管道里就从腿上滑脱 |
+| 4 | 鸽子坐着就伸腿 | 先站起来，再伸腿 |
+| 4 | "镜头升过管口、地铁回到街面"会把鸽子甩出画面，和尾帧矛盾 | 镜头一直往后拉，鸽子留在画面里越来越小 |
+
+## 第 3 段第一条的复盘 · Clip 3, first take (13 s, 2026-12-22)
+
+Jackie 定用这条（文件名 `Video_aa60295a.mp4`，480p，还要放大；合并时把 8.2–10.4 秒加快）。
+Jackie chose this one (file `Video_aa60295a.mp4`, 480p, still to be upscaled; speed up 8.2–10.4 s when joining).
+
+| 动作 | 片中时间 |
+|---|---|
+| 张开双臂，查两条腿、两边翅膀 | 0.0–2.6 |
+| 倒过来晃，帽子掉，花生掉 | 2.7–3.6 |
+| 盯着花生，下巴掉下来 | 3.8–4.7 |
+| 放回鸽子，他瘫倒，鸽子戴帽子、摊翅膀 | 4.8–6.3 |
+| 弹起来，搬出大信，立好 | 6.4–7.5 |
+| 把红线系到鸽子腿上 | 7.6–8.1 |
+| 鸽子抬头看大信，停住 | 8.2–10.4 |
+| 鼓腮，转身，起飞，大信被拽走，飞出画面 | 10.5–12.7 |
+| 他握拳目送，窗台上只剩花生 | 12.4–13.0 |
+
+三处要知道 · Three things to know:
+
+1. 鸽子抬头那一拍约 2.2 秒，比写的长，抬头幅度又不大，略拖。合并时把 8.2–10.4 秒加快到约 1.4 秒就行，不用重跑。
+   The pigeon's look up lasts about 2.2 s, longer than written, and the tilt is small, so it drags a little. Speed up 8.2–10.4 to about 1.4 s when joining; no re-roll.
+2. 逐帧看，花生是从嘴边掉出来的，不是从头顶。正常速度下只看到帽子和花生先后掉下来。
+   Frame by frame the peanut leaves from the beak, not the top of the head. At normal speed one only sees the cap and then the peanut fall.
+3. 大信的长边约是鸽子身长的 3.3 倍，D 帧里约 2 倍。切到第 4 段时信会显得小一些；景别同时从中景变成中广景，不容易注意到。
+   The letter's long side is about 3.3 times the pigeon's length here and about twice in frame D. It looks smaller after the cut to clip 4; the shot also widens there, which hides most of it.
+
+## 第 4 段第一条的复盘 · Clip 4, first take (15 s, 2026-12-22)
+
+Jackie 定用这条（文件名 `Video_3bc97e51.mp4`）。
+Jackie chose this one (file `Video_3bc97e51.mp4`).
+
+| 动作 | 片中时间 |
+|---|---|
+| 鸽子吃力地飞，她边喝边跟着看 | 0.0–2.0 |
+| 放下杯子，翻白眼，把脸转开 | 2.0–3.1 |
+| 信甩过头顶，鸽子摔在活板门上，信盖下来 | 3.0–3.7 |
+| 静止，一条腿露在外面，她又喝一口 | 3.7–4.8 |
+| 手肘压下按钮，门板往下掉 | 5.2 |
+| 鸽子掉下去，大信皱成一团被拽进去 | 5.3–5.8 |
+| 关窗 | 6.0–6.8 |
+| 镜头往下掉，红色管道，地铁 | 6.9–8.5 |
+| 鸽子落到山顶，信弹出来插好 | 8.6–9.6 |
+| 坐起来，拍灰，叹气，站起来伸腿 | 10.0–12.6 |
+| 镜头往后拉，停在 E 帧 | 12.7–15.0 |
+
+她转开脸以后没有再看信；活板门这次是往下掉的；鸽子一直留在画面里。480p 里远处的他只剩一小块深色，放大以后如果还糊，最后一秒可以用 E 帧原图盖上。
+Once she turns away she never looks at the letter; the hatch does fall downward; the pigeon stays in the picture. At 480p the man far off is only a small dark shape; if the upscale does not bring him back, frame E can cover the last second.
+
+## 粗剪 · Rough cut (2026-12-22)
+
+四段 480p 直接硬切，第 3 段 8.25–10.4 秒加快到 1.4 秒，全长 50.3 秒。没有音乐，没有片尾卡。
+The four 480p takes with hard cuts; 8.25–10.4 s of clip 3 sped up to 1.4 s; 50.3 s in all. No music, no end card.
 
 ## 转场总表 · Cut by cut
 
@@ -610,10 +759,44 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 - 每条出来先数鸟，再看脸有没有往迪士尼或吉卜力跑。
   In every take count the birds first, then check that the faces have not drifted toward Disney or Ghibli.
 
-## 片尾和封面 · End card and cover（候选，未定 · candidates, not decided）
+## 片尾和封面 · End card and cover (2026-12-22)
 
-- 片尾词条 · End card: ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting."
-- 封面画面 · Cover image: G 帧，鸽子在关着的窗外伸着腿，帽子上一小堆雪。
-  Frame G: the pigeon outside the closed window, leg out, a little pile of snow on its cap.
-- 封面那一行 · Cover line: "still waiting on that reply" / "read. no reply."
-- YouTube 标题 · YouTube title: `What Ghosting Looks Like | Dating, Explained Ep. 3`
+## 成片 · Finished film (2026-12-22)
+
+四段高清齐了（1086x1918，24 fps），用 `ep03/post/assemble.py` 拼成 1080x1920，51.3 秒。Jackie 定稿：用带配乐的版本（`EP03_Ghosting_music_1080x1920.mp4`）。不加字幕（Jackie：没有对白，不需要）。
+All four HD clips are in (1086x1918, 24 fps) and joined with `ep03/post/assemble.py` into 1080x1920, 51.3 s. Approved by Jackie with the score (`EP03_Ghosting_music_1080x1920.mp4`). No subtitles (Jackie: there is no dialogue, they are not needed).
+
+- 配乐是为这集写的原创曲 · The score is original, written for this episode: `ep03/post/score.py` (曲谱 · the notes)，`ep03/post/mix.py` (混音 · the mix, about -16 LUFS)。音色 · Instruments: FluidR3 GM, MIT licence.
+  他的信是一句往上的提问，她的回信是往下的回答；第二封的回答被关窗切断，第三封换成大号，结尾单簧管把提问再吹一遍，没有回答。
+  His letter is a rising question and her reply a falling answer; the window cuts the second answer off, the third question moves to a tuba, and at the end a clarinet asks it once more with no answer.
+- 第 3 段 8.25–10.4 秒加快到 1.4 秒；第 2 段音量降 4 分贝。
+  8.25–10.4 s of clip 3 sped up to 1.4 s; clip 2 brought down by 4 dB.
+- 最后的全景里，他和鸽子的脸在放大后没了五官，用 E 帧补回来（`ep03/post/clip4_end_patch.png`）；最后一帧多留 13 帧，让揭示完整停够 1 秒。
+  In the final wide shot the upscale lost the man's and the pigeon's faces; they come back from frame E (`ep03/post/clip4_end_patch.png`), and the last frame is held 13 frames longer so the reveal stays clear for 1 s.
+
+- 封面 · Cover: Jackie 选了 C · chose C. `ep03/post/EP03_cover.png`, frame D (she sips her coffee, the giant letter flies in), "still waiting on that reply". A 和 B 留在 · A and B are kept in `ep03/post/cover_options/`.
+- 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting." 0.3 秒淡入，停 0.5 秒（Jackie，2026-12-22）· fades in over 0.3 s, holds 0.5 s.
+- 排版数值 · Layout values: `ep03/post/cover_params.json`, `ep03/post/endcard_params.json`
+
+## 发布 · Publishing (2026-12-22)
+
+One shared Metricool post for all three platforms, same as EP1 and EP2. The YouTube title goes in its own field.
+
+**YouTube 标题 · YouTube title**
+```
+What Ghosting Looks Like | Dating, Explained Ep. 3
+```
+
+**文案 · Caption**
+```
+this is what ghosting feels like. everything was fine, and then one day nobody wrote back.
+
+Dating, Explained is an animated series that puts a name to the patterns of modern dating, from the team behind Bondary.
+```
+
+**标签 · Hashtags**
+```
+#ghosting #situationship #datinginyour30s #datingstories #animatedseries
+```
+
+核实情况 · Verification: the set follows EP1's, which Jackie prefers (2026-12-22): #situationship in place of #datinglife. #ghosting and #animatedseries not checked; the other three were checked for earlier episodes.
