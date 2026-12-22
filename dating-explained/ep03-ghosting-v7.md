@@ -161,22 +161,22 @@ The style leans elegant, so the big expressions have to be pushed in every frame
 
 ## 画面 · Frames（8 张 · eight）
 
-每一段都有首帧和尾帧。这些都是图生图的提示词：挂上参考图，只写这一张里有什么。先只出 A，A 满意了再出其他的。
-Every clip has a start and an end frame. All of these are image-to-image prompts: attach the reference and describe only what is in this frame. Make A first and alone; go on to the others once A is right.
+每一段都有首帧和尾帧。这些都是图生图的提示词。同一个地方的图，一律写成"和参考图一模一样，只改这几处"，把不能变的细节一样一样点名；不让模型换机位，近景靠裁切，拉远靠向外补画。
+Every clip has a start and an end frame. All of these are image-to-image prompts. Frames of the same place are always written as "identical to the reference, change only these things", naming each detail that must not change; the model is never asked to move the camera, a closer shot is a crop and a wider one is an extension of the same picture.
 
 | 帧 | 用在 | 挂哪张图 |
 |---|---|---|
 | A 两扇窗（已出，`ep03/frame-A.webp`） | 第 1 段首帧 | 画风参考图 `ep03/style-ref.webp` |
 | F 他写完信 | 第 1 段尾帧 | B |
-| C 她的窗 | 第 2 段首帧 | A |
-| G 雪里的鸽子 | 第 2 段尾帧，也是封面 | C |
+| C 她的窗（已出，`ep03/frame-C.webp`） | 第 2 段首帧 | A |
+| G 雪里的鸽子 | 第 2 段尾帧，也是封面 | C（只改五处），出图后裁切 |
 | B 他的窗 | 第 3 段首帧 | A |
 | H 他目送大信 | 第 3 段尾帧 | B |
-| D 她看着大信飞来 | 第 4 段首帧 | A |
+| D 她看着大信飞来 | 第 4 段首帧 | C（她的窗，原样）和 A（天空） |
 | E 情书山 | 第 4 段尾帧 | A（画风）和 `ep03/frame-E-layout.webp`（构图） |
 
-出图顺序：A，然后 B、C、D、E，然后 F、G、H。
-Order: A, then B, C, D and E, then F, G and H.
+出图顺序：A，然后 B、C、E，然后 D、G（都挂 C）和 F、H（都挂 B）。
+Order: A, then B, C and E, then D and G (both from C) and F and H (both from B).
 
 如果想少出几张：F 和 H 可以不出，对应那段的 End frame 留空。G 建议出，它是全片最要紧的一个画面。
 To make fewer images: F and H can be skipped, leaving that clip's end frame empty. G is worth making, since it is the most important picture in the film.
@@ -250,25 +250,36 @@ The stone ledge outside her window, the small hatch outlined on it and the red b
 The man is not in the frame. Exactly one bird. No text.
 ```
 
-### D · 她看着大信飞来 · She watches the giant letter coming（挂 A · attach A）
+### D · 她看着大信飞来 · She watches the giant letter coming（挂 C 和 A · attach C and A）
+
+她的窗要和 C 帧一模一样，所以这一张是把 C 拉远、向左补出天空，窗本身不重画。
+Her window has to be identical to frame C, so this frame zooms out from C and extends it to the left with sky; the window itself is not redrawn.
 
 中文：
 ```
-画风、颜色、人物和鸽子和参考图完全一致。构图换成下面这样。
-竖版 9:16，明亮的白天。中广景：右边钴蓝色的楼和她的窗占画面右边约四成，左边六成是街道上空的天蓝色天空，下方是远处的天际线。街对面那栋奶油色的楼不在画面里。
-窗户敞开着。同一个女人（黑色长发，齐刘海，黑色高领毛衣，红围巾，金色耳环）懒洋洋地趴在窗口，一只手托着腮，另一只手把咖啡杯端在嘴边，手肘搭在窗台右端，紧挨着红色按钮。她眼皮半垂，百无聊赖，眼睛越过杯沿看着左边飞过来的鸽子。她手里没有信，没有笔。
-她的石窗台、细线勾出的小活板门和窗台右端的红色按钮，大小和位置都和参考图一模一样；窗台上是空的。
-画面左边缘的半空中，同一只白色信鸽（蓝色邮差帽）正吃力地飞过街道朝这边来，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得比窗台还低。
-只有这一只鸟，没有男人，没有文字。
+挂两张参考图。图 1（C 帧）是她的窗。图 1 里的一切都原样保留，还是正面平视：没有砖缝、没有线条的纯色钴蓝墙面，顶上横着三个小格子的奶油色窗框，石窗台，细线勾出的活板门，红色按钮，屋里的台灯、书架和墙上那块方形的光，还有她的脸、头发、围巾、耳环和衣服。不要重新设计其中任何一样，不要添加细节。图 2（A 帧）提供天空、远处的天际线和鸽子飞行时的样子。
+
+从图 1 拉远，把画面向左边延伸。竖版 9:16。图 1 里整扇窗连同窗台缩小，放在画面右边约 45% 的位置。它左边的钴蓝色墙面以一条笔直的竖边结束，画面左半边是街道上空的天蓝色天空，低处是远处小小的天际线，和图 2 一样。画面里没有别的楼。
+
+只改下面三处：
+1. 她手里没有信了。她懒洋洋地趴在窗口，一只手托着腮，另一只手把咖啡杯端在嘴边，手肘搭在窗台上，紧挨着红色按钮。她眼皮半垂，百无聊赖，眼睛越过杯沿看着从左边飞过来的鸽子。
+2. 鸽子不在窗台上了。窗台是空的。
+3. 画面左边缘的天空里，同一只戴蓝帽子的白色信鸽正朝她飞来，样子按图 2 里飞行时的画法，扑着翅膀，腮帮鼓起；它腿上用短红线挂着一封比它大两倍的粉色信封，封口是一颗大红心，把它坠得比窗台还低。
+
+整个画面里只有这一只鸟。没有男人。没有文字。
 ```
 English:
 ```
-Exactly the same art style, colours, character and pigeon as the reference image. Replace the composition with the following.
-Vertical 9:16, a bright day. A medium-wide shot: the cobalt blue building on the right, with her window, takes about the right 40 percent of the frame; the left 60 percent is sky-blue sky above the street, with the distant skyline low down. The cream building across the street is not in the frame.
-The window is open. The same woman (long black hair, blunt bangs, black turtleneck, red scarf, gold hoop earring) lounges in the window, chin propped on one hand, the other holding a coffee cup at her lips, her elbow resting on the right end of the ledge, right beside the red button. Her eyelids are half lowered; bored, she watches over the rim of the cup as the pigeon comes in from the left. She holds no letter and no pen.
-Her stone ledge, the small hatch outlined on it and the red button at its right end are exactly as in the reference image, the same size and position; the ledge is empty.
-In mid-air at the left edge of the frame the same white carrier pigeon (blue postman's cap) labours across the street toward her, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down below the level of the ledge.
-Exactly one bird, no man, no text.
+Use two reference images. Image 1 (frame C) is her window. Keep everything in it exactly as it is, in the same flat straight-on view: the plain flat cobalt blue wall with no bricks and no lines, the cream window frame with its three small panes across the top, the stone ledge, the outlined hatch, the red button, the room inside with its lamp, its shelf of books and the square of light on the wall, and the woman's face, hair, scarf, earring and clothes. Do not redesign any of it and do not add detail. Image 2 (frame A) gives the sky, the distant skyline and the look of the pigeon in flight.
+
+Zoom out from image 1 and extend the picture to the left. Vertical 9:16. The whole window from image 1, with its ledge, now sits smaller in the right-hand 45 percent of the frame. To the left of it the cobalt wall ends in a straight vertical edge, and the left half of the frame is open sky-blue sky above the street, with the small distant skyline low down, as in image 2. No other building is in the frame.
+
+Change only these three things:
+1. The woman no longer holds a letter. She lounges on the sill, chin propped on one hand, the other hand holding a coffee cup at her lips, her elbow resting on the ledge right beside the red button. Her eyelids are half lowered; bored, she watches over the rim of the cup as the pigeon comes in from the left.
+2. The pigeon is no longer on the ledge. The ledge is empty.
+3. In the sky at the left edge of the frame the same white pigeon in its blue cap flies toward her, drawn as it is in image 2, wings beating, cheeks puffed; hanging from its leg on a short red string is a pink envelope twice its size with a big red heart seal, dragging it down below the level of the ledge.
+
+Exactly one bird. No man. No text.
 ```
 
 ### E · 情书山 · The letter mountain（挂 A 定画风，挂构图参考图定构图 · attach A for style and the layout reference for composition）
@@ -333,22 +344,46 @@ The same white pigeon stands on the sill with one wing pressed on its blue postm
 The woman is not in the frame. Exactly one bird. No readable text.
 ```
 
-### G · 雪里的鸽子 · The pigeon in the snow（挂 C · attach C）
+### G · 雪里的鸽子 · The pigeon in the snow（两步：先在 C 上改，再裁切 · two steps: edit C, then crop）
+
+2026-12-22：第一版提示词写的是"一个鸽子的特写"，等于让模型换了机位。它把墙、窗框、窗台和鸽子全部重画了一遍，和 C 完全对不上。近景不能让模型去画，只能从同一张图里裁出来。
+On 2026-12-22 the first prompt asked for "a close-up of the pigeon", which told the model to move the camera. It redrew the wall, the window frame, the ledge and the pigeon, and nothing matched C. A close-up cannot be drawn by the model; it has to be cropped out of the same picture.
+
+第一步，挂 C 出一张和 C 取景完全一样的"下雪版"：
+Step one, attach C and make a snow version with exactly C's framing:
 
 中文：
 ```
-和参考图完全一致的画风、颜色和鸽子。竖版 9:16，明亮的白天，空中飘着几片雪花。
-镜头推到窗台上那只鸽子的特写。同一只圆滚滚的白色信鸽，戴着蓝色邮差帽，站在钴蓝色楼的石窗台上，就在细线勾出的小活板门旁边，面朝我们，一条腿笔直地向旁边伸出去，嘴微微张开，眼睛木然地直视前方。它的帽子上积着整整齐齐的一小堆雪，窗台的边上也有薄薄的一条雪。
-它身后的窗户关着，玻璃后面没有人。
-画面里没有人，只有这一只鸟，没有文字。
+这是在参考图上做修改，不是画一张新图。机位、取景和正面平视的角度完全不变，场景里的每一个细节也完全不变：没有砖缝、没有线条的纯色钴蓝墙面，顶上横着三个小格子的奶油色窗框，形状不变、下面没有托架的石窗台，细线勾出的活板门，红色按钮，还有屋里的台灯、书架和墙上那块方形的光。鸽子的位置和大小不变，圆滚滚的身体、蓝色的帽子和伸向一边的那条腿都不变。不要添加任何东西，不要重新设计任何东西。
+
+只改下面五处：
+1. 女人不在了，粉色的信也不在了。屋里没有人。
+2. 下面那扇窗关上了：窗口现在是一整块玻璃，透过玻璃隐约看得到同一个房间。
+3. 鸽子的脸：嘴闭着，眼睛木然地直视前方。不要笑，不要腮红。
+4. 雪：鸽子的帽子顶上有整整齐齐的一小堆雪；窗框顶上和窗台的前沿各有薄薄的一条雪。
+5. 空中飘着几片雪花。仍然是明亮的白天，颜色不变。
+
+整个画面里只有这一只鸟。没有人。没有文字。
 ```
 English:
 ```
-Exactly the same art style, colours and pigeon as the reference image. Vertical 9:16, a bright day, a few snowflakes in the air.
-A close-up of the pigeon on the ledge. The same plump round white pigeon in its blue postman's cap stands on the stone ledge of the cobalt blue building, just beside the small outlined hatch, facing us, one leg stuck straight out to the side, beak slightly open, staring blankly straight ahead. A neat little pile of snow sits on its cap, and a thin line of snow lies along the edge of the ledge.
-The window behind it is closed, with nobody behind the glass.
-No people. Exactly one bird. No text.
+This is an edit of the reference image, not a new picture. Keep the camera, the framing and the flat straight-on view exactly as they are, and keep every detail of the setting exactly as it is: the plain flat cobalt blue wall with no bricks and no lines, the cream window frame with its three small panes across the top, the stone ledge with the same shape and no bracket under it, the outlined hatch, the red button, and the room inside with its lamp, its shelf of books and the square of light on the wall. Keep the pigeon in the same place and at the same size, with the same round body, the same blue cap and the same leg stuck out to the side. Add nothing and redesign nothing.
+
+Change only these five things:
+1. The woman is gone, and so is the pink letter. Nobody is in the room.
+2. The lower window is shut: a pane of glass now closes the opening, and the same room is dimly visible through it.
+3. The pigeon's face: beak closed, eyes staring blankly straight ahead. No smile, no blush.
+4. Snow: a neat little pile of snow sits on top of the pigeon's cap, and a thin line of snow lies along the top of the window frame and along the front edge of the ledge.
+5. A few snowflakes are falling. It is still a bright day and the colours are unchanged.
+
+Exactly one bird. No people. No text.
 ```
+
+第二步，把这张下雪版裁成 9:16 的近景，就是 G：取左下角，宽度约为原图的六成，鸽子占画面宽度三分之一多，窗台和它下面一点墙都留着。裁切不经过模型，细节不会变。
+Step two, crop that snow version to a 9:16 close shot, which is G: the lower left, about 60 percent of the original width, the pigeon a little over a third of the frame wide, keeping the ledge and a little wall below it. A crop does not go through the model, so no detail changes.
+
+第 2 段的视频从 C 开始，到 G 结束，镜头的推近正好就是这次裁切。
+Clip 2 starts on C and ends on G, and the camera's push-in is exactly this crop.
 
 ### H · 他目送大信 · He watches the giant letter go（挂 B · attach B）
 
