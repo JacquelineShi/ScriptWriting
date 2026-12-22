@@ -6,7 +6,7 @@
 
 2026-12-22：Seedream 出的第一张 A 没有用。人脸接近参考图，但背景画细了（光束、渐变、地砖、云），构图也不对（窗在桌子后面，他身后没有空地，右下角多一把椅子）。下面是改过的 A：加回一段平涂的文字，构图写死。B 也加了同一段。
 
-2026-12-22：改过的提示词在 Seedream 里守住了平涂。提示词里原来写了"底部一条钴蓝色地板"，模型把它画成了地板下面单独一块蓝，已从提示词里删掉；图里那块蓝直接补成了米色地板，没有重新生成，存为 `ep04/frame-A.png`，Jackie 指出沙拉和胡椒罐不见了（改平涂时从提示词里删掉的），用下面的 A2 加回来，顺便补上叉子。
+2026-12-22：改过的提示词在 Seedream 里守住了平涂。提示词里原来写了"底部一条钴蓝色地板"，模型把它画成了地板下面单独一块蓝，已从提示词里删掉；图里那块蓝直接补成了米色地板，没有重新生成，存为 `ep04/frame-A.png`，Jackie 指出沙拉和胡椒罐不见了（改平涂时从提示词里删掉的），用下面的 A2 加回来，顺便补上刀叉。
 
 出图顺序：先出 A。A 满意了，再挂着 A 出 B。两张用同一个模型。
 
@@ -59,7 +59,7 @@ Vertical 9:16, one single still image.
 Change only these three things on the table. Draw them as flat and simple as the steak and the wine glasses: solid colours, no shine, no fine detail.
 1. On the woman's empty white plate: a small green salad, a few simple leaf shapes in two greens and two small red tomato pieces. The plate stays where it is.
 2. At the front of the table, in the gap between the two plates: one small grey pepper pot with a round knob on top, shorter than the wine glasses.
-3. One simple grey fork lying on the tablecloth beside each plate, on the side nearest to us.
+3. One simple grey fork and one simple grey knife lying side by side on the tablecloth in front of each plate, on the side nearest to us: two forks and two knives in all.
 
 Nothing else is added or moved. No text.
 ```
