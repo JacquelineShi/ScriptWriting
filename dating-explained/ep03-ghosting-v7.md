@@ -800,3 +800,6 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 ```
 
 核实情况 · Verification: the set follows EP1's, which Jackie prefers (2026-12-22): #situationship in place of #datinglife. #ghosting and #animatedseries not checked; the other three were checked for earlier episodes.
+
+**官网 · Website (2026-12-22)**：已上线 https://bondary.ai/patterns/ghosting/ ，视频 720x1280，5.1 MB。YouTube 链接暂时指向整个系列的播放列表，EP03 发布后换成单集链接。
+Live at https://bondary.ai/patterns/ghosting/ , film at 720x1280, 5.1 MB. The YouTube link points to the series playlist for now; swap in the episode link once EP03 is published. Added with `tools/add_explainer.py ghosting` in the Bondary-Waitlist repository.
