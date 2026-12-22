@@ -68,6 +68,26 @@ Nothing else is added or moved. No plants. No text.
 
 ---
 
+### A3 — 回到第一张，只改地板和椅子 · First take, two edits | start frame
+
+2026-12-22：Jackie 觉得平涂那几张还不如 Seedream 的第一张，除了地砖的颜色，其他都可以。改回第一张（`A-first-take.webp`），只改地板，再去掉右下角挡路的椅子。窗在他身后偏右，正对镜头，人形洞反而看得更清楚：他往右后方飞出窗外，镜头从洞里追出去，视频提示词按这个方向写。A2 和两张配色小样先放着。这张定稿后，B 要照它的画法重写，去掉"平涂"那一段。
+
+挂图：只挂 Image 1 = `dating-explained/ep04/A-first-take.webp`
+
+```
+[Image 1: first take] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the colours, the light and the shadows, the wall, the hanging lamp, the window, the sky, the clouds and the city, both people with their position, size, faces, hair, clothes, hands and expressions, the two chairs they sit on, the table and its cloth, everything on the table, the briefcase.
+
+Vertical 9:16, one single still image.
+
+Change only these two things:
+1. The floor: replace the tiles with one plain, smooth floor in a single warm light brown. No tiles, no bricks, no lines, no pattern. Keep the same shadows on it.
+2. Remove the empty brown chair in the bottom right corner. Where it was, there is only the same plain floor.
+
+Nothing else is added, moved or redrawn. No text.
+```
+
+---
+
 ### B — 妈妈怀里 · Mommy's little boy | end frame
 
 客厅。他像个大号婴儿横躺在妈妈怀里，双手刚捋平小熊围兜，露出和约会时一样的笑。望远镜在左，收线器在右，粉色脐带连着他的肚子。
