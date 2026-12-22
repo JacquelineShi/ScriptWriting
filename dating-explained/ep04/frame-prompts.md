@@ -143,3 +143,23 @@ Nothing else is added, moved or redrawn. No text.
 ```
 
 出来先看：她的两条腿和上半身对得上，一共两只脚；他的脸没有变。
+
+---
+
+### B3 — 妈妈的左手 · Her left hand | end frame
+
+2026-12-22：B 第二张（`B-second-take.webp`）腿、脐带、多余的手都改好了，男主的脸没变。Jackie 指出妈妈的左手不见了：左臂垂到他身后就断了。让她左手举着咬了一口的恐龙鸡块，正好是结尾刚喂完的动作。肚脐顺手改干净。
+
+挂图：只挂 Image 1 = `dating-explained/ep04/B-second-take.webp`
+
+```
+[Image 1: frame B] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the colours, the light, the whole room and everything in it, the mother's face, hair, clothes, legs and slippers, her right hand on his hair, the man's face, hair, suit, pose and both his hands on the bib, the pink cord.
+
+Vertical 9:16, one single still image.
+
+Change only these two things:
+1. The mother's left arm, the one on the right side of the picture, near the cord. Now it is bent at the elbow, in the same blue cardigan sleeve, and her left hand is raised in front of her chest, just below the pearl necklace and above the man's body. Between her thumb and finger she holds one small golden dinosaur-shaped chicken nugget with a bite taken out of it. The arm stays behind the pink cord and does not touch it.
+2. The man's belly button: a small, plain, skin-coloured navel with the pink cord coming out of it. No red.
+
+The mother has exactly two hands: one on his hair, one holding the nugget. The man has exactly two hands, both on the bib. Nothing else is added, moved or redrawn. No text.
+```
