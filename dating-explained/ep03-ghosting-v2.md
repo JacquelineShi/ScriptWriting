@@ -1,10 +1,10 @@
-# Dating, Explained. EP3 · Ghosting
+# Dating, Explained. EP3 · Ghosting · Version 2
 
 无对白。两扇窗之间，一只胖信鸽替他给她送情书，每次都伸出一条腿等回信。第二封，她读着读着打了个哈欠，按下窗台上的红色按钮，信掉进活板门，窗户关上。鸽子举着腿等到头顶积雪。最后它被一封巨大的情书压在下面，和信一起掉进城市地下，落在一座拆开过的情书堆成的山顶上，拍拍灰，叹口气，又伸出了腿。
 No dialogue. A plump carrier pigeon flies his love letters to her window and sticks out one leg for the reply every time. Halfway through the second letter she yawns, presses a red button on her ledge, the letter drops through a hatch and the window shuts. The pigeon holds its leg out until snow piles on its cap. In the end it is flattened under one giant love letter, falls with it down under the city and lands on top of a mountain of opened love letters, dusts itself off, sighs, and sticks its leg out again.
 
-状态 · Status (2026-12-22): 第三版，四段，约 37 秒，还没出帧。画风待定（见"画风"）。第二版（27 秒一镜到底）在 git 的 cf07adf。
-Third draft, four clips, about 37 s, no frames generated yet. Art style still open (see Art style). The second draft (one 27 s take) is at git commit cf07adf.
+状态 · Status (2026-12-22): Version 2，四段，约 37 秒，还没出帧。画风待定（见"画风"）。上一版（27 秒一镜到底）在 `ep03-ghosting-v1.md`。
+Version 2, four clips, about 37 s, no frames generated yet. Art style still open (see Art style). The previous version (one 27 s take) is `ep03-ghosting-v1.md`.
 
 ## 已经定的 · Decided
 
