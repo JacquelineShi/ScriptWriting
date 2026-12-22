@@ -49,23 +49,21 @@ Only these two people, only two chairs, nothing in the foreground. No lamp, no b
 
 ### A2 — 把桌上的东西加回来 · Table props back | start frame
 
-2026-12-22：Jackie 觉得左边三分之二全是米黄色，太单调。在原图上试了两种配色：`frame-A-blue-wall.png`（钴蓝墙，橘色地，黄灯）和 `frame-A-two-tone-wall.png`（上米下橘的墙，浅蓝地，蓝灯），等她选。两张用同一段提示词。
+2026-12-22：Jackie 觉得左边三分之二全是米黄色，太单调。在原图上试了两种配色：`A-blue-wall-clean.png`（钴蓝墙，橘色地，黄灯）和 `A-two-tone-clean.png`（上米下橘的墙，浅蓝地，蓝灯），等她选。两张用同一段提示词。第一版小样头发和桌布边缘有旧底色，Jackie 指出后重新精修；左上角的树叶按她的意思去掉了。
 
 挂图：只挂 Image 1 = 选中的那一张。
 
 ```
-[Image 1: frame A] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the flat art style and paper grain, every colour, the wall, the floor, the hanging lamp, the dark leaves in the upper left corner, the window, the sky and the buildings, both people with their position, size, faces, hair, clothes, hands and expressions, both chairs, the table and its cloth, the two wine glasses, the steak and its plate, the briefcase, the shadows.
+[Image 1: frame A] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the flat art style and paper grain, every colour, the wall, the floor, the hanging lamp, the window, the sky and the buildings, both people with their position, size, faces, hair, clothes, hands and expressions, both chairs, the table and its cloth, the two wine glasses, the steak and its plate, the briefcase, the shadows.
 
 Vertical 9:16, one single still image.
 
-Clean up the edges: around the hair, the hands, the glasses, the chairs, the tablecloth and the leaves, the wall and floor colour runs right up to each shape, with no pale outline and no gaps.
-
-Then add only these three things on the table. Draw them as flat and simple as the steak and the wine glasses: solid colours, no shine, no fine detail.
+Add only these three things on the table. Draw them as flat and simple as the steak and the wine glasses: solid colours, no shine, no fine detail.
 1. On the woman's empty white plate: a small green salad, a few simple leaf shapes in two greens and two small red tomato pieces. The plate stays where it is.
 2. At the front of the table, in the gap between the two plates: one small grey pepper pot with a round knob on top, shorter than the wine glasses.
 3. One simple grey fork and one simple grey knife lying side by side on the tablecloth in front of each plate, on the side nearest to us: two forks and two knives in all.
 
-Nothing else is added or moved. No text.
+Nothing else is added or moved. No plants. No text.
 ```
 
 ---
