@@ -763,9 +763,12 @@ All four clips ask for sound effects and no music; otherwise each gets its own t
 
 ## 成片 · Finished film (2026-12-22)
 
-四段高清齐了（1086x1918，24 fps），用 `ep03/post/assemble.py` 拼成 1080x1920，约 51.3 秒，只有音效，没有音乐。不加字幕（Jackie：没有对白，不需要）。
-All four HD clips are in (1086x1918, 24 fps) and joined with `ep03/post/assemble.py` into 1080x1920, about 51.3 s, sound effects only, no music. No subtitles (Jackie: there is no dialogue, they are not needed).
+四段高清齐了（1086x1918，24 fps），用 `ep03/post/assemble.py` 拼成 1080x1920，51.3 秒。Jackie 定稿：用带配乐的版本（`EP03_Ghosting_music_1080x1920.mp4`）。不加字幕（Jackie：没有对白，不需要）。
+All four HD clips are in (1086x1918, 24 fps) and joined with `ep03/post/assemble.py` into 1080x1920, 51.3 s. Approved by Jackie with the score (`EP03_Ghosting_music_1080x1920.mp4`). No subtitles (Jackie: there is no dialogue, they are not needed).
 
+- 配乐是为这集写的原创曲 · The score is original, written for this episode: `ep03/post/score.py` (曲谱 · the notes)，`ep03/post/mix.py` (混音 · the mix, about -16 LUFS)。音色 · Instruments: FluidR3 GM, MIT licence.
+  他的信是一句往上的提问，她的回信是往下的回答；第二封的回答被关窗切断，第三封换成大号，结尾单簧管把提问再吹一遍，没有回答。
+  His letter is a rising question and her reply a falling answer; the window cuts the second answer off, the third question moves to a tuba, and at the end a clarinet asks it once more with no answer.
 - 第 3 段 8.25–10.4 秒加快到 1.4 秒；第 2 段音量降 4 分贝。
   8.25–10.4 s of clip 3 sped up to 1.4 s; clip 2 brought down by 4 dB.
 - 最后的全景里，他和鸽子的脸在放大后没了五官，用 E 帧补回来（`ep03/post/clip4_end_patch.png`）；最后一帧多留 13 帧，让揭示完整停够 1 秒。
@@ -775,7 +778,7 @@ All four HD clips are in (1086x1918, 24 fps) and joined with `ep03/post/assemble
 - 片尾词条 · End card: `ep03/post/EP03_endcard.png`. ghosting, ghost · ing, noun, "The letter arrived. / The pigeon / is still waiting." 0.3 秒淡入，停 0.5 秒（Jackie，2026-12-22）· fades in over 0.3 s, holds 0.5 s.
 - 排版数值 · Layout values: `ep03/post/cover_params.json`, `ep03/post/endcard_params.json`
 
-## 发布 · Publishing（草稿，等 Jackie 定 · draft, waiting for Jackie）
+## 发布 · Publishing (2026-12-22)
 
 One shared Metricool post for all three platforms, same as EP1 and EP2. The YouTube title goes in its own field.
 
