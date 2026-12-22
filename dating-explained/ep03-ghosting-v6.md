@@ -39,8 +39,8 @@ Jackie, 2026-12-22:
   The splat on the glass stays. The second letter that trails down the building stays.
 - 第一封：她要先看信，看完再写回信，鸽子再送回去。不能连看都没看就回。
   The first letter: she reads it first, then writes her reply, then the pigeon carries it back. She cannot answer a letter she has not read.
-- 他收到回信的第一时间就亲信，这才表现出他的急迫。亲完再拆开读，读完再写回信。就算是夸张的讽刺喜剧，也不能没有逻辑。
-  He kisses her reply the instant he gets it; that is what shows how eager he is. After the kiss he opens and reads it, and only then writes back. Even an exaggerated satire cannot do without logic.
+- 他收到回信的第一时间就亲信，这才表现出他的急迫。亲完再拆开读，读完马上写回信，写完才把她的信塞进领口、赏鸽子花生。就算是夸张的讽刺喜剧，也不能没有逻辑。
+  He kisses her reply the instant he gets it; that is what shows how eager he is. After the kiss he opens and reads it and writes back at once; only after that does he tuck her letter into his sweater and tip the pigeon with the peanut. Even an exaggerated satire cannot do without logic.
 - 那封大信是他早就写好的，直接搬出来，不用演他写：第二封没等到回信，他手里本来就有一封。
   The giant letter is one he had already written; he just brings it out and we do not watch him write it. The second letter got no answer, so he had one ready.
 - 花生藏在帽子里：鸽子接住花生塞进帽子，后来被倒过来一晃，帽子掉了，花生滚出来。
@@ -58,8 +58,8 @@ Jackie, 2026-12-22:
 
 | | V5 | V6 |
 |---|---|---|
-| 他收到回信 | 抽出信一口气读完，再亲 | 第一时间狠狠亲一口，然后拆开一口气读完，塞进领口，赏鸽子一颗花生，马上趴下写回信，粉色信纸一折一折垂出窗外 |
-| 第 1 段怎么结束 | 他张开双臂，狂喜 | 他在奋笔疾书 |
+| 他收到回信 | 抽出信一口气读完，再亲 | 第一时间狠狠亲一口，拆开一口气读完，马上写回信，粉色信纸一折一折垂出窗外；写完把她的信塞进领口，赏鸽子一颗花生 |
+| 第 1 段怎么结束 | 他张开双臂，狂喜 | 鸽子把花生藏进帽子，按了按帽子 |
 | 第 1 段 | 10 秒 | 11 秒 |
 | 总长 | 37 秒 | 38 秒 |
 | 等你点头的六处 | 列在文件里 | 全部确认，并进了"已经定的" |
@@ -88,7 +88,7 @@ Nothing in the script is open any more. The art style follows Jackie's reference
 
 | 段 | 秒 | 发生什么 | 她对这封信 |
 |---|---|---|---|
-| 1 回信 | 0-11 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口。然后他拆开，一口气读完，眼睛越读越亮。他把信塞进毛衣领口，扔给鸽子一颗花生，鸽子接住，藏进帽子里。他抓起笔马上写回信，越写越快，粉色信纸一折一折垂出窗外。 | 从头读到尾，马上写回信 |
+| 1 回信 | 0-11 | 胖鸽子带着粉色情书全速冲过来，啪地贴在她关着的窗玻璃上，像一张白色圆饼，帽子飞起来。玻璃后面她吓得跳起来。鸽子吱地滑下来，她推开窗，它弹回圆形，帽子落回头上，一本正经伸出一条腿。她取下情书，拆开，眼睛飞快地一行一行读到底，越读脸越亮，读完双手捧脸。她抓起笔飞快地写回信，鸽子伸着腿等，脑袋跟着笔尖左右转。她把回信装进蓝色信封，挂到它腿上。镜头甩到他的窗口：他早就伸着两只手等着，一把抓过信封，第一时间狠狠亲了一口。然后他拆开，一口气读完，眼睛越读越亮。他抓起笔马上写回信，越写越快，粉色信纸一折一折垂出窗外。写完，他把她的信塞进毛衣领口，扔给鸽子一颗花生，鸽子接住，藏进帽子里，按了按帽子。 | 从头读到尾，马上写回信 |
 | 2 哈欠 | 11-19 | 鸽子又伸着腿等。她礼貌地笑一下，打开第二封，信纸一折一折掉下去，一直拖到楼下。她的眼睛跟着往下看，往下看，笑容也跟着掉下去，打了一个全身的大哈欠。她对鸽子笑笑，拍拍帽子，按下红色按钮，长长的信像面条一样被吸进活板门。关窗。全片急停。鸽子举着腿，影子一遍一遍扫过墙面，帽子上积起一小堆雪。眨一下眼。腿还伸着。 | 没看完，打哈欠，丢掉 |
 | 3 花生 | 19-27 | 他张开双臂等着。两条腿，没有；两边翅膀，没有。笑容一点一点僵住。他把鸽子倒过来，像晃存钱罐一样满怀希望地晃了一下：帽子掉了，滚出一颗花生。他下巴掉下来。鸽子戴好帽子，摊开翅膀。他像湿毛巾一样瘫在窗台上。停一拍。他猛地弹起来，以为是信不够大，从窗台后面搬出一封早就写好的、比鸽子大两倍的信。鸽子慢慢抬头看它，像超载的货机一样飞出画面。 | （她不在这一段） |
 | 4 情书山 | 27-38 | 她懒洋洋地趴在窗口喝咖啡，远远看见鸽子吊着一封巨大的信，吃力地朝她飞过来。眉毛一抬，眼皮一垂，长长地吐了一口气：天呐，这个男的要给我写什么。她翻了个白眼，把脸转开，接着喝。鸽子咚地砸在窗台上，被大信整个盖住，只有一条腿朝着我们伸出来晃。她看都不看，手肘稳稳地压在红色按钮上。没拆的信和鸽子一起掉下去，她头也不回地关上窗。红色滑梯，情书山。鸽子落在山顶，拍拍灰，叹口气，伸出了腿。镜头拉远。 | 看见它飞来就够了，看都不看，丢掉 |
@@ -151,8 +151,8 @@ Make A first and alone. Once A fixes the style and the three characters, the oth
 | D 她看着大信飞来 | 第 4 段首帧 | 图生图，自 C |
 | E 情书山 | 第 4 段尾帧 | 图生图，自 A |
 
-第 1、2、3 段没有写尾帧。如果 TapNow 一定要尾帧：第 1 段加一张"他趴在窗台上飞快地写，粉色信纸一折一折垂出窗外，鸽子站在旁边，领口塞着蓝色信封"（用 B 图生图）；第 2 段加一张"关着的窗外，鸽子伸着腿，帽子上一小堆雪"的特写（正好也是封面）；第 3 段加一张"他探出身，双拳紧握，鸽子不在画面里"。
-Clips 1, 2 and 3 have no end frame. If TapNow insists on one: for clip 1, him bent over the sill writing fast, pink paper hanging out of the window fold after fold, the pigeon beside him, the blue envelope in the neck of his sweater (image-to-image from B); for clip 2, a close-up of the pigeon outside the closed window, leg out, snow on its cap (also the cover image); for clip 3, him leaning out, fists clenched, no pigeon in frame.
+第 1、2、3 段没有写尾帧。如果 TapNow 一定要尾帧：第 1 段加一张"他领口塞着蓝色信封，粉色信纸垂在窗台外，鸽子站在窗台上，一只翅膀按着帽子"（用 B 图生图）；第 2 段加一张"关着的窗外，鸽子伸着腿，帽子上一小堆雪"的特写（正好也是封面）；第 3 段加一张"他探出身，双拳紧握，鸽子不在画面里"。
+Clips 1, 2 and 3 have no end frame. If TapNow insists on one: for clip 1, him with the blue envelope in the neck of his sweater, pink paper hanging over the sill, the pigeon on the sill with one wing on its cap (image-to-image from B); for clip 2, a close-up of the pigeon outside the closed window, leg out, snow on its cap (also the cover image); for clip 3, him leaning out, fists clenched, no pigeon in frame.
 
 ### A · 两扇窗 · Two windows（图生图，自画风参考图 · image-to-image from the style reference）
 
@@ -304,11 +304,13 @@ The letters: his love letters are pink envelopes with a red heart seal, her repl
 
 0:04.5–0:06.5 She snatches up a pen and writes her reply at top speed, the pen a blur, the tip of her tongue at the corner of her mouth. The pigeon keeps its leg held out, waiting, its head following the pen left and right. She pops the reply into a pale blue envelope and hooks it onto the pigeon's leg.
 
-0:06.5–0:08.5 The camera whips left with the pigeon to a medium shot of his window in the cream building. He is hanging halfway out, both hands already reaching. The instant the pigeon arrives he snatches the blue envelope and plants one enormous kiss on it, eyes squeezed shut, before he has even opened it. Then he tears it open and reads it in one gulp, his eyes popping wider with joy at every line.
+0:06.5–0:08 The camera whips left with the pigeon to a medium shot of his window in the cream building. He is hanging halfway out, both hands already reaching. The instant the pigeon arrives he snatches the blue envelope and plants one enormous kiss on it, eyes squeezed shut, before he has even opened it. Then he tears it open and reads it in one gulp, his eyes popping wider with joy at every line.
 
-0:08.5–0:11 He tucks it, envelope and all, into the neck of his sweater and flips the pigeon a peanut; it catches the peanut and stows it under its cap. Then he grabs a pen and starts writing his answer at once, faster and faster, the pink paper spilling over the sill fold after fold. The pigeon watches the paper pile up. Hold on him writing.
+0:08–0:09.5 Still clutching her letter, he grabs a pen and writes his answer at once, faster and faster, the pink paper spilling over the sill fold after fold. The pigeon watches the paper pile up.
 
-Sound: no music, sound effects only: a fast whoosh, a flat rubbery splat on glass, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh, a loud kiss, paper tearing, furious pen scratching.
+0:09.5–0:11 Done, he tucks her letter, envelope and all, into the neck of his sweater and flips the pigeon a peanut. The pigeon catches it, stows it under its cap and pats the cap down. Hold.
+
+Sound: no music, sound effects only: a fast whoosh, a flat rubbery splat on glass, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh, a loud kiss, paper tearing, furious pen scratching, a tiny crunch.
 ```
 
 ### 第 2 段 · 哈欠 · Clip 2 · The yawn（8 s，C）
@@ -398,7 +400,7 @@ Three hard cuts, each at a change of place, each after the beat has finished.
 
 | 切 | 从 | 到 |
 |---|---|---|
-| 1 到 2 | 他在奋笔疾书，信纸垂出窗外 | 她礼貌地看着这封厚厚的信，鸽子又伸着腿 |
+| 1 到 2 | 鸽子把花生藏进帽子，按了按帽子 | 她礼貌地看着这封厚厚的信，鸽子又伸着腿 |
 | 2 到 3 | 鸽子顶着雪，一动不动，安静 | 他张开双臂，还在笑 |
 | 3 到 4 | 大信摇摇晃晃飞出画面右边 | 她在窗口喝咖啡，远处大信正摇摇晃晃飞过来 |
 
