@@ -1,0 +1,24 @@
+{
+"label": "DATING, EXPLAINED. &middot; EP. 04",
+"labelTop": 525,
+"labelSize": 28.8,
+"labelLS": 0.3,
+"head": "mama’s boy",
+"headTop": 587,
+"headSize": 129,
+"headW": 460,
+"headLS": 0,
+"syll": "ma &middot; ma’s boy",
+"syllTop": 740,
+"syllSize": 35,
+"nounGap": 30,
+"nounSize": 39,
+"def": [
+"Single.",
+"Some strings",
+"still attached."
+],
+"defTop": 884,
+"defLead": 84,
+"defSize": 66
+}

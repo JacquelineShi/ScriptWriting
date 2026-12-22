@@ -86,3 +86,9 @@ Sound: Light jazz and restaurant murmur. Every CLICK is a loud mechanical ratche
 2. 脐带是不是从肚脐往右拉，餐厅里有没有提前露出来。
 3. 人形洞有没有出现，看不看得清噘着的嘴。
 4. 妈妈是先按按钮，他才掉下来。
+
+## 结果 · 2026-12-22
+
+第一条（45 秒，480p）Jackie 定稿，不重抽。39 拍基本都演出来了。已知小问题：人形洞只有头那么大；36 秒脐带从妈妈脖子前横过。
+下一步：TapNow 用 Topaz 放大（两个码率选项都选 Adaptive）。拼接用 `post/assemble.py`：最后一帧多停 0.8 秒，再接片尾卡（0.3 秒淡入，停 0.5 秒），全长 46.6 秒，已用 480p 那条试过。
+片尾卡：`post/EP04_endcard.png`，"Single. / Some strings / still attached."，等 Jackie 确认文字。
