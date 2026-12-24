@@ -199,7 +199,7 @@ No people, no hands, no pen, no dog. Nothing else is added or moved. No text.
 
 ### B2 · 剩下的 · What remains | end frame, Seedream
 
-挂图：只挂 Image 1 = `napkin-crop-seedream.png`（她低头看的角度，桌子和纸的颜色取自新首帧，房子和乱线是同一套线稿）。
+挂图：只挂 Image 1 = `napkin-crop-seedream.png`（她低头看的角度，桌子和纸的颜色取自新首帧，房子和乱线是同一套线稿，按同一张纸的透视投到首帧上，位置和大小两张一致。Jackie 2026-12-24 指出前一版对不上，已重做）。
 
 ```
 [Image 1] This is an edit of image 1, not a new picture. Keep exactly: the camera looking straight down, the framing, the flat 2D illustration style with fine dark outlines, the colours, the wooden table, the white paper napkin with its size, its position and its corner pointing down, and the blue scribble on the right.
@@ -208,8 +208,8 @@ Vertical 9:16, one single still image, soft morning daylight.
 
 Change only these three things:
 1. The napkin has been crumpled into a ball and smoothed flat again. It lies flat, covered in soft creases and fold lines, its edges slightly uneven.
-2. The little blue house in the centre has dissolved in water. Where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
-3. On the blank paper to the left of the house stands one tiny, simple drawn tree with a thin trunk and deep muted red leaves, about as tall as the house was. The whole tree is on the napkin, crisp and sharp.
+2. The little blue house has dissolved in water, in exactly the same place. Where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
+3. On the blank paper to the left of the house, close beside it, stands one tiny, simple drawn tree with a thin trunk and deep muted red leaves, about as tall as the house was. The whole tree is on the napkin, crisp and sharp.
 
 Only the table and the napkin are in the picture. No people, no hands, no pen, no dog, no text.
 ```
