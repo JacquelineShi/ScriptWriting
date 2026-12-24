@@ -89,6 +89,11 @@ Nothing else is added, moved or redrawn. The house on the napkin stays upside do
 
 ---
 
+结果（2026-12-24）：`A3-hands-fixed.png`，两只手的大拇指都对了，两张脸没有变。
+房子倒过来以后像一个向下的箭头，在图上补了一段地线，一个小窗和一个烟囱，还是没画完。**首帧用 `frame-A.png`**，餐巾纸特写 `napkin-crop.png` 也同步补了。
+
+---
+
 ### B · 剩下的 · What remains | end frame
 
 只有餐巾纸。房子已经被眼泪化开，乱线还在，左边那棵小红树清清楚楚。
