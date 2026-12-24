@@ -54,28 +54,35 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 
 ---
 
+### A · 出图结果（2026-12-24，ChatGPT）
+
+- `A1-kiss-hair.webp`：吻在头发上。他的侧脸完整，头发和线条最像 EP01，她垂眼看着餐巾纸。**推荐。**
+- `A2-kiss-forehead.webp`：吻在额头上，手搭在他手臂上，两盘早餐完整。他的脸转过去一半，卷发变多，眉头微皱，刘海边露出半只眼睛，和 EP01 不够像。
+- 两张的餐巾纸位置一模一样，尾帧用哪张都能接上。等 Jackie 选。
+
+---
+
 ### B · 剩下的 · What remains | end frame
 
 只有餐巾纸。房子已经被眼泪化开，乱线还在，右边那棵小红树清清楚楚。
 
-挂图：只挂 Image 1 = 从定稿 A 里裁出的餐巾纸特写。A 定稿后把图发给我，我来裁。
+挂图：只挂 Image 1 = `napkin-crop.png`（从首帧裁出来，手和笔已经去掉）。和首帧一样用 ChatGPT 出。
 
 ```
-[Image 1: napkin crop from frame A] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the paper texture, the soft morning daylight, the wooden table, the napkin with its size and position, the blue scribbled loops on the left.
+[Image 1: napkin crop] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the colours, the soft morning daylight, the wooden table, the napkin with its size and position, the blue scribbled loops on the left.
 
 Vertical 9:16, one single still image.
 
-Change only these four things:
-1. Remove the man's hand and the pen. Where they were, there is only the napkin and the table.
-2. The napkin has been crumpled into a ball and smoothed flat again: it is covered in soft creases and fold lines, its edges slightly uneven. It lies flat.
-3. The little blue house has dissolved: where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
-4. In the blank space on the right stands one tiny, simple tree with a thin trunk and deep muted red leaves, about as tall as the house was. It is crisp and sharp, not blurred.
+Change only these three things:
+1. The napkin has been crumpled into a ball and smoothed flat again: it is covered in soft creases and fold lines, its edges slightly uneven. It lies flat.
+2. The little blue house has dissolved: where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
+3. In the blank space on the right stands one tiny, simple tree with a thin trunk and deep muted red leaves, about as tall as the house was. The whole tree is on the napkin, crisp and sharp, not blurred.
 
-No people, no hands, no dog, no drops on the table. Nothing else is added or moved. No text.
+No people, no hands, no pen, no dog. Nothing else is added or moved. No text.
 ```
 
 出来先看三处：
 
-1. 红树是画面里最清楚的东西，而且只有一棵。
+1. 红树是画面里最清楚的东西，只有一棵，完整地长在纸上。
 2. 房子看得出是化开的，不是被擦掉的。
 3. 乱线还在原来的位置，没有变成狗。
