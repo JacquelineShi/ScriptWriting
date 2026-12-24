@@ -53,8 +53,8 @@ Over there a year goes by, spring to snow; over here he finishes one breakfast. 
   **Him**: his EP01 face, handsome and warm, dark softly wavy hair, white shirt with rolled sleeves, dark trousers. A dark navy coat over the back of his chair. Every smile and kiss is sincere.
 - **冰箱上的餐巾纸**：四五张，用磁铁贴着，上面是他以前随手画的东西（一只杯子，一朵云，几圈乱线）。只当背景，没有房子，没有人，没有文字。
   **The napkins on the fridge**: four or five, held by magnets, each an old doodle of his (a cup, a cloud, a few loops). Background only. No houses, no people, no writing.
-- **今天的餐巾纸**：蓝色墨水笔。一栋没画完的小房子，一团试笔的乱线。没有人，没有狗，没有树，房子右边空着。
-  **Today's napkin**: blue ink pen. An unfinished little house and a loose scribble. No people, no dog, no tree; the right side is empty.
+- **今天的餐巾纸**：蓝色墨水笔。一栋没画完的小房子，一团试笔的乱线。没有人，没有狗，没有树，房子的另一边空着。画朝着他们两个人，从我们这边看是倒的。
+  **Today's napkin**: blue ink pen. An unfinished little house and a loose scribble. No people, no dog, no tree; the other side of the house is empty. The drawing faces the two of them, so from our side it is upside down.
 - **纸房子**：像立体书，正面敞开，带一个小院子。白纸，蓝线，看得见折痕。房间和院子连在一起，镜头不用穿墙。
   **The paper house**: a pop-up book house, open at the front, with a small garden. White paper, blue lines, visible folds. Rooms and garden connect, so the camera never passes through a wall.
 - **红叶树**：和她的针织衫同一种红。
@@ -75,8 +75,8 @@ Over there a year goes by, spring to snow; over here he finishes one breakfast. 
 A tilted high angle: side by side at the small table by the window, two full plates, a few doodled napkins on the fridge behind them. On the first frame he is already kissing her forehead as she leans on his shoulder; his pen finishes the last loop of a scribble next to an unfinished little house. He lets the pen drop. The camera pushes in fast on the napkin.
 
 **0:01.5-0:02.5 房子 · The house**
-她微微一笑，伸出食指碰了碰屋顶。啪，房子立刻从纸上弹起来，像打开一本立体书。
-She smiles faintly and touches the roof with a fingertip. Pop: the house springs straight up off the paper like an opened pop-up book.
+她微微一笑，伸出食指碰了碰屋顶。啪，房子立刻从纸上弹起来，稳稳地正着立在桌上，像打开一本立体书。
+She smiles faintly and touches the roof with a fingertip. Pop: the house springs straight up off the paper and stands upright on the table, like an opened pop-up book.
 
 **0:02.5-0:04.5 长大 · It grows**
 房子迅速变大，餐巾纸向四面铺开，吞没桌子和整个厨房，房子长得比他们还高。镜头跟着往上升。
@@ -133,12 +133,12 @@ The camera moves in on their two faces. He slips on his coat, bends and kisses h
 After the click the camera stays on her face, a trace of a smile still there from the kiss. Behind her his old napkins hang neatly on the fridge. She looks down and her eyes land on the crumpled ball. Slowly the smile goes. She does not cry. This is the last time we see her face.
 
 **0:30-0:32.5 同一个动作 · The same gesture**
-她伸手把那团纸拿回来，展开，用手掌抚平。从中间往外，一下，又一下。和抚平小毯子完全相同。镜头跟着她的手往下推近，经过她那份一口没动的早餐，最后画面里只剩手和纸。
-She reaches for the paper ball, opens it, and smooths it with her palm. From the centre outwards, one stroke, then another, exactly as she smoothed the blanket. The camera follows her hand down and in, past her untouched breakfast, until only her hand and the paper are left in frame.
+她伸手把那团纸拿回来，展开，用手掌抚平。从中间往外，一下，又一下。和抚平小毯子完全相同。镜头经过她那份一口没动的早餐，从她肩上越过去，转成她自己低头看的角度，最后画面里只剩手和纸。第一次，我们和她看到的一样。
+She reaches for the paper ball, opens it, and smooths it with her palm. From the centre outwards, one stroke, then another, exactly as she smoothed the blanket. The camera passes her untouched breakfast, moves over her shoulder and settles into her own view looking down, until only her hand and the paper are left in frame. For the first time we see what she sees.
 
 **0:32.5-0:37 剩下的 · What remains**
-她的手慢慢离开画面。纸上，一栋没画完的房子，一团乱线，右边多了一棵很小的红叶树。没有狗，没有两个人。整整停一秒半，什么都不动。前面她的手碰到什么，什么就活过来，观众会等着房子再立起来一次。它没有。一滴眼泪落在房子上，蓝墨水慢慢化开，房子没有了，红树还清清楚楚。镜头不动，停住。
-Her hand slowly leaves the frame. On the paper: an unfinished house, a scribble, and on the right one tiny tree with red leaves. No dog. No two people. A full second and a half in which nothing moves. Everything her hand has touched so far came to life, so we wait for the house to rise once more. It does not. A single tear lands on the house; the blue ink slowly blooms until the house is gone, and the red tree stays sharp. The camera does not move. Hold.
+从她的眼睛看下去，房子是正的。她的手慢慢离开画面。纸上，一栋没画完的房子，一团乱线，左边空着的地方多了一棵很小的红叶树。没有狗，没有两个人。整整停一秒半，什么都不动。前面她的手碰到什么，什么就活过来，观众会等着房子再立起来一次。它没有。一滴眼泪落在房子上，蓝墨水慢慢化开，房子没有了，红树还清清楚楚。镜头不动，停住。
+Through her eyes, the house is the right way up. Her hand slowly leaves the frame. On the paper: an unfinished house, a scribble, and in the empty space on the left one tiny tree with red leaves. No dog. No two people. A full second and a half in which nothing moves. Everything her hand has touched so far came to life, so we wait for the house to rise once more. It does not. A single tear lands on the house; the blue ink slowly blooms until the house is gone, and the red tree stays sharp. The camera does not move. Hold.
 
 ---
 
@@ -209,8 +209,8 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 - 一次生成 37 秒。EP04 用同样的做法跑过 45 秒，39 拍基本都演出来了，这集动作更少。
   One 37 s generation. EP04 ran 45 s the same way and nearly all of its 39 beats played; this episode has fewer.
-- 首帧：早餐桌，两张脸，冰箱上的餐巾纸，今天这张上只有房子和乱线。尾帧是餐巾纸特写：从首帧裁出今天那张餐巾纸，再改成有折痕，房子化开，右边一棵小红树。没有人，没有手。
-  Start frame: the breakfast table, both faces, the napkins on the fridge, today's napkin with only the house and the scribble. End frame: a close-up of the napkin, cropped from the start frame and then edited: creases, the house dissolved in blue, one tiny red tree on the right. No people, no hands.
+- 首帧：早餐桌，两张脸，冰箱上的餐巾纸，今天这张上只有房子和乱线。尾帧是餐巾纸特写：从首帧裁出今天那张餐巾纸，再改成有折痕，房子化开，左边一棵小红树。从她的角度看，房子是正的。没有人，没有手。
+  Start frame: the breakfast table, both faces, the napkins on the fridge, today's napkin with only the house and the scribble. End frame: a close-up of the napkin, cropped from the start frame and then edited: creases, the house dissolved in blue, one tiny red tree on the left. Seen from her side, so the house is the right way up. No people, no hands.
 - 0:23 变暗的那一下是镜头穿过纸团，写进同一条提示词，不是剪辑点。
   The dark moment at 0:23 is the camera passing through the paper ball, written into the same prompt. It is not a cut.
 - 尾帧里没有脸，所以她的脸全靠首帧带。首帧里她的脸要够大，够清楚。第一条出来先看 0:28 那两秒的脸稳不稳。

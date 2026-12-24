@@ -32,7 +32,7 @@ The man is on the left. White shirt, collar open, sleeves rolled to the elbow, n
 
 The woman is on the right, leaning against his shoulder. Loose red knit sweater, the same muted red as the scarf in image 2, no scarf. Her face is towards us, eyes lowered to the napkin on the table, with the same faint, private smile as in image 2. One hand rests on his forearm, the other lies on the table near the right edge of the napkin.
 
-In the middle of the table, closest to us and large enough to read clearly, lies one flat, square white paper napkin. On it, in thin blue ink, seen the right way up from our side: in the centre, a very simple little house, unfinished, only a few lines: a roof, two walls, a door, one wall line left open. To the left of the house, a small loose tangle of scribbled loops. The right third of the napkin is blank white paper. The man's right hand comes in from the left and holds a blue ink pen, its tip on the scribble. His hand does not cover the house.
+In the middle of the table, closest to us and large enough to read clearly, lies one flat, square white paper napkin. On it, in thin blue ink, drawn to face the two of them, so it is upside down from our side: in the centre, a very simple little house, unfinished, only a few lines: a roof, two walls, a door, one wall line left open. To the left of the house, a small loose tangle of scribbled loops. The right third of the napkin is blank white paper. The man's right hand comes in from the left and holds a blue ink pen, its tip on the scribble. His hand does not cover the house.
 
 On each side of the napkin, one full breakfast plate with a fried egg and toast, and one coffee mug. Both breakfasts are untouched.
 
@@ -50,7 +50,7 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 5. 冰箱上的餐巾纸看得出是画过的纸，没有文字。
 6. 她的针织衫是明确的红，画面里没有别的红色大色块抢它。
 
-说明：两个人面朝我们，按常理餐巾纸上的画对我们是倒着的。这里故意画成正的，开头和结尾才能一眼看懂。
+说明（Jackie，2026-12-24）：画要朝着他们两个人，从我们这边看是倒的。房子一弹起来就是正的。结尾镜头转到她的视角，纸上的房子也是正的。
 
 ---
 
@@ -58,6 +58,7 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 
 - `A1-kiss-hair.webp`：吻在头发上。他的侧脸完整，头发和线条最像 EP01，她垂眼看着餐巾纸。**推荐。**
 - `A2-kiss-forehead.webp`：吻在额头上，手搭在他手臂上，两盘早餐完整。他的脸转过去一半，卷发变多，眉头微皱，刘海边露出半只眼睛，和 EP01 不够像。
+- 两张里的房子原来都朝着观众，已经在图上直接转过来，没有重新出图：`A1-kiss-hair-house-turned.png`，`A2-kiss-forehead-house-turned.png`。用这两张，不用原来的。
 - 两张的餐巾纸位置一模一样，尾帧用哪张都能接上。等 Jackie 选。
 
 ---
@@ -66,17 +67,17 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 
 只有餐巾纸。房子已经被眼泪化开，乱线还在，右边那棵小红树清清楚楚。
 
-挂图：只挂 Image 1 = `napkin-crop.png`（从首帧裁出来，手和笔已经去掉）。和首帧一样用 ChatGPT 出。
+挂图：只挂 Image 1 = `napkin-crop.png`（从首帧裁出来，手和笔已经去掉，已转成她低头看的角度：房子是正的，乱线在右，左边空着）。和首帧一样用 ChatGPT 出。
 
 ```
-[Image 1: napkin crop] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the colours, the soft morning daylight, the wooden table, the napkin with its size and position, the blue scribbled loops on the left.
+[Image 1: napkin crop] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the colours, the soft morning daylight, the wooden table, the napkin with its size and position, the blue scribbled loops on the right.
 
 Vertical 9:16, one single still image.
 
 Change only these three things:
 1. The napkin has been crumpled into a ball and smoothed flat again: it is covered in soft creases and fold lines, its edges slightly uneven. It lies flat.
 2. The little blue house has dissolved: where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
-3. In the blank space on the right stands one tiny, simple tree with a thin trunk and deep muted red leaves, about as tall as the house was. The whole tree is on the napkin, crisp and sharp, not blurred.
+3. In the blank space to the left of the house stands one tiny, simple tree with a thin trunk and deep muted red leaves, about as tall as the house was. The whole tree is on the napkin, crisp and sharp, not blurred.
 
 No people, no hands, no pen, no dog. Nothing else is added or moved. No text.
 ```
