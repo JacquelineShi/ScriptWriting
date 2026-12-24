@@ -89,8 +89,35 @@ Nothing else is added, moved or redrawn. The house on the napkin stays upside do
 
 ---
 
-结果（2026-12-24）：`A3-hands-fixed.png`，两只手的大拇指都对了，两张脸没有变。
-房子倒过来以后像一个向下的箭头，在图上补了一段地线，一个小窗和一个烟囱，还是没画完。**首帧用 `frame-A.png`**，餐巾纸特写 `napkin-crop.png` 也同步补了。
+结果（2026-12-24）：`A3-hands-fixed.png`，大拇指的位置对了，两张脸没有变。但 Jackie 指出手还是错的：两只手一大一小（右手大约只有左手的七成），左手的大拇指和其他手指一样细。改用 A4。
+房子倒过来以后像一个向下的箭头，在图上补了一段地线，一个小窗和一个烟囱，还是没画完。`frame-A.png` 就是补过房子的这张，拿去做 A4，餐巾纸特写 `napkin-crop.png` 也同步补了。
+
+---
+
+### A4 · 长袖子盖住手 · Long sleeves | start frame
+
+不再让模型画完整的手。针织衫本来就宽松，袖子拉长，盖住两只手，只露一点指尖。大拇指在袖子里，两边袖口一样大，手就不会一大一小。第 2 秒她从袖口里伸出一根手指去碰屋顶。
+
+挂图：只挂 Image 1 = `frame-A.png`，用 ChatGPT 改
+
+```
+[Image 1: start frame] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the linework, the colours, the light, the kiss on her forehead, both faces, both expressions, all the hair, the white shirt, the man's arm, his hand and the pen, the napkin, the blue scribble, the blue house drawn upside down, both plates, both mugs, the table, the coat, the window, the fridge and the five napkins on it.
+
+Vertical 9:16, one single still image.
+
+Change only the ends of the woman's two red sleeves and her hands. Her sweater is oversized and its sleeves are too long for her. Both ribbed cuffs now reach down over her hands and cover the wrists, the palms, the backs of the hands and both thumbs completely. Out of each cuff show only the tips of four slim fingers, no further than the first finger joint, lying close together. No thumb is visible on either hand.
+1. On the right side of the picture: the sleeve rests on the table with the fingertips on the edge of the napkin, exactly where that hand was.
+2. On the left side of the picture: the sleeve rests on the man's forearm with the fingertips on his skin, exactly where that hand was. Fill in his forearm wherever her hand used to cover it.
+Both cuffs are the same width and the fingertips on both sides are the same size.
+
+Nothing else is added, moved or redrawn. The house on the napkin stays upside down. No text.
+```
+
+出来先看三处：
+
+1. 两边袖口一样大，露出来的指尖一样大。
+2. 没有大拇指，也没有露出手背。
+3. 他的前臂完整，房子还是倒的，两张脸没有变。
 
 ---
 
