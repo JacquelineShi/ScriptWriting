@@ -2,7 +2,7 @@
 
 *The Life We Never Lived*
 
-A Bondary Original · Script V4 · 2026-12-24 · 草稿，等 Jackie 定 · Draft, awaiting Jackie
+A Bondary Original · Script V4 · 2026-12-24 · 剧本锁定，进入首尾帧 · Script locked, on to the frames
 
 | 项目 · Item | 设定 · Setting |
 |---|---|
@@ -47,8 +47,8 @@ Over there a year goes by, spring to snow; over here he finishes one breakfast. 
 
 ## 人物和道具 · Characters and props
 
-- **她**：EP1 的脸，成熟，克制。黑色长直发，齐刘海，宽松的红色针织衫，浅色家居长裤，赤脚。
-  **Her**: her EP1 face, adult and understated. Long straight black hair, blunt bangs, loose red knit sweater, pale lounge trousers, barefoot.
+- **她**：脸和画风跟 EP04 定稿帧走，成熟，克制。黑色长直发，齐刘海，宽松的红色针织衫，浅色家居长裤，赤脚。
+  **Her**: face and drawing style from the approved EP04 frame, adult and understated. Long straight black hair, blunt bangs, loose red knit sweater, pale lounge trousers, barefoot.
 - **他**：英俊，温暖，深色微卷发，白衬衫，袖口挽起，深色长裤。深海军蓝大衣搭在椅背上。每一个笑和吻都是真心的。
   **Him**: handsome and warm, dark softly wavy hair, white shirt with rolled sleeves, dark trousers. A dark navy coat over the back of his chair. Every smile and kiss is sincere.
 - **冰箱上的餐巾纸**：四五张，用磁铁贴着，上面是他以前随手画的东西（一只杯子，一朵云，几圈乱线）。只当背景，没有房子，没有人，没有文字。
@@ -59,8 +59,8 @@ Over there a year goes by, spring to snow; over here he finishes one breakfast. 
   **The paper house**: a pop-up book house, open at the front, with a small garden. White paper, blue lines, visible folds. Rooms and garden connect, so the camera never passes through a wall.
 - **红叶树**：和她的针织衫同一种红。
   **The tree**: red leaves, the exact red of her sweater.
-- **她的手**：整部片子的主线。手指碰屋顶，房子立起来；手掌贴墙，家有了颜色；摸摸乱线，金毛出现；种下树苗，树长大；拿笔补线，他重新完整；抚平小毯子；抚平餐巾纸。
-  **Her hands**: the thread of the film. A fingertip on the roof, and the house rises; a palm on the wall, and it has colour; a pat, and the scribble is a dog; she plants, and the tree grows; she draws, and he is whole; she smooths the blanket; she smooths the napkin.
+- **她的手**：整部片子的主线。手指碰屋顶，房子立起来；手掌贴墙，家有了颜色；摸摸乱线，金毛出现；按在地上，树长出来；拿笔补线，他重新完整；抚平小毯子；抚平餐巾纸。
+  **Her hands**: the thread of the film. A fingertip on the roof, and the house rises; a palm on the wall, and it has colour; a pat, and the scribble is a dog; a palm on the ground, and a tree grows; she draws, and he is whole; she smooths the blanket; she smooths the napkin.
 - **抚平的手势**：手掌很轻，从中间往外，一下，又一下。婴儿床边一次，早餐桌上一次，完全相同。
   **The smoothing gesture**: a light palm, from the centre outwards, one stroke, then another. Once at the crib, once at the breakfast table, identical.
 
@@ -97,12 +97,12 @@ She lays her palm lightly on the white wall. Warm yellow spreads out from under 
 The blue scribble by her foot stirs. She crouches and pats it; it shakes out ears and a tail and leaps into her arms, a golden retriever. She laughs softly. He stands by, watching tenderly, half his colour gone.
 
 **0:12-0:15.5 一年 · One year**
-她跟着金毛到院子里，跪下，把一棵红叶小树苗按进土里，草从她手边绿开。镜头缓慢横移，微微上升，走完一年：春天的花瓣，夏天的浓荫，秋天的红叶，第一场雪。每个季节只出现一次，树长到屋檐那么高，停在雪里。他一直站在树旁边，在画面里的位置不变，观众看着他一季比一季淡，下雪时只剩一圈蓝线，雪花穿过他。
-She follows the dog into the garden, kneels and presses a red-leaved sapling into the ground; grass greens around her hands. The camera drifts slowly sideways and slightly up through one year: spring petals, summer shade, autumn red, first snow. Each season appears once; the tree reaches the eaves and stops in the snow. He stands beside it, fixed in the same place in the frame, and we watch him fade season by season until he is only a blue outline and the snow falls through him.
+她跟着金毛到院子里，蹲下，把手掌轻轻按在白色的地面上。一棵红叶小树苗从她指间钻出来，绿色的草地从她手边铺开。镜头缓慢横移，微微上升，走完一年：春天的花瓣，夏天的浓荫，秋天的红叶，第一场雪。每个季节只出现一次，树长到屋檐那么高，停在雪里。他一直站在树旁边，在画面里的位置不变，观众看着他一季比一季淡，下雪时只剩一圈蓝线，雪花穿过他。
+She follows the dog into the garden, crouches and lays her palm on the white ground. A red-leaved sapling pushes up between her fingers and green grass spreads out around her hand. The camera drifts slowly sideways and slightly up through one year: spring petals, summer shade, autumn red, first snow. Each season appears once; the tree reaches the eaves and stops in the snow. He stands beside it, fixed in the same place in the frame, and we watch him fade season by season until he is only a blue outline and the snow falls through him.
 
 **0:15.5-0:17.5 补线 · The missing piece**
-他肩上的一小截线断开，飘走。她看见了，神情没有变，拿出笔，熟练地一笔补上。
-A small piece of the line at his shoulder breaks off and drifts away. She sees it. Her expression does not change. She takes out the pen and, with a practised stroke, draws it back.
+镜头推近到两个人的上半身，停稳。他肩上的一小截线断开，飘走。她看见了，一点也不惊讶，拿出笔，熟练地一笔补上。
+The camera moves in to both of them from the waist up and holds. A small piece of the line at his shoulder breaks off and drifts away. She sees it, not surprised at all. She takes out the pen and, with a practised stroke, draws it back.
 
 **0:17.5-0:20 婴儿床 · The crib**
 镜头随她滑到房子另一侧。一张空的婴儿床，旁边是那棵落了雪的红叶树。她俯下身，用手掌抚平里面的小毯子，从中间往外，一下，又一下。全片最柔软的一个笑。他站在她身后，安静的一圈线。
@@ -137,8 +137,8 @@ After the click the camera stays on her face, a trace of a smile still there fro
 She reaches for the paper ball, opens it, and smooths it with her palm. From the centre outwards, one stroke, then another, exactly as she smoothed the blanket. The camera follows her hand down and in, past her untouched breakfast, until only her hand and the paper are left in frame.
 
 **0:32.5-0:37 剩下的 · What remains**
-她的手慢慢离开画面。纸上，一栋没画完的房子，一团乱线，右边多了一棵很小的红叶树。没有狗，没有两个人。停一拍，让观众看清楚。一滴眼泪落在房子上，蓝墨水慢慢化开，房子没有了，红树还清清楚楚。镜头不动，停住。
-Her hand slowly leaves the frame. On the paper: an unfinished house, a scribble, and on the right one tiny tree with red leaves. No dog. No two people. One beat, long enough to read. A single tear lands on the house; the blue ink slowly blooms until the house is gone, and the red tree stays sharp. The camera does not move. Hold.
+她的手慢慢离开画面。纸上，一栋没画完的房子，一团乱线，右边多了一棵很小的红叶树。没有狗，没有两个人。整整停一秒半，什么都不动。前面她的手碰到什么，什么就活过来，观众会等着房子再立起来一次。它没有。一滴眼泪落在房子上，蓝墨水慢慢化开，房子没有了，红树还清清楚楚。镜头不动，停住。
+Her hand slowly leaves the frame. On the paper: an unfinished house, a scribble, and on the right one tiny tree with red leaves. No dog. No two people. A full second and a half in which nothing moves. Everything her hand has touched so far came to life, so we wait for the house to rise once more. It does not. A single tear lands on the house; the blue ink slowly blooms until the house is gone, and the red tree stays sharp. The camera does not move. Hold.
 
 ---
 
@@ -217,7 +217,9 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
   The end frame has no face, so the start frame has to carry hers: make it large and clear there. In the first take, check her face at 0:28 first.
 - 他只有三个状态：完整颜色，淡一半，蓝色轮廓。
   He has three states only: full colour, half faded, blue outline.
+- 补线那两秒必须看得清：线断了，她看见，她补上。第一条里如果看不清，值得为它重抽。
+  The two seconds of the pen must read clearly: the line breaks, she sees it, she mends it. If the first take blurs this, it is worth another roll.
 - 如果第二幕变形，先把四季减成春天和下雪两个。第四幕的时间不要动。
   If Act 2 morphs, first reduce the seasons to spring and snow. Leave Act 4's time alone.
-- 剧本定了再写首尾帧和 Kling 提示词。
-  Frame and Kling prompts come after the script is approved.
+- 首尾帧提示词在 `ep05/frame-prompts.md`。两张图定稿后再写 Kling 提示词。
+  Frame prompts are in `ep05/frame-prompts.md`. The Kling prompt follows once both frames are approved.
