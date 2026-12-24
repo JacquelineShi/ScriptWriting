@@ -65,7 +65,7 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 
 ### B · 剩下的 · What remains | end frame
 
-只有餐巾纸。房子已经被眼泪化开，乱线还在，右边那棵小红树清清楚楚。
+只有餐巾纸。房子已经被眼泪化开，乱线还在，左边那棵小红树清清楚楚。
 
 挂图：只挂 Image 1 = `napkin-crop.png`（从首帧裁出来，手和笔已经去掉，已转成她低头看的角度：房子是正的，乱线在右，左边空着）。和首帧一样用 ChatGPT 出。
 
