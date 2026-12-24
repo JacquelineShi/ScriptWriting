@@ -219,3 +219,5 @@ Only the table and the napkin are in the picture. No people, no hands, no pen, n
 1. 红树只有一棵，完整地长在纸上，是画面里最清楚的东西。
 2. 房子像被水化开的，不是被擦掉的。
 3. 乱线还在右边，餐巾纸还是尖角朝下。
+
+结果（2026-12-24）：Jackie 发来的 Seedream 尾帧存为 `B2-seedream.png`，墨水和乱线的位置和首帧对得上。树脚下有一块影子，看着像立在纸上，已去掉，**尾帧用 `frame-B-seedream.png`。**
