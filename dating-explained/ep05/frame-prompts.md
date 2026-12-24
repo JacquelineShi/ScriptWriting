@@ -63,6 +63,32 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 
 ---
 
+### A3 · 她的两只手 · Her hands | start frame
+
+2026-12-24，Jackie 指出她右边那只手别扭。放大看，那是她的左手，手心朝下，大拇指应该在靠餐巾纸中间的一侧，图上没有大拇指，那里是一根小指。她另一只手也没画大拇指。两只一起改。他握笔的手是对的，不动。
+
+挂图：只挂 Image 1 = `A1-kiss-hair-house-turned.png`，用 ChatGPT 改
+
+```
+[Image 1: start frame] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the linework, the colours, the light, both faces, both expressions, all the hair, the white shirt, the red sweater and its cuffs, the man's hand and the pen, the napkin, the blue scribble, the blue house drawn upside down, both plates, both mugs, the table, the coat, the window, the fridge and the five napkins on it.
+
+Vertical 9:16, one single still image.
+
+Redraw only the woman's two hands. Same place, same size, same relaxed pose, palms down, slim natural fingers. Each hand has one thumb and four fingers.
+1. The hand on the right side of the picture, next to the napkin. This is her LEFT hand, seen from the front. Its thumb is on the left side of the hand, the side nearest the middle of the napkin, shorter and lower than the fingers and slightly apart from them, its tip resting on the paper. Then, from left to right: index finger, middle finger, ring finger, and the little finger last, on the right, nearest the plate.
+2. The hand on the left side of the picture, resting on the table beside the man's arm. This is her RIGHT hand, its fingers pointing left. Its thumb is on the lower side of the hand, the side nearest to us. The little finger is on the upper side, farthest from us, nearest his shirt.
+
+Nothing else is added, moved or redrawn. The house on the napkin stays upside down. No text.
+```
+
+出来先看三处：
+
+1. 右边那只手，靠餐巾纸中间的是大拇指，靠盘子的是小指。
+2. 左边那只手，离我们最近的是大拇指。
+3. 房子还是倒的，两张脸没有变。
+
+---
+
 ### B · 剩下的 · What remains | end frame
 
 只有餐巾纸。房子已经被眼泪化开，乱线还在，左边那棵小红树清清楚楚。
