@@ -47,10 +47,10 @@ Over there a year goes by, spring to snow; over here he finishes one breakfast. 
 
 ## 人物和道具 · Characters and props
 
-- **她**：脸和画风跟 EP04 定稿帧走，成熟，克制。黑色长直发，齐刘海，宽松的红色针织衫，浅色家居长裤，赤脚。
-  **Her**: face and drawing style from the approved EP04 frame, adult and understated. Long straight black hair, blunt bangs, loose red knit sweater, pale lounge trousers, barefoot.
-- **他**：英俊，温暖，深色微卷发，白衬衫，袖口挽起，深色长裤。深海军蓝大衣搭在椅背上。每一个笑和吻都是真心的。
-  **Him**: handsome and warm, dark softly wavy hair, white shirt with rolled sleeves, dark trousers. A dark navy coat over the back of his chair. Every smile and kiss is sincere.
+- **她**：脸和画风跟 EP01 走，成熟，克制。黑色长直发，齐刘海，宽松的红色针织衫，浅色家居长裤，赤脚。
+  **Her**: face and drawing style from EP01, adult and understated. Long straight black hair, blunt bangs, loose red knit sweater, pale lounge trousers, barefoot.
+- **他**：脸跟 EP01 走，英俊，温暖，深色微卷发，白衬衫，袖口挽起，深色长裤。深海军蓝大衣搭在椅背上。每一个笑和吻都是真心的。
+  **Him**: his EP01 face, handsome and warm, dark softly wavy hair, white shirt with rolled sleeves, dark trousers. A dark navy coat over the back of his chair. Every smile and kiss is sincere.
 - **冰箱上的餐巾纸**：四五张，用磁铁贴着，上面是他以前随手画的东西（一只杯子，一朵云，几圈乱线）。只当背景，没有房子，没有人，没有文字。
   **The napkins on the fridge**: four or five, held by magnets, each an old doodle of his (a cup, a cloud, a few loops). Background only. No houses, no people, no writing.
 - **今天的餐巾纸**：蓝色墨水笔。一栋没画完的小房子，一团试笔的乱线。没有人，没有狗，没有树，房子右边空着。

@@ -4,7 +4,8 @@
 
 出图顺序：先出 A。A 定稿后，从 A 里裁出餐巾纸那一块，再用裁图改出 B。两张用同一个模型。
 
-画风和两个人的脸跟 EP04 定稿首帧走（就在这个文件夹里：`ref-ep04-frame-A.webp`）。
+画风和两个人的脸跟 EP01 Breadcrumbing 走（Jackie，2026-12-24）。EP04 是滑稽的风格，这一集不用它做参考。
+建议用 ChatGPT 出图，EP01 的首尾帧就是它出的。
 
 ---
 
@@ -12,37 +13,42 @@
 
 他坐左边，她坐右边靠着他，都面朝我们。他的笔停在餐巾纸左侧的乱线上，中间是没画完的房子，右侧空着，那里后来会长出红树。她身后是贴着旧餐巾纸的冰箱。
 
-挂图：只挂 Image 1 = `ep05/ref-ep04-frame-A.webp`
+挂图，三张，都在这个文件夹里：Image 1 = `ref1-ep01-start.webp`；Image 2 = `ref2-her.png`；Image 3 = `ref3-him.png`
 
 ```
-[Image 1: EP04 frame A] Controls: the art style, the brushy paper texture, the warm daylight with clear-edged patches of sun, the level of detail, and both people's faces, hair and build. Keep exactly: her long straight black hair with blunt bangs, narrow eyes, gold hoop earring and adult face; his tousled dark brown wavy hair, thick straight eyebrows and long angular face. Do not take from image 1: the restaurant, the table, the food, the lamp, the briefcase, her black clothes and scarf, his suit and tie, the side view.
+[Image 1: EP01 start frame] Controls: the art style only: fine, confident, tapered dark linework, flat colour blocks with very little soft shading, muted colours, slim adult proportions, calm and restrained mood, subtle paper grain. Do not take from image 1: the night, the field, the clothes, the poses.
+[Image 2: her] Controls: the woman's face and hair. Keep exactly: long oval face, narrow phoenix eyes that lift at the outer corners, straight thin brows, small muted red mouth, long straight black hair, blunt bangs. Do not take: the coat, the scarf, the envelope, the night.
+[Image 3: him] Controls: the man's face and hair. Keep exactly: softly tousled dark hair, straight dark brows, straight nose, clean-shaven, gentle jaw, warm and quiet. Do not take: the coat, the bread, the night.
 
 Vertical 9:16, one single still image.
 
-A new place: a small, bright New York apartment kitchen on a Sunday morning, seen from the front and slightly from above, so that we see both faces and the top of the table.
+A quiet, intimate, tender drama, not a comedy. Everything is drawn exactly like image 1: the same fine linework, the same flat colours, the same natural adult proportions. No caricature: no exaggerated noses, chins or eyebrows, no smirks, no big round eyes. Not Disney, not Pixar, not Ghibli, not a children's book. The background is as simple as in image 1: a few flat areas of colour.
+
+A new place: a small New York apartment kitchen on a Sunday morning, seen from the front and slightly from above, so that we see both faces and the top of the table. Clear, soft morning daylight. Pale cream walls, light grey-blue shadows, muted wood. The only strong colour is her red sweater.
 
 The man and the woman sit close together side by side behind a small wooden breakfast table, both facing us, shown from the waist up. Their two faces are large and clear in the upper middle of the picture.
 
-The man is on the left. White shirt, collar open, sleeves rolled to the elbow, no tie, no jacket. He turns his head towards her and his lips rest softly on her forehead. We see his face in three-quarter view: eyebrow, lowered eyes, nose, cheek and jaw all visible, tender and relaxed. A dark navy coat hangs over the back of his chair.
+The man is on the left. White shirt, collar open, sleeves rolled to the elbow, no tie, no jacket. He turns his head towards her and his lips rest softly on her forehead. We see his face in three-quarter view: eyebrow, lowered eyes, nose, cheek and jaw all visible, tender and unhurried. A dark navy coat hangs over the back of his chair.
 
-The woman is on the right, leaning against his shoulder. Loose red knit sweater, no scarf. Her face is towards us, eyes lowered to the napkin on the table, a small, private, contented smile. One hand rests on his forearm, the other lies on the table near the right edge of the napkin.
+The woman is on the right, leaning against his shoulder. Loose red knit sweater, the same muted red as the scarf in image 2, no scarf. Her face is towards us, eyes lowered to the napkin on the table, with the same faint, private smile as in image 2. One hand rests on his forearm, the other lies on the table near the right edge of the napkin.
 
 In the middle of the table, closest to us and large enough to read clearly, lies one flat, square white paper napkin. On it, in thin blue ink, seen the right way up from our side: in the centre, a very simple little house, unfinished, only a few lines: a roof, two walls, a door, one wall line left open. To the left of the house, a small loose tangle of scribbled loops. The right third of the napkin is blank white paper. The man's right hand comes in from the left and holds a blue ink pen, its tip on the scribble. His hand does not cover the house.
 
 On each side of the napkin, one full breakfast plate with a fried egg and toast, and one coffee mug. Both breakfasts are untouched.
 
-Behind the woman on the right, a plain cream fridge. Five white paper napkins are pinned to its door with small round magnets, each with one tiny simple blue doodle: a cup, a cloud, a star, a few loops, a spiral. No houses and no people on them. Behind the man on the left, a window with blue sky and a few pale blue New York buildings.
+Behind the woman on the right, a plain cream fridge. Five white paper napkins are pinned to its door with small round magnets, each with one tiny simple blue doodle: a cup, a cloud, a star, a few loops, a spiral. No houses and no people on them. Behind the man on the left, a window with pale blue morning sky and a small, simple New York skyline.
 
 Only these two people. The man has exactly two hands and the woman has exactly two hands. No dog, no tree, no plant. No text, letters, captions or borders.
 ```
 
-出来先看五处：
+出来先看六处：
 
-1. 他的脸看得见五官，没有只剩头顶。他 23 秒要从蓝线变回真人，全靠这张脸。
-2. 餐巾纸上只有房子和乱线，没有人，没有狗，右边三分之一是空的。
-3. 他的手没有挡住房子。
-4. 冰箱上的餐巾纸看得出是画过的纸，没有文字。
-5. 她的针织衫是明确的红，画面里没有别的红色大色块抢它。
+1. 情绪是安静的。脸像 EP01，没有大鼻子，长下巴，挑眉。
+2. 他的脸看得见五官，没有只剩头顶。他 23 秒要从蓝线变回真人，全靠这张脸。
+3. 餐巾纸上只有房子和乱线，没有人，没有狗，右边三分之一是空的。
+4. 他的手没有挡住房子。
+5. 冰箱上的餐巾纸看得出是画过的纸，没有文字。
+6. 她的针织衫是明确的红，画面里没有别的红色大色块抢它。
 
 说明：两个人面朝我们，按常理餐巾纸上的画对我们是倒着的。这里故意画成正的，开头和结尾才能一眼看懂。
 
@@ -55,7 +61,7 @@ Only these two people. The man has exactly two hands and the woman has exactly t
 挂图：只挂 Image 1 = 从定稿 A 里裁出的餐巾纸特写。A 定稿后把图发给我，我来裁。
 
 ```
-[Image 1: napkin crop from frame A] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the paper texture, the warm daylight, the wooden table, the napkin with its size and position, the blue scribbled loops on the left.
+[Image 1: napkin crop from frame A] This is an edit of image 1, not a new picture. Controls: everything. Keep exactly: the camera and framing, the art style, the paper texture, the soft morning daylight, the wooden table, the napkin with its size and position, the blue scribbled loops on the left.
 
 Vertical 9:16, one single still image.
 
@@ -63,7 +69,7 @@ Change only these four things:
 1. Remove the man's hand and the pen. Where they were, there is only the napkin and the table.
 2. The napkin has been crumpled into a ball and smoothed flat again: it is covered in soft creases and fold lines, its edges slightly uneven. It lies flat.
 3. The little blue house has dissolved: where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
-4. In the blank space on the right stands one tiny, simple tree with a thin trunk and bright red leaves, the red of a red knit sweater, about as tall as the house was. It is crisp and sharp, not blurred.
+4. In the blank space on the right stands one tiny, simple tree with a thin trunk and deep muted red leaves, about as tall as the house was. It is crisp and sharp, not blurred.
 
 No people, no hands, no dog, no drops on the table. Nothing else is added or moved. No text.
 ```
