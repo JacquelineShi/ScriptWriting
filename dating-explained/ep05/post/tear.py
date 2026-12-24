@@ -5,6 +5,12 @@ usage: python3 tear.py in.mp4 out.mp4"""
 import sys,subprocess,cv2,numpy as np
 src,dst=sys.argv[1:3]
 c=cv2.VideoCapture(src);W,H=int(c.get(3)),int(c.get(4));fps=c.get(5);K=W/480
+FL='flags=bicubic+accurate_rnd+full_chroma_int+full_chroma_inp'
+class Reader:                            # exact bt709 decode; OpenCV's own reader shifts the colour
+    def __init__(s):s.p=subprocess.Popen(['ffmpeg','-v','error','-i',src,'-vf','scale=in_color_matrix=bt709:in_range=tv:out_range=pc:'+FL,'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    def read(s):
+        d=s.p.stdout.read(W*H*3);return (len(d)==W*H*3,np.frombuffer(d,np.uint8).reshape(H,W,3) if len(d)==W*H*3 else None)
+c=Reader()
 CLEAN=(41.34,41.50); LOW=(41.62,41.85)   # clean top (before the old drop), clean bottom (after her hand)
 HIT1,HIT2=42.12,43.35
 P1,P2=(200,424),(181,448); R1,R2=47,31
@@ -16,7 +22,7 @@ while 1:
     if CLEAN[0]<=n/fps<=CLEAN[1]:fr.append(f.astype(np.float32))
     if LOW[0]<=n/fps<=LOW[1]:lo.append(f.astype(np.float32))
     n+=1
-plate=np.mean(fr,0);h=H*3//4;plate[h:]=np.mean(lo,0)[h:];c.release()
+plate=np.mean(fr,0);h=H*3//4;plate[h:]=np.mean(lo,0)[h:]
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)/K
 rng=np.random.default_rng(5)
 def noise(cell):
@@ -64,8 +70,8 @@ def watery(im,t):
     q=cv2.remap(im.astype(np.float32),mx.astype(np.float32),my.astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     b1=gb(q,3.4*s);m=np.clip(low*s*1.2,0,1)[...,None]
     return b1*m+gb(q,1.5*s)*(1-m)
-c=cv2.VideoCapture(src)
-p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-i',src,'-map','0:v','-map','1:a','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-crf','14','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-c:a','copy','-movflags','+faststart',dst],stdin=subprocess.PIPE)
+c=Reader()
+p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-i',src,'-map','0:v','-map','1:a','-vf','scale=in_range=pc:out_color_matrix=bt709:out_range=tv:'+FL,'-c:v','libx264','-crf','14','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-c:a','copy','-movflags','+faststart',dst],stdin=subprocess.PIPE)
 for i in range(n):
     f=c.read()[1];t=i/fps
     if t>=WELL[0]:
