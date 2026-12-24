@@ -121,6 +121,47 @@ Nothing else is added, moved or redrawn. The house on the napkin stays upside do
 
 ---
 
+### A5 · 从头出一张 · From scratch, Seedream | start frame
+
+2026-12-24，Jackie 要在 TapNow 里用 Seedream 从头出首帧，提示词里写清楚手的规则。A3、A4 不用了。
+
+挂图：只挂 Image 1 = `ref-look-no-hands.png`（首帧的上半部分，没有手。不要挂整张首帧，画错的手会被照抄。）
+餐巾纸先留白，房子和乱线由我贴回去，方向才不会错，也和尾帧是同一栋房子。
+
+```
+[Image 1] Match image 1 exactly for: the art style, the fine dark linework, the flat muted colours, both faces, the hair, the clothes, the kiss, the window and the fridge. Image 1 shows only the upper part of the scene. Draw the whole scene as one new picture, with the arms, the hands and the breakfast table below.
+
+Vertical 9:16. A quiet Sunday morning in a small New York kitchen. A man and a woman sit side by side behind a wooden breakfast table, facing us, seen from the front and slightly from above. Their faces are in the upper middle of the picture and the table fills the lower third. He is on the left, in a white shirt with the sleeves rolled to the elbow, kissing her forehead, his brow smooth and relaxed. She is on the right, in a loose red knit sweater, leaning on his shoulder with a faint private smile, eyes lowered.
+
+THE HANDS ARE THE MOST IMPORTANT PART OF THIS PICTURE. Exactly three hands are visible: his right hand, her right hand and her left hand. His left arm is behind her back and cannot be seen. Draw every hand with correct adult anatomy:
+- Each hand has one thumb and four fingers.
+- The thumb is different from the fingers: clearly shorter, clearly thicker, with a wider nail. It grows from the side of the palm, low down near the wrist, and there is an open V-shaped gap between the thumb and the index finger.
+- The four fingers have different lengths: the middle finger is the longest, the index and ring fingers are a little shorter, the little finger is the shortest and thinnest.
+- Her two hands are the same size, a matching pair. The length of each hand, from wrist to fingertip, is about the same as the distance from her chin to the middle of her forehead. His hand is a little larger than hers.
+
+Where each hand is:
+1. HER LEFT HAND, on the right side of the picture. It lies relaxed on the table, palm down, fingers pointing towards us, fingertips on the edge of the napkin. We see the back of the hand. From left to right in the picture: thumb, index finger, middle finger, ring finger, little finger. The thumb is on the side of the napkin. The little finger is on the side of the plate.
+2. HER RIGHT HAND, on the left side of the picture. Her arm reaches across in front of him and the hand rests on his forearm, palm down, fingers pointing left. We see the back of the hand. The thumb is at the bottom of the hand, nearest to us. The little finger is at the top, farthest from us.
+3. HIS RIGHT HAND, on the left side of the picture, lower down. It holds a blue pen the way a person writes, between the thumb and the index finger, with the other fingers curled underneath. The tip of the pen touches the left part of the napkin.
+
+On the table: one large square white paper napkin lies flat in the middle, close to us. The napkin is completely blank. On each side of it, one full breakfast plate with a fried egg and toast, and one white mug of coffee. The plates and mugs do not touch or cover any hand.
+
+Behind them: a window on the left with a pale blue daytime sky and a small simple New York skyline, no lights in the buildings. A cream fridge on the right with five small paper napkins held by round magnets, each with one tiny blue doodle: a cup, a cloud, a star, a few loops, a spiral.
+
+Adult faces and natural adult proportions, calm and restrained, flat 2D illustration. Not Disney, not Pixar, not 3D, no big round eyes, no glossy shading. No text, letters or borders.
+```
+
+出来先看四处：
+
+1. 她的两只手一样大。
+2. 两根大拇指都比其他手指短，也更粗。右边那只，大拇指靠餐巾纸。左边那只，大拇指离我们最近。
+3. 画面里一共三只手。
+4. 两张脸和 Image 1 一样，没有变成迪士尼。
+
+A5 定稿后：贴回房子和乱线，从新图重新裁 `napkin-crop.png`，尾帧 B 也用 Seedream 出。在那之前先不要出尾帧。
+
+---
+
 ### B · 剩下的 · What remains | end frame
 
 只有餐巾纸。房子已经被眼泪化开，乱线还在，左边那棵小红树清清楚楚。
