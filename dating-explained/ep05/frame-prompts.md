@@ -186,3 +186,36 @@ No people, no hands, no pen, no dog. Nothing else is added or moved. No text.
 1. 红树是画面里最清楚的东西，只有一棵，完整地长在纸上。
 2. 房子看得出是化开的，不是被擦掉的。
 3. 乱线还在原来的位置，没有变成狗。
+
+（以上 B 对应 ChatGPT 版首帧，不用了。用下面的 B2。）
+
+---
+
+### A5 · 结果 · Result
+
+2026-12-24，Jackie：Seedream 这张好很多。原图 `A5-seedream.png`。贴回房子和乱线后是 **`frame-A-seedream.png`，首帧用这张。**
+
+---
+
+### B2 · 剩下的 · What remains | end frame, Seedream
+
+挂图：只挂 Image 1 = `napkin-crop-seedream.png`（她低头看的角度，桌子和纸的颜色取自新首帧，房子和乱线是同一套线稿）。
+
+```
+[Image 1] This is an edit of image 1, not a new picture. Keep exactly: the camera looking straight down, the framing, the flat 2D illustration style with fine dark outlines, the colours, the wooden table, the white paper napkin with its size, its position and its corner pointing down, and the blue scribble on the right.
+
+Vertical 9:16, one single still image, soft morning daylight.
+
+Change only these three things:
+1. The napkin has been crumpled into a ball and smoothed flat again. It lies flat, covered in soft creases and fold lines, its edges slightly uneven.
+2. The little blue house in the centre has dissolved in water. Where it was there is one soft, wet bloom of pale blue ink spreading into the paper, with only a faint trace of the roof line left.
+3. On the blank paper to the left of the house stands one tiny, simple drawn tree with a thin trunk and deep muted red leaves, about as tall as the house was. The whole tree is on the napkin, crisp and sharp.
+
+Only the table and the napkin are in the picture. No people, no hands, no pen, no dog, no text.
+```
+
+出来先看三处：
+
+1. 红树只有一棵，完整地长在纸上，是画面里最清楚的东西。
+2. 房子像被水化开的，不是被擦掉的。
+3. 乱线还在右边，餐巾纸还是尖角朝下。
