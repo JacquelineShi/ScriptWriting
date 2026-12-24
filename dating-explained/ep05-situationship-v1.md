@@ -16,7 +16,7 @@ A Bondary Original · Script V1 · 2026-12-24 · 由 Future Faking V2 改来 · 
 
 ## 中文速览
 
-**一句话（Jackie）**：You fell in love with something he never promised. 你爱上的，是他从来没有答应过的东西。
+**一句话（Jackie）**：You fell in love with the life he never promised. 你爱上的，是他从来没有答应过的那种生活。
 
 **情绪**：哀悼一个永远不会来的未来。难受的地方在于你连怪他都没有理由。他没有骗你，他什么都没说过。
 
@@ -145,7 +145,7 @@ situationship
 sit · u · a · tion · ship   noun
 
 You fell in love
-with something
+with the life
 he never promised.
 ```
 
