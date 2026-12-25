@@ -3,6 +3,25 @@
 只适用于 Dating, Explained.，不影响其他系列。
 For Dating, Explained. only; other series keep their own rules.
 
+## 文案里的互动 · Asking for comments
+
+Jackie，2026-12-25：每一集的文案都要请大家留言，从 EP06 开始。
+From EP06 on, every caption asks viewers to comment (Jackie, 2026-12-25).
+
+- 位置：第一段之后，系列介绍之前。先问一个问题，再请大家把故事留在评论区。
+  After the first paragraph and before the series line: one question, then the invitation.
+- 问题直接问观众自己的经历，用 "have you ever..." 这类问法，跟这一集的主题有关。
+  Ask about the viewer's own experience, on the episode's theme, in a form like "have you ever...".
+- 不要写成像文案在接着讲故事的句子。Jackie 没选 "wine, coffee or a movie: which one are you picking?"，因为不像在问观众。
+  It must read as a question to the viewer, not as more copy.
+- 问题每集换。邀请这句可以沿用："leave your story in the comments. we might feature it."
+  The question changes each episode; the invitation can stay the same.
+
+例子 · Example (EP06)：
+```
+have you ever been on a great date and still opened the apps on the way home? leave your story in the comments. we might feature it.
+```
+
 ## 标签 · Hashtags
 
 - 一共五个。第五个固定用 `#animation`，从 EP04 开始，代替 `#animatedseries`（Jackie，2026-12-23）。已经发布的 EP01 到 EP03 不改。
