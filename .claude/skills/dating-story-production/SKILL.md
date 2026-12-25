@@ -1,6 +1,6 @@
 ---
 name: dating-story-production
-description: Produce episodes of Love & Other Uncertainties, the Bondary Originals animated dating micro-drama (Emma, Ben; 30-second vertical clips for Instagram Reels and TikTok), through three approval-gated outputs - episode script, storyboard image prompt pack, and final scene prompt pack for TapNow. Use whenever the user works on this series or a dating story episode - story ideas, hooks, scripts, storyboard or video prompts, reference continuity, transitions, sound design, reviewing generated clips, or reading episode performance.
+description: Produce episodes of Love & Other Uncertainties, the Bondary Originals animated dating micro-drama (Emma, Ben; 30-second vertical clips for Instagram Reels and TikTok), through three approval-gated outputs - episode script, storyboard image prompt pack, and final scene prompt pack for TapNow. Also the layout and rules for image and video prompts of Dating, Explained., the Bondary series with no dialogue and exaggerated visual metaphors (read dating-explained/motion-style.md with it). Use whenever the user works on either series or a dating story episode - story ideas, hooks, scripts, storyboard or video prompts, reference continuity, transitions, sound design, reviewing generated clips, or reading episode performance.
 ---
 
 # Dating Story Production Skill
