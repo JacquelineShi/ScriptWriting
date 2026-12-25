@@ -1,6 +1,6 @@
 ---
 name: dating-story-post-production
-description: Finish an episode of Love & Other Uncertainties (Bondary Originals' animated dating series with Emma and Ben) once its scene clips are generated - join the clips in order, find and fix pops at the cuts and drifting sync, match colour between clips, add subtitles, the opening title and optional on-screen text, the 1-second end card, and make the cover image. Use whenever the user uploads generated scene clips for this series, or asks to stitch, join, assemble or export an episode, add subtitles, fix a noise or colour jump at a cut, or make the cover, thumbnail or end card, even if they only ask for one of these steps. Scripts and storyboard/video prompts belong to dating-story-production, and captions and hashtags to bondary-content-writing.
+description: Finish an episode of Love & Other Uncertainties (Bondary Originals' animated dating series with Emma and Ben) once its scene clips are generated - join the clips in order, find and fix pops at the cuts and drifting sync, match colour between clips, add subtitles, the opening title and optional on-screen text, the 1-second end card, and make the cover image. Also holds the file naming for finished films of Dating, Explained. and points to where that series' finishing lives. Use whenever the user uploads generated scene clips for either series, or asks to stitch, join, assemble or export an episode, add subtitles, fix a noise or colour jump at a cut, or make the cover, thumbnail or end card, even if they only ask for one of these steps. Scripts and storyboard/video prompts belong to dating-story-production, and captions and hashtags to bondary-content-writing.
 compatibility: Needs a shell with ffmpeg, Python 3 (numpy, Pillow), Node with Playwright and Chromium, and for subtitles `pip install faster-whisper` with network access to download its speech model.
 ---
 
@@ -17,6 +17,17 @@ Unless the user asks otherwise, deliver these five files, named by episode (`EP0
 3. the subtitle file (`.srt`), which the user can import into CapCut/剪映 to restyle
 4. the cover image, 1080x1920
 5. the end card, 1080x1920
+
+### File names for "Dating, Explained."
+
+Jackie, 2026-12-25; for this series only. Love & Other Uncertainties keeps the names above.
+
+- Film: `EPNN_What [Word] Looks Like.mp4`, for example `EP06_What Modern Dating Looks Like.mp4` or `EP04_What Mama's Boy Looks Like.mp4`. The words match the YouTube title.
+- Cover: the same name plus ` - cover`, for example `EP06_What Modern Dating Looks Like - cover.png`.
+- Write the title without the episode number into the video file as well: `ffmpeg ... -metadata title="What Modern Dating Looks Like"`.
+- This is for order and in case a platform reads it; no platform is known to rank by file name. The title and caption still carry the keywords.
+
+The rest of this series' finishing (end card, cover layout, assembly) lives in `dating-explained/tools/` and `dating-explained/epNN/post/`, and its publishing rules in `dating-explained/publishing.md`. The fixed choices below belong to Love & Other Uncertainties.
 
 ## The series' fixed choices
 

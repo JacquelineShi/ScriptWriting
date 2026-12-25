@@ -5,8 +5,8 @@ For Dating, Explained. only; other series keep their own rules.
 
 ## 文件名 · File name
 
-Jackie，2026-12-25：交给她的成片用这一集的标题命名，"What Modern Dating Looks Like.mp4"、"What Mama's Boy Looks Like.mp4"，不用 EP06_HD 这类名字。视频文件里的 title 信息也写成同一句。封面同名，后面加 " - cover"。
-Name the finished film after the episode title, "What [word] Looks Like.mp4", and write the same line into the file's title metadata. The cover takes the same name plus " - cover" (Jackie, 2026-12-25).
+Jackie，2026-12-25：成片用集数加标题命名，`EP06_What Modern Dating Looks Like.mp4`、`EP04_What Mama's Boy Looks Like.mp4`。视频文件里的 title 信息写标题，不带集数。封面同名，后面加 " - cover"。
+Name the finished film with the episode number and title, `EP06_What Modern Dating Looks Like.mp4`; write the title, without the number, into the file's title metadata. The cover takes the same name plus " - cover" (Jackie, 2026-12-25).
 
 ## 文案里的互动 · Asking for comments
 
