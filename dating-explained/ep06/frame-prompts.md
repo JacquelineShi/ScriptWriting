@@ -106,3 +106,35 @@ Exactly three people: the tiny man on the red plate, the tiny sleeping woman on 
 2. 他和后面的女人手势、笑一模一样，一前一后。这是最后的笑点。
 3. 他看右边的盘子，她看他。
 4. 吧台后面没有第二个他，构图和 A 对得上。
+
+第一张 · 2026-12-25：`frame-B-take1.webp`，Jackie 觉得不对。后面的女人、同步搓手、笑和视线都对。不对的是：鱼片又变回写实的生鱼；他上半身直直竖着，像插在鱼上；右边的女生露着腿，没有变成寿司。
+
+---
+
+### B2 — 他和鱼片连成一体 · One body | end frame
+
+挂图：Image 1 = `dating-explained/ep06/frame-B-take1.webp`；Image 2 = `dating-explained/ep06/frame-A.webp`
+
+```
+[Image 1: end frame, first take] This is an edit of image 1, not a new picture. Keep exactly: the camera and framing, the art style, the light, the blonde woman with her face, smile, hands and lavender blouse, the wall, the window and the city, the counter, the conveyor belt, the red plate, the block of white rice, the wasabi and the ginger, the tiny man's face, hair and smile.
+[Image 2: approved start frame] Controls: the red cloth that covers the rice, and the long reclining line of the body. Do not take from image 2: the woman, her scarf, her wine glass, the full-size man.
+
+Vertical 9:16, one single still image.
+
+Change only these three things:
+
+1. The red topping on the red plate. Remove the glossy fish. Put back the red cloth from image 2, exactly as it is there: the same soft matte woollen fabric, the same plain warm red, the same soft gathered folds at the waist, the same shape drooping over the right end of the rice, and only a few pale stripes at the far right end. It is cloth, not fish: no shine, no stripes near his waist.
+
+2. The tiny man's pose. He no longer sits upright. He reclines along the rice like someone lounging on a long sofa: his shoulders low at the left end, his back leaning on the rice, his chest turned to us, his body in one long low flowing line from his shoulders down into the red cloth, the same line as the body in image 2. The red cloth starts at his waist, gathered softly over the bottom of his navy jacket and white shirt, so that the jacket has no visible hem. His dark red tie lies down his shirt and its end melts into the red cloth, with no tip and no edge. No legs visible. His two palms stay pressed together in front of his chest, rubbing his hands, and he still looks to the right at the white plate with the same smile.
+
+3. The tiny woman on the white plate. Keep her curly auburn hair and sleeping face. Now she wears a black long-sleeved top, and from her waist down she is the same matte red cloth lying over the rice, like the body in image 2. No bare legs.
+
+Nothing else is changed. The man and the blonde woman each have exactly two hands. No text.
+```
+
+出来先看：
+
+1. 从他的肩膀到鱼片尾巴是一条斜下来的线，不是一个人竖着插在上面。
+2. 红布和 A 一样是哑光的布，条纹只在尾巴。
+3. 领带没有尖角，西装没有下摆。
+4. 后面的女人没有变。
