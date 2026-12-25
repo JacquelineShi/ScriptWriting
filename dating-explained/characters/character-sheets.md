@@ -56,3 +56,29 @@ Exactly six figures, no other people. No props, no furniture. No text, labels, a
 2. 她的正脸。之前的定稿图里都是侧面或四分之三，正脸是模型第一次画，这一张最要挑。
 3. 衣服六处一致：围巾长度，耳环两边都有，领带颜色。
 4. 他的领带、西装是平整的，没有带进围兜和脐带。
+
+---
+
+## 第一轮结果 · 2026-12-25
+
+- **她**：`her-sheet.webp`，建议定稿。小问题：围巾正面图两头都在胸前，背面图两头都在背后。统一按正面图写：绕一圈，两头垂在胸前。
+- **他**：`him-sheet-take1.webp`。四分之三、侧面、全身都对；正脸偏困、偏憨，改这一处。
+
+### 他 2 — 只改正脸 · Front face only
+
+挂图：Image 1 = `him-sheet-take1.webp`
+
+```
+[Image 1: character sheet] This is an edit of image 1, not a new picture. Keep exactly: the layout, the background, all six figures with their size and position, the hair, the suits, the shirts, the ties, the shoes, the hands, the three-quarter portrait, the profile portrait, the side and back figures.
+
+Horizontal 16:9, one single still image.
+
+Change only his face in the two front views: the large portrait at top left, and the small face of the front figure below it. He must be the same man as in the three-quarter portrait, only handsome and awake:
+1. Eyebrows: just as thick, but level and strong, not slanting up in the middle. The eyebrow on the right side of the picture is raised slightly higher than the other.
+2. Eyes: relaxed but alert, the upper lids a little higher, a clear warm look straight at us. Not sleepy.
+3. Nose: a little shorter and slimmer from the front.
+4. Jaw: a little shorter and more defined.
+5. Mouth: a charming closed-mouth smile, one corner a little higher than the other.
+
+Nothing else is changed. No text.
+```

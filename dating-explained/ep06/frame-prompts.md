@@ -10,17 +10,18 @@
 
 ### A — 红盘 · The red plate | start frame
 
-挂图：Image 1 = `dating-explained/ep06/ref-ep04-frame-A.webp`（EP04 首帧，画风和两个人）；Image 2 = `dating-explained/ep06/ref-ep04-frame-B.webp`（EP04 尾帧，只取他的正脸）
+挂图：Image 1 = `dating-explained/ep06/ref-ep04-frame-A.webp`（只取画风）；Image 2 = `dating-explained/characters/her-sheet.webp`；Image 3 = 他的设定图定稿（正脸改好的那张）
 
 ```
-[Image 1: approved frame] Controls: the art style, the brushy paper texture, the warm daylight with clear-edged patches of sun, the level of detail, and both people. Keep exactly: her face, long black hair with blunt bangs, black turtleneck, gold hoop earring and red scarf; his tousled dark brown hair, build, navy suit, white shirt and dark red tie. Do not take from image 1: the round table, the food, the lamp, the briefcase, their poses.
-[Image 2: the same man] Controls: his face seen from the front only: long angular face, thick eyebrows, half-closed eyes, charming closed-mouth smile. Do not take anything else from image 2.
+[Image 1: approved frame] Controls: the art style only: the brushy paper texture, the warm daylight with clear-edged patches of sun, the level of detail. Do not take from image 1: the people, the round table, the food, the lamp, the briefcase.
+[Image 2: her character sheet] Controls: the woman: her face, long black hair with blunt bangs, black turtleneck, gold hoop earrings, red scarf. Do not take from image 2: the standing poses, the empty background, the layout.
+[Image 3: his character sheet] Controls: the man: his face as in the large front portrait, tousled dark brown hair, navy suit, white shirt, dark red tie. Do not take from image 3: the standing poses, the empty background, the layout.
 
 Vertical 9:16, one single still image.
 
 A bright conveyor-belt sushi restaurant at lunchtime. The camera is on the kitchen side of the belt, level with the plates, looking straight across the belt and the counter at a customer.
 
-Foreground, lower half of the picture: a conveyor belt runs straight across from the left edge to the right edge. In its centre, very large and close to us, is one round glossy red plate, almost as wide as the picture. On it is one piece of tuna nigiri sushi made of the woman from image 1, now tiny. A long, low, oval block of white rice lies across the plate. She lies on her side along the top of the rice, exactly where the slice of fish would be, her head on the left. Her red scarf, wrapped around her neck, has become very wide and long: it is the slice of tuna. It lies over her body and the rice from her shoulders to the right end like one smooth thick slice of raw tuna, with a few soft pale-pink diagonal stripes, its end hanging over the right end of the rice and hiding her legs and feet. At first glance she is a piece of sushi.
+Foreground, lower half of the picture: a conveyor belt runs straight across from the left edge to the right edge. In its centre, very large and close to us, is one round glossy red plate, almost as wide as the picture. On it is one piece of tuna nigiri sushi made of the woman from image 2, now tiny. A long, low, oval block of white rice lies across the plate. She lies on her side along the top of the rice, exactly where the slice of fish would be, her head on the left. Her red scarf, wrapped around her neck, has become very wide and long: it is the slice of tuna. It lies over her body and the rice from her shoulders to the right end like one smooth thick slice of raw tuna, with a few soft pale-pink diagonal stripes, its end hanging over the right end of the rice and hiding her legs and feet. At first glance she is a piece of sushi.
 
 Her head rests on one bent arm in its black sleeve, her face is turned to us and clearly visible, the blunt bangs and the gold hoop earring showing, eyes closed, a faint smile, her long black hair falling behind her over the rice. In her other hand she holds a small full glass of red wine upright.
 
@@ -28,7 +29,7 @@ Beside the rice on the same plate: a small dab of green wasabi and two thin slic
 
 At the right edge of the picture, partly cut off, a plain white plate with one real piece of tuna nigiri: the same shape, the same red, the same pale stripes as her scarf.
 
-Behind the belt, upper half of the picture: a light wooden counter and the man from image 1 sitting at it, seen from the chest up, full human size, directly behind the red plate, facing us, with the face from image 2. Tousled dark brown hair, navy suit, white shirt, dark red tie. He looks down at the red plate with calm, polite interest, like a customer studying a menu, the beginning of a smile.
+Behind the belt, upper half of the picture: a light wooden counter and the man from image 3 sitting at it, seen from the chest up, full human size, directly behind the red plate, facing us. Tousled dark brown hair, navy suit, white shirt, dark red tie. He looks down at the red plate with calm, polite interest, like a customer studying a menu, the beginning of a smile.
 
 Behind him: a plain warm cream wall and a wide window with blue sky and a hazy blue New York skyline.
 
