@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.4 (Claude edition)
+Version 1.5 (Claude edition)
 
 ## Purpose and format
 
@@ -199,6 +199,17 @@ Sound: [dialogue and delivery, ambience, synchronised effects, silences, what is
 With more than one clip, open the pack with the cut-by-cut table (接点 / 画面怎么接 / 声音怎么接), from the first frame of the film to the end card; both sides of each row must match the clips' Transition out and Transition in. Full worked examples: `episodes/ep03/tapnow-video-prompts-v6.md`; for clips with a start and an end frame, `dating-explained/ep03-ghosting-v7.md`.
 
 "Dating, Explained." uses the same two layouts with its own style line and motion rules (`dating-explained/motion-style.md`). Those exaggerated motion rules do not apply to Love & Other Uncertainties.
+
+**Sound line for "Dating, Explained."** (Jackie, 2026-12-25; this series only, Love & Other Uncertainties keeps its dialogue and ambience). Write it the way Ghosting did:
+
+- Open with one general sentence and no more: "Sound: no music, sound effects only."
+- Then list the sounds in the order of the actions. Name what makes each one and how long it runs, so it lasts as long as its action: "a long squeak down the pane", "one loud kiss", "slow, straining wing beats that keep going".
+- Write silence only at the one or two moments that need it ("then silence while she stares").
+- Do not write ambience or a machine's running noise. The conveyor hum written into Modern Dating take 2 was very distracting.
+- No blanket rule such as "short and clean" or "silent the rest of the time": a big action could lose its sound before it ends.
+- Whether the music is generated with the clip or added after the edit is still Jackie's call: ask before writing the line. Music baked into a take breaks when the picture is edited.
+
+Example (Ghosting, clip 1): "Sound: no music, sound effects only. Rushing wings at full level from the first frame, a rubbery splat, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh across the street, one loud kiss, paper rustling, furious pen scratching, one soft pat, a tiny tok as the peanut is caught. His pen is scratching again on the last frame."
 
 For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
 
