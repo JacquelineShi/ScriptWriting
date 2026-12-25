@@ -1,0 +1,58 @@
+# Dating, Explained. · 固定男女主设定图 · Character sheets
+
+每人一张，横版。上排三个大头像（正面、四分之三、侧面），下排三个全身（正面、侧面、背面）。
+脸要大，所以两个人不放在同一张里。两张用同一个模型出（EP04 定稿用的是 Seedream）。
+
+用法：
+
+- 出图片时挂设定图，管脸、发型、衣服。画风和情绪另外挂一张那一集的参考图。
+- 出视频时不挂设定图，只挂定稿的首尾帧，免得模型去抄设定图的姿势和白底。
+
+---
+
+### 她 · Her
+
+挂图：Image 1 = `ref-ep04-frame-A.webp`；Image 2 = `ref-ep03-couple.webp`
+
+```
+[Image 1: approved frame] Controls: the woman and the art style. Keep exactly: her face, long black hair with blunt bangs, black turtleneck, red scarf, gold hoop earring, slim black trousers and black heeled ankle boots, her tall slim build, the brushy paper texture. Do not take from image 1: the man, the table, the room, the window.
+[Image 2: the same woman from her other side] Controls: her face only. Do not take anything else from image 2.
+
+Horizontal 16:9, one single still image. A character reference sheet of this one woman on a plain, empty, light cream background, in soft even light.
+
+Top half: three large portraits side by side, from the shoulders up, all the same size. Left: her face straight from the front. Middle: her face in three-quarter view. Right: her face in full profile.
+Bottom half: three full-body standing figures side by side, all the same height, head to shoe fully visible. Left: from the front. Middle: from the side. Right: from the back, showing her long hair and the scarf. Arms relaxed at her sides, both hands visible and empty.
+
+She is the same person in all six: an East Asian woman in her early thirties, long oval face, defined cheekbones, narrow half-closed phoenix eyes with small dark irises, straight thin brows under the bangs, red lips, a small knowing closed-mouth smile. The red scarf is wrapped once around her neck, its two ends hanging down, the same length in every view. A gold hoop earring in each ear.
+
+Exactly six figures, no other people. No big round eyes, no props, no furniture. No text, labels, arrows, borders or signs.
+```
+
+---
+
+### 他 · Him
+
+挂图：Image 1 = `ref-ep04-frame-B.webp`；Image 2 = `ref-ep04-frame-A.webp`
+
+```
+[Image 1: approved frame] Controls: the man's face from the front, his hair and the art style. Keep exactly: his long angular face, thick eyebrows, half-closed eyes, tousled dark brown hair, the brushy paper texture. Do not take from image 1: the bib, the bare belly, the pink cord, the open jacket, his lying pose, the mother, the room.
+[Image 2: the same man at dinner] Controls: his profile, his build and his outfit: navy suit, white shirt, dark red tie. Do not take from image 2: the woman, the table, the room, the window.
+
+Horizontal 16:9, one single still image. A character reference sheet of this one man on a plain, empty, light cream background, in soft even light.
+
+Top half: three large portraits side by side, from the shoulders up, all the same size. Left: his face straight from the front. Middle: his face in three-quarter view. Right: his face in full profile.
+Bottom half: three full-body standing figures side by side, all the same height, head to shoe fully visible. Left: from the front. Middle: from the side. Right: from the back. Arms relaxed at his sides, both hands visible and empty.
+
+He is the same person in all six: a handsome, warm man in his mid thirties, tall and broad-shouldered, a long nose, a strong jaw, clean-shaven, a charming closed-mouth smile, never sly. In every view the navy suit jacket is neatly buttoned over the white shirt and dark red tie, with matching navy trousers, a black belt and black leather shoes.
+
+Exactly six figures, no other people. No props, no furniture. No text, labels, arrows, borders or signs.
+```
+
+---
+
+出来先看：
+
+1. 六个头像和全身是同一张脸，和 EP04 一眼对得上。
+2. 她的正脸。之前的定稿图里都是侧面或四分之三，正脸是模型第一次画，这一张最要挑。
+3. 衣服六处一致：围巾长度，耳环两边都有，领带颜色。
+4. 他的领带、西装是平整的，没有带进围兜和脐带。
