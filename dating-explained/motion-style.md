@@ -106,10 +106,13 @@ Each window is choreography, not a list of events.
   When a face carries the beat, write the camera: "the camera pushes in to a close-up of her face".
 - **Order inside a beat follows perception**: she notices, opens her eyes, then the smile drops.
 - **Last window settles on the end frame**: describe what the end frame shows, in its words.
-- **Sound line**: only the sounds the actions make, no background sound of any kind (Jackie,
-  2026-12-25: the hum under EP06 take 2 was very distracting). List one short sound per key
-  action and say it is silent in between, as EP03 did. Do not write ambience or a machine's
-  running noise. Wording: 没有音乐，没有环境声。只有动作发出的声音，一个动作一声，短而干净，做完就停，其他时候完全安静。
+- **Sound line**: write it the way EP03 Ghosting did (Jackie, 2026-12-25). Open with
+  "Sound: no music, sound effects only." and then list the sounds in the order of the actions,
+  each described by what makes it and how long it runs, so it lasts as long as its action:
+  "a long squeak down the pane", "one loud kiss", "slow, straining wing beats that keep going".
+  Silence is written only at the one or two moments that need it. No ambience and no machine
+  hum (the conveyor hum under EP06 take 2 was very distracting). No blanket rule such as
+  "short and clean" or "silent the rest of the time": it could cut a big action's sound off.
   Music in the generation or added later: Jackie has not decided. With music baked in, a
   picture edit breaks the music (Situationship, EP06).
 
