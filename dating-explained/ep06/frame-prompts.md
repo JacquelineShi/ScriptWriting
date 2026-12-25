@@ -199,3 +199,5 @@ Nothing else is changed. The man and the blonde woman each have exactly two hand
 1. 两条前臂从手肘到手指都完整，压在领带上面。
 2. 领带还是一整条，手的上方和下方接得上。
 3. 尾端是哑光暖红，和首帧 A 是一种东西。
+
+结果 · 2026-12-25：第四张三处都改对了，存为 `frame-B.webp`，建议定稿。视频提示词在 `video-prompt.md`。
