@@ -80,7 +80,8 @@ ground like a column; its base stays on the ground, it never floats."
 ### Recurring couple (from EP06 on)
 
 Jackie, 2026-12-25: the two people of EP04 are the fixed leads of this series, so followers
-recognise them. Reference: EP04's approved frames (`ep06/ref-ep04-frame-A.webp`, `-B.webp`).
+recognise them. Reference for image prompts: `characters/her-sheet.webp`
+and `characters/him-sheet.webp`. Video prompts attach only the approved start and end frames.
 
 - Her: long black hair with blunt bangs, black turtleneck, gold hoop earring, red scarf.
 - Him: tousled dark brown hair, thick eyebrows, navy suit, white shirt, dark red tie.

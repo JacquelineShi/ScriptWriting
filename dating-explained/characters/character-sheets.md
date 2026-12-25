@@ -82,3 +82,5 @@ Change only his face in the two front views: the large portrait at top left, and
 
 Nothing else is changed. No text.
 ```
+
+结果：正脸改好，存为 `him-sheet.webp`，用这一张（Jackie，2026-12-25：还是喜剧，但没那么蠢了）。

@@ -10,7 +10,7 @@
 
 ### A — 红盘 · The red plate | start frame
 
-挂图：Image 1 = `dating-explained/ep06/ref-ep04-frame-A.webp`（只取画风）；Image 2 = `dating-explained/characters/her-sheet.webp`；Image 3 = 他的设定图定稿（正脸改好的那张）
+挂图：Image 1 = `dating-explained/ep06/ref-ep04-frame-A.webp`（只取画风）；Image 2 = `dating-explained/characters/her-sheet.webp`；Image 3 = `dating-explained/characters/him-sheet.webp`
 
 ```
 [Image 1: approved frame] Controls: the art style only: the brushy paper texture, the warm daylight with clear-edged patches of sun, the level of detail. Do not take from image 1: the people, the round table, the food, the lamp, the briefcase.
