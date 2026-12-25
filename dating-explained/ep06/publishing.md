@@ -1,6 +1,6 @@
 # EP06 Modern Dating · 发布 · Publishing (2026-12-25)
 
-封面 · Cover: Jackie 选 C，约会到一半他的手伸向下一盘，"great date. what else is there?"（2026-12-25）。草稿是 `post/cover_options/EP06_cover_C_draft.png`，用 480p 原片 11.5 秒截的，等放大的视频到了重做成 `post/EP06_cover.png`。One shared Metricool post for all three platforms, same as EP01 to EP04. The YouTube title goes in its own field. Draft, waiting for Jackie.
+封面 · Cover: Jackie 选 C，约会到一半他的手伸向下一盘，"great date. what else is there?"（2026-12-25）。成品 `post/EP06_cover.png`，从 480p 原片 11.5 秒截的，放大后轻微锐化。One shared Metricool post for all three platforms, same as EP01 to EP04. The YouTube title goes in its own field. Draft, waiting for Jackie.
 
 **YouTube 标题 · YouTube title**
 ```

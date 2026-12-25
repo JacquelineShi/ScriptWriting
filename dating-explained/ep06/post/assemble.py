@@ -12,12 +12,14 @@ import subprocess, sys, os
 CARD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'EP06_endcard.png')
 out, clip = sys.argv[1:3]
 FPS, FADE, STAY = 24, 7, 12
+# SHARP=1 for the 480p original: a light sharpening after the enlargement. Not needed for a Topaz clip.
+SHARP = ',unsharp=7:7:0.8:7:7:0' if os.environ.get('SHARP') else ''
 HEAD = int(os.environ.get('HEAD', '23'))   # frames cut from the start
 DROP = list(range(869, 880)) + list(range(883, 911, 4)) + list(range(911, 935))   # frames left out
 n = 1080 - HEAD - len(DROP); cut = len(DROP) / FPS
 sel = "not(" + "+".join(f"eq(n\\,{i})" for i in DROP) + f"+lt(n\\,{HEAD}))"
 film = n + FADE; final = film + STAY; tap = n / FPS + .08
-f = (f"[0:v]fps=24,select={sel},setpts=N/24/TB,scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,setsar=1,format=yuv420p,trim=end_frame={n},setpts=PTS-STARTPTS,"
+f = (f"[0:v]fps=24,select={sel},setpts=N/24/TB,scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,setsar=1,format=yuv420p{SHARP},trim=end_frame={n},setpts=PTS-STARTPTS,"
      f"tpad=stop_mode=clone:stop={FADE},settb=1/24[film];"
      f"[1:v]scale=1080:1920,setsar=1,fps=24,format=yuv420p,trim=end_frame={FADE+STAY},setpts=PTS-STARTPTS,settb=1/24[card];"
      f"[film][card]xfade=transition=fade:duration={FADE/FPS}:offset={n/FPS}[v];"
