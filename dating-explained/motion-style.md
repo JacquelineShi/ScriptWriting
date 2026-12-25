@@ -77,6 +77,16 @@ signature accent (her red scarf), and how they behave ("every smile is open and 
 sly"). For a prop the model tends to misread, write the rule once: "It grows taller from the
 ground like a column; its base stays on the ground, it never floats."
 
+### Recurring couple (from EP06 on)
+
+Jackie, 2026-12-25: the two people of EP04 are the fixed leads of this series, so followers
+recognise them. Reference: EP04's approved frames (`ep06/ref-ep04-frame-A.webp`, `-B.webp`).
+
+- Her: long black hair with blunt bangs, black turtleneck, gold hoop earring, red scarf.
+- Him: tousled dark brown hair, thick eyebrows, navy suit, white shirt, dark red tie.
+
+Jackie，2026-12-25：EP04 的两个人是这个系列的固定男女主，老粉一眼认得出。
+
 ## 4. Writing each time window
 
 Each window is choreography, not a list of events.
