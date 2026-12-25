@@ -11,7 +11,7 @@ What Modern Dating Looks Like | Dating, Explained Ep. 6
 ```
 this is what modern dating feels like. the date is going well, and you're still wondering who else is out there.
 
-have you ever been on a great date and still opened the apps on the way home?
+have you ever been on a great date and still opened the apps on the way home? leave your story in the comments. we might feature it.
 
 Dating, Explained is an animated series that puts a name to the patterns of modern dating, from the team behind Bondary.
 ```
@@ -23,4 +23,4 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 核实情况 · Verification: #dating, #relationships and #datinglife were checked for earlier episodes. #animation is the fixed fifth tag (Jackie, 2026-12-23). #moderndating is this episode's own topic; no volume figure found on 2026-12-25, so its size is unverified.
 
-互动问题 · Question (Jackie, 2026-12-25)：文案里加一个让大家留言的问题，因为评论率一直偏低。Jackie 没选 "wine, coffee or a movie: which one are you picking?"：读起来像文案的一部分，不像在问观众。
+互动问题 · Question (Jackie, 2026-12-25)：文案里加一个让大家留言的问题，因为评论率一直偏低。Jackie 没选 "wine, coffee or a movie: which one are you picking?"：读起来像文案的一部分，不像在问观众。 问题后面请大家把故事留在评论区，可能会被选中（Jackie，2026-12-25）。
