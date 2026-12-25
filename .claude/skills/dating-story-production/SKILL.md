@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.6 (Claude edition)
+Version 1.7 (Claude edition)
 
 ## Purpose and format
 
@@ -19,9 +19,46 @@ Visual direction: the approved reference images define the look; from EP02 on, t
 
 - Do creative development, scriptwriting, scene planning, transitions, sound design and prompt writing here with Claude. TapNow is the execution tool; the user manually chooses references and generates clips after review.
 - Do not tell TapNow to discuss, rewrite, recast, batch-generate or autonomously expand the project. Do not initiate generation without approval. Never invent node IDs, asset names, model settings or credit costs.
-- Use concise, paste-ready English for every production artifact. Discuss feedback in the user's language. Give the requested stage only: if asked for scene-level plot, do not dump shot-by-shot prompts.
+- Write every video prompt in Chinese (Jackie, 2026-12-25), so that she can read it closely before she generates; dialogue a character speaks stays in English, in quotation marks. Other production artifacts are concise, paste-ready English unless she asks otherwise. Discuss feedback in the user's language. Give the requested stage only: if asked for scene-level plot, do not dump shot-by-shot prompts.
 - Reuse approved assets, generated clips and real product screenshots. Do not regenerate satisfactory material merely for uniformity. For revisions, change only the requested variables and preserve the rest.
 - Aim for minimum post-production. Generate dialogue, diegetic sound, action, expressions and camera movements with each video clip where the selected model supports them. Reserve editing for assembly, trims, essential sound overlap, and correction/compositing of text or UI if necessary. Do not assume a particular model supports audio, exact text or multi-shot output; verify when necessary.
+
+## Before any credits are spent (Jackie, 2026-12-25)
+
+Written after Modern Dating (Dating, Explained. EP06): seven versions of the video prompt, two paid takes, and the first take was the one used.
+
+1. **Pacing table first.** Before writing a video prompt, list every visible action in order, with the seconds it needs and the seconds it gets, and show Jackie the table in Chinese. See "Pacing" below.
+2. **She reads the prompt before it is used.** Hand over the Chinese prompt and wait for her yes. Nothing is ready to generate until she has said so.
+3. **Every place is written out.** For each location, `Setting held throughout` names the fixed objects, where they stand and the light, including places that appear for only a few seconds.
+4. **A re-run changes only what was agreed.** Start from the exact text of the best take, change only the sentences she agreed to, and list those sentences, old and new, for her yes. Do not touch or reword what already works.
+5. **Trim before re-rolling.** A slow start, a long hold or a small slip is fixed in the edit or left. Plan on at most two takes per episode; if the second fails, go back to the script and do not roll a third.
+6. **While she is discussing, discuss.** No new version until she asks for one or says yes to an offer.
+
+For a comic Dating, Explained. episode, also ask before the script is written: can the joke be told in one sentence, with one prop? Mama's Boy could (a cord pulls him home to his mother); Modern Dating needed its rules explained through three dates and four places, which gave both viewer and model more to follow.
+
+### Pacing: how much fits in how many seconds
+
+The model keeps to the timecodes closely. When a beat holds more than it can play, it drops or merges an action without warning.
+
+- Count actions one by one. "He puts the plate back and grabs the next one" is four: lift, scene sucked in, plate down on the belt, reach for the next.
+- Starting values, measured on Modern Dating take 1. Correct them with what later takes really show:
+
+| Action | Seconds |
+|---|---|
+| A quick gesture (rubbing hands, a grab, a plate put down) | 0.5 to 0.9 |
+| A scene popping open or being sucked away | 0.5 to 0.7, plus about 0.5 to take in the new place |
+| A slide or a run across the frame | 1.2 |
+| A transformation the viewer must follow | 1.3 |
+| Drinking a glass down | 1.8 |
+| A change of expression the viewer must read | at least 1, in close-up; about 1.5 at the turn of the story. 0.7 was too short to read |
+
+- Add the seconds up. If they exceed the time given, cut an action or lengthen the clip, and say which. Never squeeze the timecodes.
+- A cause and its effect are separate beats, and a reaction comes before the action it causes.
+- Look at the balance of the whole film: a crowded first half with a loose second half feels wrong even when every beat fits. Give time to the acting; cut holds.
+- Do not pad to reach a round length. If the actions add up to 38 seconds, the film is 38 seconds.
+- After each take, measure what the actions really took and use those numbers for the next prompt.
+
+Example, Modern Dating, the blue plate: lift and café sucked in (0.7), plate back on the belt (0.5), grab the yellow plate (0.5), chair drops back (0.5) needs 2.2 seconds at the least. The prompt gave 1.2, and the blue plate was never put back.
 
 ## Workflow — three outputs, three approval gates
 
@@ -29,7 +66,7 @@ There are exactly three standard production deliverables. Work on the requested 
 
 1. **Output 1 — Episode Script.** Develop the story concept and write the complete episode at scene level, with rough duration, story action, exact dialogue or messages, sound design, transition intent and relevant continuity references for each scene. Keep the focus on story and emotional progression; no second-by-second shot list or model prompt yet. Establish the concrete opening hook, emotional truth, dating dilemma, ending and the chosen level of product integration (including none). Plan the whole film before dividing it into generated clips. Stop for story approval.
 2. **Output 2 — Storyboard Prompt Pack.** From the approved script, write concise, individually paste-ready image prompts for the necessary storyboard frames. Include exact reference dependencies, composition, staging, visible emotional state, and opening/ending frame requirements where needed for transitions. A simple scene may need only one frame; add another only when necessary. A still image prompt must describe a single moment, not a sequence of movements. The user manually generates and approves the frames in TapNow. Stop before writing final video prompts unless requested.
-3. **Output 3 — Final Scene Prompt Pack.** After storyboard approval, deliver one generation-ready English video prompt per scene or necessary clip. This is the detailed scene breakdown and video prompt in a single deliverable; never create a separate duplicate director's script. Include reference wiring, global timing, local action/dialogue/camera beats, integrated sound, transition in/out and minimum post work. Use approved images as start frames where appropriate. The user reviews, pastes and manually generates each clip in TapNow.
+3. **Output 3 — Final Scene Prompt Pack.** After storyboard approval, deliver one generation-ready video prompt, in Chinese, per scene or necessary clip. This is the detailed scene breakdown and video prompt in a single deliverable; never create a separate duplicate director's script. Include reference wiring, global timing, local action/dialogue/camera beats, integrated sound, transition in/out and minimum post work. Use approved images as start frames where appropriate. The user reviews, pastes and manually generates each clip in TapNow.
 
 Review generated clips or final cuts when asked. Check character and art style continuity, performance, timing, dialogue, sound, mobile legibility, product accuracy and transitions. Recommend the smallest useful correction. Separate observations from assumptions, and state review limitations. Claude cannot hear audio: for a video file, look at sampled frames (extracted with ffmpeg where a shell is available) and the file's metadata, and ask the user how dialogue, lip sync and sound actually play rather than judging them.
 
@@ -113,7 +150,7 @@ Use repeated patterns over comparable episodes to guide small, testable changes.
 
 ## Output formats
 
-All three production outputs are written in English. Use the series brief in this skill and the approved assets without restating the entire brief in every episode. Put each text the user will paste into TapNow (every image prompt and video prompt) in its own fenced code block so it copies in one click; keep reference-attachment instructions and post notes outside it. Keep each scene self-contained enough to paste into TapNow while explicitly naming its dependencies. Use actual provided asset names or node tokens; if unavailable, use clearly labeled placeholders. Do not invent tokens.
+Outputs 1 and 2 are written in English; the video prompts of Output 3 are written in Chinese, with the layout labels in Chinese too (时长, 画幅, 首帧, 尾帧, 参考图, 提示词, 全程不变的场景, 开场衔接, 结尾衔接, 声音). A Chinese example of the layout is `dating-explained/ep06/video-prompt-v7.md`. Use the series brief in this skill and the approved assets without restating the entire brief in every episode. Put each text the user will paste into TapNow (every image prompt and video prompt) in its own fenced code block so it copies in one click; keep reference-attachment instructions and post notes outside it. Keep each scene self-contained enough to paste into TapNow while explicitly naming its dependencies. Use actual provided asset names or node tokens; if unavailable, use clearly labeled placeholders. Do not invent tokens.
 
 ### Output 1 — Episode Script
 
@@ -236,7 +273,9 @@ For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescr
 - The opening gives a cold viewer a clear, specific reason to continue; it delivers the promised tension without misleading clickbait.
 - The story conveys one emotional truth through believable action, dialogue or subtext, with room for a meaningful reaction.
 - The chosen product integration level is respected; if present, product insights and UI are accurate and legible. Important messages are legible in all episodes.
-- Prompts are concise, copy-ready English, not repetitive or overconstrained.
+- Prompts are concise and copy-ready, not repetitive or overconstrained: video prompts in Chinese, image prompts in English unless she asks for Chinese.
+- The pacing table was shown, and in every beat the seconds needed fit the seconds given.
+- For a re-run, the changed sentences were listed and approved, and a diff against the previous prompt shows nothing else changed.
 - No unapproved generation; user manually executes.
 
 For a concrete example and EP01 pilot lessons, read `references/ep01-pilot.md` when relevant.
