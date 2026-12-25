@@ -45,34 +45,61 @@ Only these two people: the tiny woman on the plate and the man behind the counte
 
 ---
 
-结果 · 2026-12-25：第一张就很好，存为 `frame-A.webp`，建议定稿。围巾没有变成鱼片，而是一片真的金枪鱼像被子一样盖着她，比原来的写法更像寿司，剧本和 B 都照这个改。
+第一张 · 2026-12-25：`frame-A-take1.webp`。构图、两个人、大小都对。写实的生鱼片直接压在她身上，Jackie 觉得太真、有点不舒服，要人和鱼片渐变成一体。原因在提示词：写了 raw tuna，又要求和旁边的真寿司一模一样，模型就照着画了一片真鱼。
+
+---
+
+### A2 — 围巾渐变成鱼片 · Scarf into sushi | start frame
+
+挂图：只挂 Image 1 = `dating-explained/ep06/frame-A-take1.webp`
+
+```
+[Image 1: first take] This is an edit of image 1, not a new picture. Keep exactly: the camera and framing, the art style, the colours, the light, the man, the wall, the window and the city, the counter, the conveyor belt, the red plate, the block of white rice, the wasabi and the ginger, the woman's face, hair, earring, black sleeves, pose and wine glass, the size and position of everything.
+
+Vertical 9:16, one single still image.
+
+Change only these two things:
+
+1. Remove the realistic slice of fish lying on the woman and her black trousers. Instead, her own red scarf becomes the topping of the sushi. It is one single continuous piece of fabric: wrapped around her neck as a soft red knitted scarf, it flows down over her chest, grows wider and wider, and from her waist down it has gradually turned into one smooth, tapering slice of sushi topping that lies along the whole rice and droops softly over its right end. The change is a slow gradient with no edge and no seam: plain red scarf at her neck, the first faint pale stripes at her waist, clear pale diagonal stripes at the far end. Her upper body and the slice are one single form, the way a mermaid's body flows into her tail. No legs are visible.
+The whole piece is drawn as flat, matte and simple as her scarf, in the same warm red: a stylised illustration made of cloth. Not realistic, not wet, not shiny, no meat texture. No fins, no scales.
+
+2. On the white plate at the right edge: redraw the topping in the same flat, matte, simple style, warm red with a few pale stripes.
+
+Nothing else is changed. No text.
+```
+
+出来先看：
+
+1. 从脖子到鱼片尾巴是一整条，中间没有接缝，没有露出黑裤子。
+2. 眯起眼睛还是一盘寿司。
+3. 哑光、平涂，没有生肉的反光。
 
 ---
 
 ### B — 他也在盘子上 · Also on the menu | end frame
 
-挂图：Image 1 = `dating-explained/ep06/frame-A.webp`；Image 2 = `dating-explained/characters/him-sheet.webp`（只取他的脸）
+挂图：Image 1 = 定稿的 A2；Image 2 = `dating-explained/characters/him-sheet.webp`（只取他的脸）
 
 ```
-[Image 1: approved frame A] This is an edit of image 1, not a new picture. Keep exactly: the camera and framing, the art style, the colours, the light and the shadows, the conveyor belt, the red plate with its size and position, the long block of white rice, the slice of raw tuna, the wasabi and the ginger, the white plate on the right with its rice and tuna, the wooden counter, the wall, the window and the city.
+[Image 1: approved frame A] This is an edit of image 1, not a new picture. Keep exactly: the camera and framing, the art style, the colours, the light and the shadows, the conveyor belt, the red plate with its size and position, the long block of white rice, the wasabi and the ginger, the white plate on the right with its rice and tuna, the wooden counter, the wall, the window and the city.
 [Image 2: his character sheet] Controls: the tiny man's face and hair only. Do not take anything else from image 2.
 
 Vertical 9:16, one single still image.
 
 Change only these three things:
 
-1. On the red plate: replace the tiny woman and her wine glass with the man from image 1, now exactly as tiny as she was. He is tucked under the same slice of tuna like a blanket, from the waist down. His upper body is raised, propped up at the left end of the rice, in his navy suit, white shirt and dark red tie. Tousled dark brown hair, thick eyebrows. His two palms are pressed together in front of his chest, rubbing his hands. He looks to the right, at the white plate, with a charming, confident, closed-mouth smile, completely at ease.
+1. On the red plate: replace the tiny woman and her wine glass with the man from image 1, now exactly as tiny as she was. His upper body is raised at the left end of the rice, in his navy suit, white shirt and dark red tie. Tousled dark brown hair, thick eyebrows. Where her red scarf turned into the sushi topping, now his dark red tie does the same: one continuous piece of fabric that starts at the knot of his tie, flows down, grows wider and wider, and from his waist down has gradually turned into the same smooth, tapering, pale-striped slice, lying along the whole rice and drooping softly over its right end. A slow gradient with no edge and no seam; his upper body and the slice are one single form, no legs visible. As flat, matte and simple as in image 1. His two palms are pressed together in front of his chest, rubbing his hands. He looks to the right, at the white plate, with a charming, confident, closed-mouth smile, completely at ease.
 
 2. Behind the counter, in the man's old place and at the same full human size: a different woman in her mid thirties, seen from the chest up, facing us. Short blonde hair, a long elegant face, half-closed eyes, a plain lavender blouse, small silver earrings. Her two palms are pressed together in front of her chest, rubbing her hands exactly like him. She looks down at the tiny man with exactly the same charming, confident, closed-mouth smile.
 
-3. On the white plate at the right edge: a tiny woman with curly auburn hair now lies asleep on the rice, tucked under that slice of tuna, only her head and one arm visible at its left end.
+3. On the white plate at the right edge: a tiny woman with curly auburn hair now lies asleep on the rice, her red dress flowing into that striped slice in the same way, only her head and one arm visible at its left end.
 
 Exactly three people: the tiny man on the red plate, the tiny sleeping woman on the white plate, the full-size woman behind the counter. The man appears only once. The man and the blonde woman each have exactly two hands. No wine glass, no chopsticks. No text, captions, borders or signs.
 ```
 
 出来先看四处：
 
-1. 盘子上的人是他，西装和领带都对，鱼片盖在他腿上。
+1. 盘子上的人是他，西装对，红领带从领结一路渐变成鱼片，没有接缝。
 2. 他和后面的女人手势、笑一模一样，一前一后。这是最后的笑点。
 3. 他看右边的盘子，她看他。
 4. 吧台后面没有第二个他，构图和 A 对得上。
