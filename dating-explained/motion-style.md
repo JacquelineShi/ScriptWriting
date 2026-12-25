@@ -106,9 +106,12 @@ Each window is choreography, not a list of events.
   When a face carries the beat, write the camera: "the camera pushes in to a close-up of her face".
 - **Order inside a beat follows perception**: she notices, opens her eyes, then the smile drops.
 - **Last window settles on the end frame**: describe what the end frame shows, in its words.
-- **Sound line**: sound effects only, no music (Jackie, 2026-12-25): one sound per key action
-  (a chime on each catch, a whoosh), and the silences. The music is made separately, to the
-  finished picture, because action, timing and music rarely all come out right in one take.
+- **Sound line**: only the sounds the actions make, no background sound of any kind (Jackie,
+  2026-12-25: the hum under EP06 take 2 was very distracting). List one short sound per key
+  action and say it is silent in between, as EP03 did. Do not write ambience or a machine's
+  running noise. Wording: 没有音乐，没有环境声。只有动作发出的声音，一个动作一声，短而干净，做完就停，其他时候完全安静。
+  Music in the generation or added later: Jackie has not decided. With music baked in, a
+  picture edit breaks the music (Situationship, EP06).
 
 ## 4a. Prompt layout
 
