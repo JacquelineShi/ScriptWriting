@@ -14,12 +14,12 @@ From EP06 on, every caption asks viewers to comment (Jackie, 2026-12-25).
   Ask about the viewer's own experience, on the episode's theme, in a form like "have you ever...".
 - 不要写成像文案在接着讲故事的句子。Jackie 没选 "wine, coffee or a movie: which one are you picking?"，因为不像在问观众。
   It must read as a question to the viewer, not as more copy.
-- 问题每集换。邀请这句可以沿用："leave your story in the comments. we might feature it."
+- 问题每集换。邀请这句可以沿用："leave your story in the comments. we might turn it into an episode."
   The question changes each episode; the invitation can stay the same.
 
 例子 · Example (EP06)：
 ```
-have you ever been on a great date and still opened the apps on the way home? leave your story in the comments. we might feature it.
+have you ever been on a great date and still opened the apps on the way home? leave your story in the comments. we might turn it into an episode.
 ```
 
 ## 标签 · Hashtags
