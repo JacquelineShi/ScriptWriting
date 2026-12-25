@@ -74,32 +74,35 @@ Nothing else is changed. No text.
 2. 眯起眼睛还是一盘寿司。
 3. 哑光、平涂，没有生肉的反光。
 
+结果 · 2026-12-25：存为 `frame-A.webp`，Jackie 觉得好多了，用这一张。红色在腰上重新接起来，更像长裙渐变成鱼片，不用重出。视频里写：盘子落桌，红色收回到围巾里。
+
 ---
 
 ### B — 他也在盘子上 · Also on the menu | end frame
 
-挂图：Image 1 = 定稿的 A2；Image 2 = `dating-explained/characters/him-sheet.webp`（只取他的脸）
+挂图：Image 1 = `dating-explained/ep06/frame-A.webp`；Image 2 = `dating-explained/characters/him-sheet.webp`（只取他的脸）
 
 ```
-[Image 1: approved frame A] This is an edit of image 1, not a new picture. Keep exactly: the camera and framing, the art style, the colours, the light and the shadows, the conveyor belt, the red plate with its size and position, the long block of white rice, the wasabi and the ginger, the white plate on the right with its rice and tuna, the wooden counter, the wall, the window and the city.
+[Image 1: approved frame A] This is an edit of image 1, not a new picture. Keep exactly: the camera and framing, the art style, the colours, the light and the shadows, the conveyor belt, the red plate, the block of white rice, the flat matte red slice with its pale stripes lying over the rice, the wasabi and the ginger, the white plate on the right with its rice and red slice, the wooden counter, the wall, the window and the city.
 [Image 2: his character sheet] Controls: the tiny man's face and hair only. Do not take anything else from image 2.
 
 Vertical 9:16, one single still image.
 
 Change only these three things:
 
-1. On the red plate: replace the tiny woman and her wine glass with the man from image 1, now exactly as tiny as she was. His upper body is raised at the left end of the rice, in his navy suit, white shirt and dark red tie. Tousled dark brown hair, thick eyebrows. Where her red scarf turned into the sushi topping, now his dark red tie does the same: one continuous piece of fabric that starts at the knot of his tie, flows down, grows wider and wider, and from his waist down has gradually turned into the same smooth, tapering, pale-striped slice, lying along the whole rice and drooping softly over its right end. A slow gradient with no edge and no seam; his upper body and the slice are one single form, no legs visible. As flat, matte and simple as in image 1. His two palms are pressed together in front of his chest, rubbing his hands. He looks to the right, at the white plate, with a charming, confident, closed-mouth smile, completely at ease.
+1. On the red plate: replace the tiny woman, her scarf and her wine glass with the man from image 1, now exactly as tiny as she was, at the same left end of the rice. His upper body is raised. Tousled dark brown hair, thick eyebrows, navy suit jacket hanging open, white shirt, dark red tie. His tie runs unbroken down the front of his white shirt, grows wider and wider, and at his waist flows into the striped red slice: one continuous piece of fabric, a slow gradient with no edge and no seam. His upper body and the slice are one single form, the way a merman's body flows into his tail. No legs, no trousers, no belt visible. Flat and matte, made of cloth, not realistic fish.
+His two palms are pressed together in front of his chest, rubbing his hands. He looks to the right, at the white plate, with a charming, confident, closed-mouth smile, completely at ease.
 
 2. Behind the counter, in the man's old place and at the same full human size: a different woman in her mid thirties, seen from the chest up, facing us. Short blonde hair, a long elegant face, half-closed eyes, a plain lavender blouse, small silver earrings. Her two palms are pressed together in front of her chest, rubbing her hands exactly like him. She looks down at the tiny man with exactly the same charming, confident, closed-mouth smile.
 
-3. On the white plate at the right edge: a tiny woman with curly auburn hair now lies asleep on the rice, her red dress flowing into that striped slice in the same way, only her head and one arm visible at its left end.
+3. On the white plate at the right edge: a tiny woman with curly auburn hair now lies asleep at the left end of the rice, her red dress flowing into that striped slice in the same way. Only her head, one arm and the slice are inside the picture.
 
 Exactly three people: the tiny man on the red plate, the tiny sleeping woman on the white plate, the full-size woman behind the counter. The man appears only once. The man and the blonde woman each have exactly two hands. No wine glass, no chopsticks. No text, captions, borders or signs.
 ```
 
 出来先看四处：
 
-1. 盘子上的人是他，西装对，红领带从领结一路渐变成鱼片，没有接缝。
+1. 盘子上是他，红领带一路渐变成鱼片，没有接缝，没有腿。
 2. 他和后面的女人手势、笑一模一样，一前一后。这是最后的笑点。
 3. 他看右边的盘子，她看他。
 4. 吧台后面没有第二个他，构图和 A 对得上。
