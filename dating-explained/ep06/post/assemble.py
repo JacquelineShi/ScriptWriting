@@ -30,5 +30,5 @@ f = (f"[0:v]fps=24,select={sel},setpts=N/24/TB,scale=1080:1920:force_original_as
      f"[music][tap]amix=inputs=2:duration=first:normalize=0[a]")
 subprocess.run(['ffmpeg','-v','error','-y','-i',clip,'-loop','1','-framerate','24','-t','2','-i',CARD,'-filter_complex',f,'-map','[v]','-map','[a]',
   '-c:v','libx264','-preset','fast','-crf',os.environ.get('CRF','15'),'-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',
-  '-c:a','aac','-b:a','256k','-movflags','+faststart',out], check=True)
+  '-c:a','aac','-b:a','256k','-metadata','title=What Modern Dating Looks Like','-metadata','artist=Bondary Originals','-movflags','+faststart',out], check=True)
 print('left out', len(DROP), 'frames; total', final, 'frames,', round(final/FPS, 2), 'seconds')

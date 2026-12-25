@@ -3,6 +3,11 @@
 只适用于 Dating, Explained.，不影响其他系列。
 For Dating, Explained. only; other series keep their own rules.
 
+## 文件名 · File name
+
+Jackie，2026-12-25：交给她的成片用这一集的标题命名，"What Modern Dating Looks Like.mp4"、"What Mama's Boy Looks Like.mp4"，不用 EP06_HD 这类名字。视频文件里的 title 信息也写成同一句。封面同名，后面加 " - cover"。
+Name the finished film after the episode title, "What [word] Looks Like.mp4", and write the same line into the file's title metadata. The cover takes the same name plus " - cover" (Jackie, 2026-12-25).
+
 ## 文案里的互动 · Asking for comments
 
 Jackie，2026-12-25：每一集的文案都要请大家留言，从 EP06 开始。
