@@ -201,3 +201,5 @@ Nothing else is changed. The man and the blonde woman each have exactly two hand
 3. 尾端是哑光暖红，和首帧 A 是一种东西。
 
 结果 · 2026-12-25：第四张三处都改对了，存为 `frame-B.webp`，建议定稿。视频提示词在 `video-prompt.md`。
+
+右边的女生像盖着一片鱼，Jackie 要换回第一张 B 里躺在米饭上的样子。直接拼图，没有重新生成：用第一张的女生，补掉露出的腿，裙子上加了淡条纹。尾帧用 `frame-B-final.png`。
