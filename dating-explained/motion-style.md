@@ -19,6 +19,7 @@ Jackie，2026-12-19：Dating, Explained. 每一集的视频提示词都按这里
 - 每个时间段都写成编排：角色做大的、有冲力的动作，上一个动作的惯性带出下一个。
 - 镜头一直在动：跟拍、环绕、推近、拉远、俯冲，跟着动作的节奏走。
 - 环境从第一帧就在动：风、头发、围巾、衣摆、落叶、鸟。
+- 人物也从第一帧就在做动作，第一秒内接上下一个动作，开头不浪费时间（Jackie，2026-12-25）。只有头发和围巾在飘不算。
 - 节奏有反差：加速、急停、定格一拍。
 - 每个情绪节点写明表情和它怎么变，靠脸讲的那一拍要写推特写。
 - 道具写一次规则（比如“底座始终在地上，不会飘”），避免模型自己发挥。
@@ -99,6 +100,9 @@ Each window is choreography, not a list of events.
   races alongside, falls away. Say how and when.
 - **The world moves from the first frame**: breeze in hair and scarf, leaves drifting, birds
   taking off. A static first second looks like a still.
+- **A character acts from the first frame** (Jackie, 2026-12-25): the start frame catches an
+  action halfway and the next action follows within the first second. Moving hair or a scarf
+  alone is not enough: EP06 opened that way and its first second had to be cut.
 - **Speed contrast**: build (faster and faster), then a hard stop, then one beat of stillness.
   Name the pace: "The pace keeps accelerating until 0:17, then stops dead."
 - **Expressions at every emotional beat, and how they change**, in the adult register of 2a:

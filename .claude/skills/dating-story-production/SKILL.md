@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.5 (Claude edition)
+Version 1.6 (Claude edition)
 
 ## Purpose and format
 
@@ -200,6 +200,14 @@ With more than one clip, open the pack with the cut-by-cut table (接点 / 画�
 
 "Dating, Explained." uses the same two layouts with its own style line and motion rules (`dating-explained/motion-style.md`). Those exaggerated motion rules do not apply to Love & Other Uncertainties.
 
+**Opening of a "Dating, Explained." film** (Jackie, 2026-12-25; this series only). No wasted time at the start: a character is already acting on the first frame.
+
+- Choose a start frame that catches an action halfway (eyes opening, a hand reaching, a glass going up), not a pose at rest.
+- `Transition in` names that action as already under way, and the first beat carries it on and reaches the next action within the first second.
+- Hair, a scarf or a drifting plate do not count as the opening action. Modern Dating opened on closed eyes with only her hair and scarf moving; nobody really moved for more than a second, and that first second had to be cut in the edit.
+- This is for the start of the film. A pause written into the story later (a freeze, a held look) stays.
+- When a finished take still opens on a still moment, propose trimming it, picture and sound together.
+
 **Sound line for "Dating, Explained."** (Jackie, 2026-12-25; this series only, Love & Other Uncertainties keeps its dialogue and ambience). Write it the way Ghosting did:
 
 - Open with one general sentence and no more: "Sound: no music, sound effects only."
@@ -221,6 +229,7 @@ For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescr
 - The cut-by-cut table was written before the frames, and every transition has matching outgoing/incoming cues; no accidental flashback confusion.
 - Every image prompt says what each attached image controls, names what stays fixed and lists only what changes.
 - Every video prompt has all of: title with timecode, Length, Format, frames, References, style line, characters, Setting held throughout, Transition in, timed beats with camera, Transition out, Sound.
+- "Dating, Explained." only: a character is already acting on the first frame, and the next action comes within the first second.
 - Sound and dialogue are planned in Output 1 and included in each Output 3 prompt as needed, including silence and bridge timing.
 - Output 3 is the sole detailed scene breakdown/video prompt deliverable; no duplicated production documents.
 - The requested stage is delivered and the relevant approval gate is respected.
