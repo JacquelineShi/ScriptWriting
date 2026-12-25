@@ -106,8 +106,9 @@ Each window is choreography, not a list of events.
   When a face carries the beat, write the camera: "the camera pushes in to a close-up of her face".
 - **Order inside a beat follows perception**: she notices, opens her eyes, then the smile drops.
 - **Last window settles on the end frame**: describe what the end frame shows, in its words.
-- **Sound line**: music, one sound per key action (a chime on each catch, a whoosh), and the
-  silences.
+- **Sound line**: sound effects only, no music (Jackie, 2026-12-25): one sound per key action
+  (a chime on each catch, a whoosh), and the silences. The music is made separately, to the
+  finished picture, because action, timing and music rarely all come out right in one take.
 
 ## 4a. Prompt layout
 
