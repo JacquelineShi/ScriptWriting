@@ -1,0 +1,23 @@
+{
+ "label": "DATING, EXPLAINED. &middot; HAPPY NEW YEAR",
+ "labelTop": 525,
+ "labelSize": 28.8,
+ "labelLS": 0.3,
+ "head": "goodbye",
+ "headTop": 594,
+ "headSize": 118,
+ "headW": 460,
+ "headLS": 0,
+ "syll": "good &middot; bye",
+ "syllTop": 740,
+ "syllSize": 35,
+ "nounGap": 30,
+ "nounSize": 39,
+ "def": [
+  "Not everyone",
+  "makes the trip."
+ ],
+ "defTop": 926,
+ "defLead": 84,
+ "defSize": 66
+}

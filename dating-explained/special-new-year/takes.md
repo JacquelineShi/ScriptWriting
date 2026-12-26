@@ -12,6 +12,10 @@
 Piano: Salamander Grand Piano (Alexander Holm). Cello: tonejs-instruments. CC BY 3.0, edited.
 ```
 
-成片（草稿，等 Jackie 确认）· 2026-12-26：Topaz 放大版和原片逐帧对齐，去掉原声，配上定稿音乐。围巾走出画面后他站 1 秒，再用 0.3 秒淡入 Happy New Year 字卡，全长 12 秒，用 `post/assemble.py` 拼。
+标题 · 2026-12-26：Jackie 把标题从 Left in 2026 改成 **goodbye**（告别是关系里永恒的主题，不绑在某一年上）。小字 "not everyone makes the trip."，标签行 "DATING, EXPLAINED. · HAPPY NEW YEAR"。成片叫 `What Goodbye Looks Like.mp4`。她不要长标题：封面标题保持前几集的字号，排一行。
 
-封面（草稿，等 Jackie 选）：`post/cover_options/` 里 A 是掌心按在他胸口，B 是她走进 2027、围巾扬起。
+封面：`post/cover.png`，画面是她走进 2027、围巾扬起（放大版第 211 帧），带词典行，和前几集同一版式（Jackie："肯定要有词典卡，跟原来一样"）。`post/cover_options/` 里是改标题之前的草稿。
+
+字卡：`post/endcard.png`，系列的词典卡（goodbye / good · bye noun / Not everyone makes the trip.），用 `post/endcard.py` 做。
+
+成片（等 Jackie 带声音看一遍）：Topaz 放大版和原片逐帧对齐，去掉原声，配上定稿音乐。围巾走出画面后他站 1 秒，再用 0.3 秒淡入字卡，全长 12 秒，用 `post/assemble.py` 拼。
