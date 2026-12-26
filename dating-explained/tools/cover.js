@@ -19,7 +19,7 @@ html,body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;
 ${p.topScrim ? `<div style="position:absolute;left:0;top:0;width:1080px;height:300px;background:linear-gradient(180deg,rgba(30,41,59,${p.topScrim}),rgba(30,41,59,0))"></div>`:''}
 <div style="position:absolute;left:0;top:0;width:1080px;height:${1420-up}px;background:linear-gradient(180deg,rgba(246,243,252,0) 0,${fade})"></div>
 <div style="position:absolute;left:0;top:${1420-up}px;width:1080px;height:${500+up}px;background:linear-gradient(180deg,rgb(246,243,252),rgb(240,235,250))"></div>
-<div style="position:absolute;left:0;width:1080px;text-align:center;top:${p.topTop}px;font:500 ${p.topSize}px/1 Sat;letter-spacing:${p.topLS}em;color:${p.topColor||'#fff'};white-space:nowrap">BONDARY ORIGINALS</div>
+${p.noTop ? '' : `<div style="position:absolute;left:0;width:1080px;text-align:center;top:${p.topTop}px;font:500 ${p.topSize}px/1 Sat;letter-spacing:${p.topLS}em;color:${p.topColor||'#fff'};white-space:nowrap">BONDARY ORIGINALS</div>`}
 <div class=l style="top:${p.labelTop}px;font:500 ${p.labelSize}px/1 Sat;letter-spacing:.3em;color:#8f74c9">${p.label}</div>
 <div class=l style="top:${p.headTop}px;font:italic 460 ${p.headSize}px/1 PD;color:#1e293b">${p.head}</div>
 ${p.syll ? `<div class=l style="top:${p.syllTop}px;font:400 ${p.syllSize}px/1 Sat;color:#6a7182">${p.syll}<span style="display:inline-block;width:${p.nounGap}px"></span><span style="font:italic 400 ${p.nounSize}px/1 PD;color:#8f74c9">noun</span></div>` : ''}
