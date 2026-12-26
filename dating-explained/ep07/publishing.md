@@ -25,4 +25,4 @@ Dating, Explained is an animated series that puts a name to the patterns of mode
 
 核实情况 · Verification (2026-12-26): #dating, #relationships, #datinglife and #datingstories were checked for earlier episodes. #animation is the fixed fifth tag (Jackie, 2026-12-23). This episode's own tags were left out: a web search found no post count for #playinghardtoget or #hardtoget, so their size is unknown. A possible swap for #datingstories is #datingadvice: one third-party tracker lists about 1.3M Instagram posts, another about 490K, neither dated; the film is a comedy, not advice, so it is not used.
 
-成片 · Film: `EP07_What Playing Hard to Get Looks Like.mp4`，1080x1920，50.1 秒，由 `post/assemble.py` 拼。画面是 480p 原片直接放大并轻微锐化的；如果用 Topaz 放大两条原片，换进去重拼即可。
+成片 · Film: `EP07_What Playing Hard to Get Looks Like.mp4`，1080x1920，51.1 秒，先用 `post/zoom_turn.py` 处理结尾那条，再由 `post/assemble.py` 拼。画面是 480p 原片直接放大并轻微锐化的；如果用 Topaz 放大两条原片，换进去重拼即可。
