@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.7 (Claude edition)
+Version 1.8 (Claude edition)
 
 ## Purpose and format
 
@@ -35,6 +35,13 @@ Written after Modern Dating (Dating, Explained. EP06): seven versions of the vid
 6. **While she is discussing, discuss.** No new version until she asks for one or says yes to an offer.
 
 For a comic Dating, Explained. episode, also ask before the script is written: can the joke be told in one sentence, with one prop? Mama's Boy could (a cord pulls him home to his mother); Modern Dating needed its rules explained through three dates and four places, which gave both viewer and model more to follow.
+
+Then check every gag against real life (agreed with Jackie, 2026-12-26, from the Playing Hard to Get drafts; comic Dating, Explained. episodes only). For each absurd beat, fill in two columns: the real dating behaviour it shows, one a viewer recognises at once, and how the picture enlarges it past what could really happen. A beat needs both.
+
+- Mama's Boy has both in every beat: a grown man still looked after like a child is dinosaur nuggets in a briefcase; a son who never separated from his mother is a cord across the city; being used to it is smoothing the bib like a lapel.
+- No behaviour behind the gag: Playing Hard to Get V2 built a set of cartoon rules (he taps his heel and she hops, his shoes work her like a remote control). Nobody could say which dating behaviour that was. The action kept growing and the people got thinner.
+- Behaviour at life size: V3 had the true behaviour (he walks away, so she races round a hedge to bump into him by chance) but played it like a live-action rom-com scene, with nothing impossible in the picture.
+- When a beat fails either column, cut it or rework that beat. Do not add a rule to the world to keep it, and do not shape the story to fit a location that was designed first.
 
 ### Pacing: how much fits in how many seconds
 
