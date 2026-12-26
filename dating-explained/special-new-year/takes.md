@@ -12,4 +12,6 @@
 Piano: Salamander Grand Piano (Alexander Holm). Cello: tonejs-instruments. CC BY 3.0, edited.
 ```
 
-还没做 · 接 Happy New Year 字卡（0.3 秒淡入）。他一个人站着的那段约 2 秒，Jackie 要的是 1 秒左右，接字卡时处理。
+成片（草稿，等 Jackie 确认）· 2026-12-26：Topaz 放大版和原片逐帧对齐，去掉原声，配上定稿音乐。围巾走出画面后他站 1 秒，再用 0.3 秒淡入 Happy New Year 字卡，全长 12 秒，用 `post/assemble.py` 拼。
+
+封面（草稿，等 Jackie 选）：`post/cover_options/` 里 A 是掌心按在他胸口，B 是她走进 2027、围巾扬起。

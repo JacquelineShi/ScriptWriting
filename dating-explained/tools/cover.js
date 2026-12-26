@@ -21,7 +21,7 @@ ${p.topScrim ? `<div style="position:absolute;left:0;top:0;width:1080px;height:3
 <div style="position:absolute;left:0;width:1080px;text-align:center;top:${p.topTop}px;font:500 ${p.topSize}px/1 Sat;letter-spacing:${p.topLS}em;color:${p.topColor||'#fff'};white-space:nowrap">BONDARY ORIGINALS</div>
 <div class=l style="top:${p.labelTop}px;font:500 ${p.labelSize}px/1 Sat;letter-spacing:.3em;color:#8f74c9">${p.label}</div>
 <div class=l style="top:${p.headTop}px;font:italic 460 ${p.headSize}px/1 PD;color:#1e293b">${p.head}</div>
-<div class=l style="top:${p.syllTop}px;font:400 ${p.syllSize}px/1 Sat;color:#6a7182">${p.syll}<span style="display:inline-block;width:${p.nounGap}px"></span><span style="font:italic 400 ${p.nounSize}px/1 PD;color:#8f74c9">noun</span></div>
+${p.syll ? `<div class=l style="top:${p.syllTop}px;font:400 ${p.syllSize}px/1 Sat;color:#6a7182">${p.syll}<span style="display:inline-block;width:${p.nounGap}px"></span><span style="font:italic 400 ${p.nounSize}px/1 PD;color:#8f74c9">noun</span></div>` : ''}
 <div class=l style="top:${p.lineTop}px;font:italic 400 ${p.lineSize}px/1.2 PD"><span style="background:linear-gradient(90deg,#7a58c2,#9277d0);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 8px 14px 0">${p.line}</span></div>
 <img src="${img(require('path').join(__dirname,'bondary-logo-lavender.png'))}" style="position:absolute;left:${p.logoLeft}px;top:${p.logoTop}px;width:${p.logoW}px">
 </body></html>`;
