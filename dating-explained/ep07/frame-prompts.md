@@ -51,6 +51,35 @@ Only these two people. No bench, no other people, no birds, no leaf in her hair,
 3. 她穿的是红裙，没有带进设定图上的高领和围巾；一眼认得出是 EP04 的两个人。
 4. 花束够大，同时她的脸完整地露在花的上方。
 
+第一张 · 2026-12-26：`look-take1.webp`。两个人、红裙、粉玫瑰配白纸、画风都对；构图全丢了：花在她自己手里，他远远跟在后面，没有攥手腕、闭眼闻花、低头看手腕，背景很满，没有绿篱。原因在提示词：六百多词、五张图，开头第一句写的是两个人沿着小路走来，模型照着这一句画了。这张留作定妆参考。
+
+---
+
+### B2 — 短提示词，只挂定妆图 · Short prompt, one reference | end frame
+
+挂图：只挂 Image 1 = `dating-explained/ep07/look-take1.webp`
+
+```
+[Image 1] Controls: who the two people are and how everything is drawn: the woman's face, hair, gold hoop earrings and red dress; the man's face, hair, navy suit, white shirt and dark red tie; the bouquet of pink roses in white paper; the art style, colours and light. Do not take from image 1: where they stand, the distance between them, the walking poses, the framing, the lamp post, the fences, the buildings.
+
+Vertical 9:16, one single still image. A new picture of the same two people, much closer.
+
+A tight two-shot from the hips up, facing us. She stands in front. He stands close behind her, a head taller, his face over her right shoulder, in the upper left of the picture.
+
+She is smelling the roses, and she is holding them there by his wrist:
+- The bouquet is right under her nose, in front of her chest. It is bigger than in image 1: a round dome of roses wider than her shoulders.
+- His left arm reaches round her left side, and his left hand holds the paper stem of the bouquet, at the lower right of the picture.
+- Her left hand grips his wrist, all five fingers closed tight around his white cuff. This grip is clearly visible below the roses.
+- Her eyes are closed, her head slightly bowed to the roses, a small, composed, ladylike smile. Her whole face is above the flowers.
+- He looks down at his own gripped wrist with a warm, amused, closed-mouth smile.
+
+Only two hands are visible: his left hand on the bouquet and her left hand on his wrist.
+
+Background, simple: a tall dark green clipped hedge on the left behind him, a pale path, a strip of lawn, blue sky with a few soft far buildings. No lamp post, no fences, no other people. No text.
+```
+
+第二张 · 2026-12-26：`frame-B-take2.webp`。景别、两张脸、她闭眼闻花、花束的大小、左边的绿篱、简单的背景都对了。不对的只有下面的手：他两条手臂从背后环住她，三只手叠在一起，读成一个拥抱；她攥他手腕的那只手很小，压在最底下。"stands close behind her" 加上 "reaches round her" 把模型带向了拥抱。
+
 ---
 
 ### A — 第三次 · The third time | start frame
