@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.8 (Claude edition)
+Version 1.9 (Claude edition)
 
 ## Purpose and format
 
@@ -36,7 +36,7 @@ Written after Modern Dating (Dating, Explained. EP06): seven versions of the vid
 
 For a comic Dating, Explained. episode, also ask before the script is written: can the joke be told in one sentence, with one prop? Mama's Boy could (a cord pulls him home to his mother); Modern Dating needed its rules explained through three dates and four places, which gave both viewer and model more to follow.
 
-Then check every gag against real life (agreed with Jackie, 2026-12-26, from the Playing Hard to Get drafts; comic Dating, Explained. episodes only). For each absurd beat, fill in two columns: the real dating behaviour it shows, one a viewer recognises at once, and how the picture enlarges it past what could really happen. A beat needs both.
+Then check every gag against real life (agreed with Jackie, 2026-12-26, from the Playing Hard to Get drafts; comic Dating, Explained. episodes only). For each absurd beat, fill in two columns: the real dating behaviour it shows, one a viewer recognises at once, and how the picture enlarges it past what could really happen. A beat needs both: the gap between a true behaviour and an impossible picture is where the comedy of this series lives. The finished script carries the two columns as a table (画面 / 现实里的行为 / 放大在哪里), and it is checked before the script is approved (Jackie, 2026-12-26; example in `dating-explained/ep07-playing-hard-to-get-v6.md`).
 
 - Mama's Boy has both in every beat: a grown man still looked after like a child is dinosaur nuggets in a briefcase; a son who never separated from his mother is a cord across the city; being used to it is smoothing the bib like a lapel.
 - No behaviour behind the gag: Playing Hard to Get V2 built a set of cartoon rules (he taps his heel and she hops, his shoes work her like a remote control). Nobody could say which dating behaviour that was. The action kept growing and the people got thinner.
@@ -274,6 +274,7 @@ For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescr
 - Every image prompt says what each attached image controls, names what stays fixed and lists only what changes.
 - Every video prompt has all of: title with timecode, Length, Format, frames, References, style line, characters, Setting held throughout, Transition in, timed beats with camera, Transition out, Sound.
 - "Dating, Explained." only: a character is already acting on the first frame, and the next action comes within the first second.
+- Comic "Dating, Explained." episodes only: the script carries the table of real behaviours, and every beat has both columns filled, a behaviour a viewer recognises and how the picture enlarges it.
 - Sound and dialogue are planned in Output 1 and included in each Output 3 prompt as needed, including silence and bridge timing.
 - Output 3 is the sole detailed scene breakdown/video prompt deliverable; no duplicated production documents.
 - The requested stage is delivered and the relevant approval gate is respected.
