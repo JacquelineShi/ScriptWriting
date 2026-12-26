@@ -21,7 +21,7 @@ Jackie，2026-12-19：Dating, Explained. 每一集的视频提示词都按这里
 - 环境从第一帧就在动：风、头发、围巾、衣摆、落叶、鸟。
 - 人物也从第一帧就在做动作，第一秒内接上下一个动作，开头不浪费时间（Jackie，2026-12-25）。只有头发和围巾在飘不算。
 - 节奏有反差：加速、急停、定格一拍。
-- 每个情绪节点写明表情和它怎么变，靠脸讲的那一拍要写推特写。
+- 每个情绪节点写明表情和它怎么变，靠脸讲的那一拍要写推特写。每一拍先写角色此刻的情绪，再写把它演出来的动作和表情（Jackie，2026-12-26），细则在 production skill 的 "Emotion first"。
 - 道具写一次规则（比如“底座始终在地上，不会飘”），避免模型自己发挥。
 - 不要用写实逻辑去审：只查会让模型看不懂的矛盾。
 - 视频提示词用中文写；写之前先列动作时间表，算清楚每个动作要几秒，塞不下就删动作或加长，不硬挤（Jackie，2026-12-25）。做法见 production skill 的 "Pacing" 一节。
@@ -126,6 +126,8 @@ Each window is choreography, not a list of events.
   Name the pace: "The pace keeps accelerating until 0:17, then stops dead."
 - **Expressions at every emotional beat, and how they change**, in the adult register of 2a:
   "her smile falls away, she holds her breath". The model keeps the last emotion it was told; it never invents the turn.
+  Name the feeling itself before the action and the face (Jackie, 2026-12-26): a pose is not an
+  emotion. The rule is "Emotion first" in the production skill, Output 3.
   When a face carries the beat, write the camera: "the camera pushes in to a close-up of her face".
 - **Order inside a beat follows perception**: she notices, opens her eyes, then the smile drops.
 - **Last window settles on the end frame**: describe what the end frame shows, in its words.
