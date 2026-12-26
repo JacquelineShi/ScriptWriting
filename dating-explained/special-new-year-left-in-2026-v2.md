@@ -95,7 +95,44 @@ Adults with natural, slim proportions and restrained faces. Not Disney, not Ghib
 
 ---
 
+## 尾帧提示词 · End frame
+
+Kling 4.5 在 TapNow 里只有首尾帧，没有全能参考，所以两张都要（Jackie，2026-12-26）。
+Kling 4.5 in TapNow works from a start and an end frame only, with no reference mode, so both are needed (Jackie, 2026-12-26).
+
+只挂一张图：`special-new-year/frame-start.webp`。用出首帧的同一个模型。
+Attach one image: `special-new-year/frame-start.webp`. Use the same model that made the start frame.
+
+```
+[Image 1: frame-start] Controls: everything. This is an edit of image 1, not a new picture: the same place, seconds later. Keep exactly: the camera and the framing; the vertical edge of light in the centre; the deep blue night sky with small snowflakes on the left; the pink and peach morning sky on the right; the horizon; the blue snow on the left and the pale pink snow on the right; "2026" in white and "2027" in muted mauve, same typeface, size and position; the drawing style, the linework and the paper grain; the man's face, hair, height and size in the picture, dark navy overcoat, white shirt, dark tie, dark trousers and dark shoes.
+
+Vertical 9:16, one single still image.
+
+Change only the following three things:
+
+1. The woman is gone. She has walked out of the picture on the right. Where she was there is only the blue night sky and the blue snow. No part of her, her hair or her red scarf is left in the picture.
+
+2. The man now stands still, alone, in the middle of the blue 2026 half. His whole body is inside the picture, from hair to shoes, nothing cut off by the left edge. He stands upright in side view facing right, both feet together on the snow, on the same ground line as in image 1. Both arms hang down at his sides, both hands empty and open. He is close to the edge of light but has not crossed it. He looks to the right, into the empty morning. His smile is gone: mouth closed and relaxed, eyes quiet, a calm face that has understood. Not crying, not angry. A few snowflakes rest on his hair and shoulders. He is lit by cool blue light.
+
+3. On the pale pink snow of the 2027 half there is one single line of small boot prints. It starts at the edge of light and runs straight to the right, out of the picture. Nothing and nobody else is on that side.
+
+Exactly one person in the picture, with exactly two hands. No bag, no scarf, no phone, no animals. No other text, no borders.
+```
+
+出图后先看四处 · Check first：
+
+1. 机位，分界线，两个年份和首帧完全重合。 · Camera, edge and both years line up with the start frame.
+2. 他还是首帧那个人，大小一样，全身都在画面里。 · He is the same man at the same size, fully in frame.
+3. 他没有过线，神情是平静，不是哭。 · He has not crossed; he is calm, not crying.
+4. 右边只有一行脚印，没有红围巾。 · Only one line of footprints on the right, no red scarf.
+
+---
+
 ## 视频提示词 · Video prompt
+
+**先不要用，等尾帧定稿。** 到时候一起改：填上尾帧；他愣住给到 1.5 秒；“按住”和“停住”分成两拍；画风补上排除项。
+**Do not use yet; it waits for the end frame.** To change then: name the end frame; give his reaction 1.5 s; split the palm and his stopping into two beats; add what the style must not be.
+
 
 照定稿的首帧写，等 Jackie 看过再生成。音乐后期加（Jackie，2026-12-26）。
 Written from the approved start frame; nothing is generated until Jackie has read it. Music is added in the edit (Jackie, 2026-12-26).
