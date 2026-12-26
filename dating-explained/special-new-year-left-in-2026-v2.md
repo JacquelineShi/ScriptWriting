@@ -49,33 +49,34 @@ The outline in chat said 9 s. By the measured numbers the actions need 9.8 s, so
 
 ## 首帧提示词 · Start frame
 
-挂一张图：`ep01/frame-start.webp`。用 ChatGPT 出，EP01 的首尾帧就是它出的。
-Attach one image: `ep01/frame-start.webp`. Make it in ChatGPT, which made the EP01 frames.
+挂两张图，顺序不要换。用 ChatGPT 出，EP01 的首尾帧就是它出的。
+Attach two images, in this order. Make it in ChatGPT, which made the EP01 frames.
+
+- Image 1 = `layout-ref.png`（2026-12-26 在对话里发给 Jackie；来自别人的视频，这个仓库是公开的，所以不放进来）：从 Jackie 发的录屏里做的干净背景，去掉了女孩、猫、按钮和播放器图标。管构图、背景和颜色。
+  Sent to Jackie in chat on 2026-12-26 and kept out of this public repository, because it comes from someone else's video. The clean background made from her recording, without the girl, the cat, the button and the player icons. It sets composition, background and colours.
+- Image 2 = `ep01/frame-start.webp`：管两个人和线条画法。
+  It sets the two people and how they are drawn.
+
+背景直接用录屏里的，所以我之前加的金色晨光和纽约天际线都拿掉了（2026-12-26）。
+The background now comes straight from the recording, so the golden dawn and the New York skyline added earlier are gone (2026-12-26).
 
 ```
-[Image 1: EP01 start frame] Controls: the art style, and the two people: their faces, hair, body proportions and clothes.
-Keep exactly, style: fine tapered dark linework, flat colour blocks, very little soft shading, subtle paper grain.
-Keep exactly, the woman: long oval face, narrow phoenix eyes, straight thin brows, small muted red mouth, long straight black hair, blunt bangs, long charcoal wool coat, black turtleneck, black trousers, black ankle boots, very long red scarf with fringed ends.
-Keep exactly, the man: softly tousled dark hair, straight dark brows, clean-shaven, warm handsome face, dark navy overcoat, white shirt, dark tie, dark trousers, dark shoes.
-Do not take from image 1: the field, the dry grass, the maple leaves, the moon, the paper bag, the bread, the envelope, the distance between the two people.
+[Image 1: layout] Controls: the composition, the background and the colours. This is an edit of image 1, not a new picture. Keep exactly: the camera and the framing; the vertical edge of light in the centre from top to bottom; the deep blue night sky with small snowflakes on the left; the pink and peach morning sky on the right; the height of the horizon; the blue snow on the left and the pale pink snow on the right; "2026" in white and "2027" in muted mauve, with the same typeface, size and position.
+[Image 2: EP01 start frame] Controls: the two people only: their faces, hair, body proportions and clothes, and the way they are drawn: fine tapered dark linework, flat colour blocks, very little soft shading. Keep exactly, the woman: long oval face, narrow phoenix eyes, straight thin brows, small muted red mouth, long straight black hair, blunt bangs, long charcoal wool coat, black turtleneck, black trousers, black ankle boots, very long red scarf with fringed ends. Keep exactly, the man: softly tousled dark hair, straight dark brows, clean-shaven, warm handsome face, dark navy overcoat, white shirt, dark tie, dark trousers, dark shoes. Do not take from image 2: the night field, the grass, the leaves, the moon, the skyline, the paper bag, the bread, the envelope, the distance between the two people.
 
-Vertical 9:16, one single still image. A new picture, seen exactly from the side, at eye level.
+Vertical 9:16, one single still image.
 
-The picture is divided into two parts by one straight, clean vertical edge of light that runs from the very top to the very bottom, a little right of the centre, at about 57 percent of the width. It is only a change of light: no wall, no door, no frame, no post.
+Change only one thing in image 1: add the two people from image 2.
 
-Left of the edge it is night: a deep cobalt blue sky, a few small snowflakes falling, snow on the ground in flat muted blue. Right of the edge it is early morning: a clear sky in pale gold and soft apricot, the same flat snow in warm cream, no snowfall. One flat horizon runs straight across both parts. On it stands one small, very simple New York skyline that continues across the edge: dark blue with a few lit windows on the night side, a pale golden silhouette with the low sun behind it on the morning side.
+Both people are in the blue 2026 half, left of the edge, lit by cool blue light. They are walking to the right in the snow, close together, hand in hand, both in side view facing right, full body visible from head to boots, about 42 percent of the height of the picture. The tops of their heads are a little below the numbers. Their boots stand on the line of footprints in the snow. Nothing overlaps the numbers. The pink 2027 half is completely empty and its snow is untouched.
 
-In the sky, a short distance above the height of the two people's heads, at about 28 percent of the way down from the top, both on the same line and the same size, in a thin, plain, modern typeface: "2026" in white, centred in the night part, and "2027" in warm brown, centred in the morning part. The sky above the numbers is empty. This is the only text in the picture.
+The woman is in front, half a step ahead of him, one short step away from the edge of light. No part of her has crossed it yet. Early thirties, the red scarf wrapped once around her neck, its ends lifting a little behind her. She is caught mid-step, her front foot just coming down. One arm reaches back to hold his hand. Her other hand is free and empty. She looks straight ahead at the morning, calm and sure, her mind made up. Not sad.
 
-Both people are in the night part, left of the edge, lit by cool blue light. They are walking to the right in the snow, hand in hand, both in side view facing right, full body visible from head to boots, about half the height of the picture. The tops of their heads are a little below the numbers and their boots are near the bottom, with a strip of snow under them. Nothing overlaps the numbers. They walk close together. Behind them, a line of two people's footprints comes in from the left edge of the picture. The snow on the morning side is untouched.
-
-The woman is in front, half a step ahead of him, one short step away from the edge of light. No part of her has crossed it yet. Exactly the woman from image 1, early thirties, the red scarf wrapped once around her neck, its ends lifting behind her. She is caught mid-step, her front foot just coming down. One arm reaches back to hold his hand. Her other hand is free and empty. She looks straight ahead at the morning, calm and sure, her mind made up. Not sad.
-
-The man is just behind her, on the left. Exactly the man from image 1, tall, early thirties. He is also mid-step, holding her hand. His other hand is empty. He looks at her with a warm, relaxed smile, expecting to go with her.
+The man is just behind her, on the left, a little taller. Early thirties. He is also mid-step, holding her hand. His other hand is empty. He looks at her with a warm, relaxed smile, expecting to go with her.
 
 Their joined hands are clearly visible between them, not hidden by a coat or the scarf.
 
-Adults with natural, slim proportions and restrained faces. Not Disney, not Ghibli, not glossy anime, no big round eyes. The background is only a few flat areas of colour. No bag, no bread, no envelope, no phone, no animals, no other people. Each person has exactly two hands. No borders, no captions.
+Adults with natural, slim proportions and restrained faces. Not Disney, not Ghibli, not glossy anime, no big round eyes, no round pink cheeks. No bag, no bread, no envelope, no phone, no animals, no other people. Each person has exactly two hands. No other text, no borders.
 ```
 
 出图后先看五处 · Check first：
@@ -95,8 +96,8 @@ Adults with natural, slim proportions and restrained faces. Not Disney, not Ghib
 
 - 镜头（Jackie，2026-12-26 同意）：她的掌心按上他胸口时慢慢推近，看清两个人的脸；她退过线时慢慢拉回全景。2026 和 2027 一直在画面里。每一拍都写明镜头。
   Camera (agreed by Jackie, 2026-12-26): a slow push in as her palm lands on his chest, so both faces read; a slow pull back to the wide as she steps over the line. Both years stay in frame. Every beat names its camera.
-- 场景段写明两个人的站位和分界线的位置。
-  The setting names where each person stands and where the line is.
+- 场景段写明两个人的站位和分界线的位置，颜色改成首帧的粉色清晨，去掉天际线。
+  The setting names where each person stands and where the line is; its colours follow the start frame (pink morning) and the skyline goes.
 - 音乐放不放进生成里，写声音之前先问 Jackie。
   Ask Jackie about music before writing the sound line.
 
