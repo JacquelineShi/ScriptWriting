@@ -1,7 +1,7 @@
 # Dating, Explained. 新年特别篇 · Left in 2026 · V2
 
-故事由 Jackie 在 2026-12-26 定稿。首帧提示词和视频提示词等她看过再生成。V1（`special-new-year-last-crumb-v1.md`）留作对比。
-Story approved by Jackie on 2026-12-26. The frame and video prompts wait for her read before anything is generated. V1 is kept for comparison.
+故事和首帧由 Jackie 在 2026-12-26 定稿。视频提示词等她看过再生成。V1（`special-new-year-last-crumb-v1.md`）留作对比。
+Story and start frame approved by Jackie on 2026-12-26. The video prompt waits for her read before anything is generated. V1 is kept for comparison.
 
 和 V1 的不同：不讲 breadcrumbing，没有面包袋，没有信封，没有推门。只有一个短镜头：她主动和他告别。27 秒减到 11 秒。
 Changed from V1: no breadcrumbing, no bakery bag, no envelope, no sliding door. One short shot: she says goodbye, and it is her decision. 27 s down to 11 s.
@@ -30,24 +30,30 @@ New Year's Eve. Hand in hand, they reach the line of 2027. He means to cross wit
 
 ## 动作时间表 · Pacing
 
-聊天里说的是 9 秒，按实测的数字算下来要 9.8 秒，所以给 11 秒。加的时间给了拦住他和松手这两拍。
-The outline in chat said 9 s. By the measured numbers the actions need 9.8 s, so the clip is 11 s. The extra time goes to the palm on his chest and the hand letting go.
+首帧定稿后按画面重算（2026-12-26）。全片还是 11 秒，从结尾挪了一点时间给他和她的表情。
+Recounted from the approved start frame (2026-12-26). Still 11 s; a little time moved from the ending to the two faces.
 
-| 时间 | 动作 | 需要 | 给 |
-|---|---|---|---|
-| 0-1 | 两个人牵着手走最后一步，到线前 | 1.0 | 1.0 |
-| 1-3 | 她停下（0.5），转身（0.7），掌心按在他胸口（0.6） | 1.8 | 2.0 |
-| 3-4 | 他愣住 | 0.8 | 1.0 |
-| 4-5 | 她轻轻笑了一下 | 1.0 | 1.0 |
-| 5-6 | 她把手抽出来 | 0.9 | 1.0 |
-| 6-7.5 | 她退一步跨过线，光变暖 | 1.3 | 1.5 |
-| 7.5-10 | 她转身（0.7），走出画面（1.8） | 2.5 | 2.5 |
-| 10-11 | 他一个人站着，雪落下来 | 0.5 | 1.0 |
-| **合计** | | **9.8** | **11.0** |
+| 时间 | 动作 | 需要 | 给 | 镜头 |
+|---|---|---|---|---|
+| 0-1 | 牵着手走最后一步，他走进画面 | 1.0 | 1.0 | 全景不动 |
+| 1-1.6 | 她停下 | 0.5 | 0.6 | 全景不动 |
+| 1.6-2.4 | 她转身面对他 | 0.7 | 0.8 | 全景不动 |
+| 2.4-3.1 | 掌心按在他胸口，他停住 | 0.6 | 0.7 | 开始慢慢推近 |
+| 3.1-4.3 | 他的笑停住，愣了一下 | 1.0 | 1.2 | 继续推近，停稳 |
+| 4.3-5.5 | 她轻轻笑了 | 1.0 | 1.2 | 停在近处 |
+| 5.5-6.5 | 她把手抽出来 | 0.9 | 1.0 | 停在近处 |
+| 6.5-8 | 她退过线，全身变暖 | 1.4 | 1.5 | 慢慢拉回全景 |
+| 8-8.7 | 她转身，围巾甩开 | 0.7 | 0.7 | 全景不动 |
+| 8.7-10.4 | 她走出画面 | 1.6 | 1.7 | 全景不动 |
+| 10.4-11 | 他一个人站着，雪落下来 | 0.5 | 0.6 | 全景不动 |
+| **合计** | | **9.9** | **11.0** | |
 
 ---
 
 ## 首帧提示词 · Start frame
+
+**已定稿：`special-new-year/frame-start.webp`（2026-12-26）。** 下面的提示词留作记录。
+**Approved: `special-new-year/frame-start.webp` (2026-12-26).** The prompt below is kept for the record.
 
 挂两张图，顺序不要换。用 ChatGPT 出，EP01 的首尾帧就是它出的。
 Attach two images, in this order. Make it in ChatGPT, which made the EP01 frames.
@@ -91,18 +97,13 @@ Adults with natural, slim proportions and restrained faces. Not Disney, not Ghib
 
 ## 视频提示词 · Video prompt
 
-**草稿，先不要用。** 首帧定稿以后照着真实画面改，要改的三处：
-**Draft, do not use yet.** To be revised from the approved start frame, in three places:
+照定稿的首帧写，等 Jackie 看过再生成。音乐后期加（Jackie，2026-12-26）。
+Written from the approved start frame; nothing is generated until Jackie has read it. Music is added in the edit (Jackie, 2026-12-26).
 
-- 镜头（Jackie，2026-12-26 同意）：她的掌心按上他胸口时慢慢推近，看清两个人的脸；她退过线时慢慢拉回全景。2026 和 2027 一直在画面里。每一拍都写明镜头。
-  Camera (agreed by Jackie, 2026-12-26): a slow push in as her palm lands on his chest, so both faces read; a slow pull back to the wide as she steps over the line. Both years stay in frame. Every beat names its camera.
-- 场景段写明两个人的站位和分界线的位置，颜色改成首帧的粉色清晨，去掉天际线。
-  The setting names where each person stands and where the line is; its colours follow the start frame (pink morning) and the skyline goes.
-- 音乐放不放进生成里，写声音之前先问 Jackie。
-  Ask Jackie about music before writing the sound line.
-
-动作段不用系列固定的拖影和挤压拉伸，因为这是一段安静的告别（Jackie，2026-12-26 同意，只用于这一条）。
-The series' fixed motion paragraph (smear frames, squash and stretch) is left out here because this is a quiet goodbye (agreed by Jackie, 2026-12-26, for this film only).
+- 镜头小幅推近再拉回，不用系列固定的拖影和挤压拉伸，因为这是一段安静的告别（Jackie，2026-12-26 同意，只用于这一条）。
+  A small push in and pull back, and no smear frames or squash and stretch, because this is a quiet goodbye (agreed by Jackie, 2026-12-26, for this film only).
+- 分辨率：人是全身，脸在画面里不大。片子只有 11 秒，价格能接受的话直接选比 480p 高的一档。
+  Resolution: the figures are full length and the faces small. At 11 s, pick a step above 480p if the price is acceptable.
 
 ### 新年特别篇 · Left in 2026 ｜0:00-0:11
 
@@ -112,38 +113,43 @@ The series' fixed motion paragraph (smear frames, squash and stretch) is left ou
 新年特别篇 · 2026 和 2027 的分界线，跨年夜 · 0:00-0:11
 
 时长：11 秒 · 画幅：竖版 9:16
-首帧：[插入首帧]
+首帧：[插入 frame-start]
 尾帧：无
 参考图：无
 
 提示词
-首帧那种成熟的平面 2D 编辑插画风格，带细腻的纸张颗粒；画风、人脸和衣服全程跟随首帧。安静、克制、温柔的告别，不是争吵。动作流畅自然，头发、围巾和大衣下摆有跟随动作。一个连续镜头，没有剪辑，机位全程固定不动。没有对白。除了天空里的 2026 和 2027，没有任何文字。人脸、手和身体不变形。
-女主：黑色长直发，齐刘海，炭灰色长大衣，黑色高领，很长的红围巾，黑色短靴。沉着，坚定，温柔。每一个动作都由她开始，她从头到尾没有犹豫，也没有在等他。
+首帧那种成熟的平面 2D 编辑插画风格，带细腻的纸张颗粒；画风、人脸和衣服全程跟随首帧。安静、克制、温柔的告别，不是争吵。动作流畅自然，头发、围巾和大衣下摆有跟随动作。一个连续镜头，没有剪辑。没有对白。除了天空里的 2026 和 2027，没有任何文字。人脸、手和身体不变形。
+女主：黑色长直发，齐刘海，炭灰色长大衣，黑色高领，很长的红围巾，黑色短靴。沉着，坚定，温柔。每一个动作都由她开始，她没有犹豫，也没有在等他。
 男主：微乱的深色头发，深海军蓝大衣，白衬衫，深色领带。温暖，真诚。他只是在回应她，从头到尾没有跨过分界线。
 
-全程不变的场景：侧面平视。一条笔直的竖直光线边缘把画面分成两半，位置始终不动。它只是光的分界，不是墙，也不是门。左边是 2026 的夜晚：钴蓝色的天空，小雪花慢慢落下，蓝色的雪地。右边是 2027 的清晨：浅金色和杏色的天空，暖白色的雪地，没有下雪。远处同一条地平线上是很小的纽约天际线。天空里左边的 2026 和右边的 2027 始终清晰，位置和形状不变。
-光的规则：人在线的左边，身上是冷蓝色的光；一过线，身上马上变成暖金色的光，过线的部分先变。
+全程不变的场景：侧面平视。一条笔直的竖直分界线在画面正中，从最上面到最下面，位置始终不动。它只是光的分界，不是墙，也不是门。左边是 2026 的夜晚：深蓝色的天空，小雪花慢慢落下，蓝色的雪地。右边是 2027 的清晨：粉色和蜜桃色的天空，淡粉色的雪地，没有下雪，没有人。左边天空里白色的 2026 和右边天空里紫灰色的 2027 始终清晰完整，字形和它们在天空里的位置不变。
+站位：两个人都在左边的 2026。女主在前，靠近分界线，靴尖离线很近。男主在她身后，靠近画面左边缘。
+光的规则：在 2026 里，两个人身上是冷蓝色的光，只有大衣边缘和脚下的雪上有一道很细的暖光，和首帧一样。女主过线以后，全身才变成暖粉色的光，过线的部分先变。男主身上始终是蓝色的光。
 每个人只有两只手。没有别的人，没有动物，没有别的道具。
 
 开场衔接：两个人已经在走，牵着手，她的前脚正在落地，围巾在身后扬着。
 
-[0:00-0:01] 全景，固定机位。两个人牵着手向右走最后一步，来到分界线前。她看着前方，他笑着看她。
-[0:01-0:01.5] 她先停下，靴子停在线的左边，离线很近。他没有察觉，还在往前迈。
-[0:01.5-0:02.3] 她转过身来面对他，背对着晨光，头发和围巾跟着甩过来。两个人的手还牵着。
-[0:02.3-0:03] 她抬起空着的那只手，掌心轻轻按在他的胸口。他停住了。动作很轻，是拦住他，不是推开他。
-[0:03-0:04] 他低头看看胸口的手，再抬头看她。他的笑停住，眉毛微微抬起，愣了一下。她的手一直按着没有动。
-[0:04-0:05] 她看着他的眼睛，目光很稳，嘴角慢慢扬起来，露出一个很轻、很温柔的笑。这是告别的笑，没有眼泪。
-[0:05-0:06] 她把牵着的那只手从他手里慢慢抽出来，指尖最后离开他的指尖。他没有抓住她，手停在原处。
-[0:06-0:07.5] 她的掌心离开他的胸口。她面对着他，向后退一步，跨过分界线，走进 2027。暖金色的光从她的背和头发开始，漫过她的全身，蓝色完全褪掉。红围巾一下子变得鲜亮。
-[0:07.5-0:08.2] 她转过身去，面向右边的早晨，围巾在空中划出一道红色的弧线。
-[0:08.2-0:10] 她向右走，步子轻快而坚定，在暖白色的雪地上留下一行新的脚印，从画面右边走出去。她没有回头。他站在线的左边，没有跟上去，目光送着她，神情慢慢安静下来。
-[0:10-0:11] 结尾衔接：她已经不在画面里。他一个人站在 2026 的夜里，手垂在身边，雪花慢慢落在他的头发和肩膀上。右边是空的早晨和她的一行脚印。画面停在这里。
+[0:00-0:01] 全景，镜头不动。两个人牵着手向右走。男主往前迈一步，整个人走进画面，笑着看向前方的早晨。女主看着前方，神情平静。
+[0:01-0:01.6] 全景，镜头不动。女主先停下，双脚站在分界线的左边，离线很近。男主没有察觉，还在往前迈。
+[0:01.6-0:02.4] 全景，镜头不动。女主朝镜头这一侧转过身，面对男主，背对着早晨，头发和围巾跟着甩过来。两个人的手还牵着。男主的目光从前方移到她脸上。
+[0:02.4-0:03.1] 女主抬起空着的那只手，掌心轻轻按在男主的胸口。男主停住了。动作很轻，是拦住他，不是推开他。镜头开始慢慢推近。
+[0:03.1-0:04.3] 镜头继续慢慢推近一点，然后停稳，两个人的脸都看得清楚，2026 和 2027 都还在画面里。男主看着她，笑容停住，慢慢收起来，眉毛微微抬起，愣了一下。女主的掌心一直按着，没有动。
+[0:04.3-0:05.5] 镜头停在近处不动。女主看着他的眼睛，目光很稳，嘴角慢慢扬起来，露出一个很轻、很温柔的笑。这是告别的笑，没有眼泪。
+[0:05.5-0:06.5] 镜头停在近处不动。女主把牵着的那只手从男主手里慢慢抽出来，指尖最后离开他的指尖。男主没有抓住她，手停在原处。
+[0:06.5-0:08] 镜头慢慢拉回开头的全景。女主的掌心离开他的胸口。她面对着他，从容地向后退，双脚先后跨过分界线，整个人站进 2027。暖粉色的光从她的背和头发开始，漫过她的全身，蓝色完全褪掉，红围巾一下子变得鲜亮。男主站在原地，没有跟上去。
+[0:08-0:08.7] 全景，镜头不动。女主转过身去，面向右边的早晨，围巾在空中划出一道红色的弧线。
+[0:08.7-0:10.4] 全景，镜头不动。女主向右走，步子轻快而坚定，在淡粉色的雪地上留下一行新的脚印，从画面右边完全走出去。她没有回头。男主的手慢慢放下来，目光送着她，神情安静下来。
+[0:10.4-0:11] 结尾衔接：全景，镜头不动。女主已经不在画面里。男主一个人站在 2026 的夜里，雪花慢慢落在他的头发和肩膀上。右边是空的早晨和她的一行脚印。画面停在这里。
 
-声音：没有音乐，只有音效，没有人说话。两个人踩雪的脚步声，她的先停，他的又响了一步才停。大衣布料转身的一声窸窣，掌心轻轻落在大衣上，很软的一声。然后一片安静，他们看着对方。手指滑开时羊毛轻轻的摩擦声。她的靴子往后踩进新雪，清脆的一声。围巾甩开的一声。她一个人的脚步声，轻快，稳定，越走越远，直到听不见。
+声音：没有音乐，只有音效，没有人说话。两个人踩雪的脚步声，她的先停，他的又响了一步才停。大衣布料转身的一声窸窣，掌心轻轻落在大衣上，很软的一声。然后一片安静，他们看着对方。手指滑开时轻轻的摩擦声。她的靴子往后踩进新雪，清脆的两声。围巾甩开的一声。她一个人的脚步声，轻快，稳定，越走越远，直到听不见。
 ```
 
-剪辑 · Edit：最后一帧后接字卡 Happy New Year，0.3 秒淡入。结尾如果觉得长，从最后一秒里剪。
-Cut to the Happy New Year card with a 0.3 s fade. If the ending feels long, trim it from the last second.
+剪辑 · Edit：最后一帧后接字卡 Happy New Year，0.3 秒淡入，再配音乐。
+Cut to the Happy New Year card with a 0.3 s fade, then add music.
 
-出片后先看三处 · Check first：掌心按胸口是不是轻的，她有没有回头，2026 和 2027 有没有变形。
-Whether the palm on his chest is gentle, whether she looks back, whether the two years have warped.
+出片后先看四处 · Check first：
+
+1. 掌心按胸口是不是轻的，不像推开他。 · The palm on his chest is gentle, not a push.
+2. 他有没有跟过线，她有没有回头。 · He does not cross; she does not look back.
+3. 推近再拉回以后，2026 和 2027 有没有变形。 · The two years are intact after the push in and pull back.
+4. 她过线以后才全身变暖。 · She turns fully warm only after crossing.
