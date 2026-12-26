@@ -15,6 +15,11 @@ decision; you propose, she approves.
 
 `docs/laper-notes.md` explains where this workflow comes from; you do not need it to write.
 
+**Dating, Explained.** is a separate series in `dating-explained/` with its own rules; the
+episode rules below are for Love & Other Uncertainties. Before writing a caption, title or
+hashtags for it, read `dating-explained/publishing.md`. Before writing its image or video
+prompts, open the `dating-story-production` skill and read `dating-explained/motion-style.md`.
+
 ## What every episode is
 
 - 30 to 80 s: 4 to 6 scenes, 10 to 18 shots of 2 to 5 s, plus a 1 s end card. The opening
