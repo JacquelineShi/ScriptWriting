@@ -27,6 +27,18 @@ Jackie, 2026-12-25; for this series only. Love & Other Uncertainties keeps the n
 - Write the title without the episode number into the video file as well: `ffmpeg ... -metadata title="What Modern Dating Looks Like"`.
 - This is for order and in case a platform reads it; no platform is known to rank by file name. The title and caption still carry the keywords.
 
+### Cover of "Dating, Explained.": keep the whole dictionary entry inside the grid
+
+Jackie, 2026-12-26; for this series only.
+
+- Instagram's profile grid shows only the middle of the cover: rows 240 to 1680 of the 1080x1920 image (a 3:4 crop from the centre). On EP01 to EP06 the purple line sat at 1618 to 1692 and was cut in half there.
+- From the New Year special on, the pale panel and its words sit 80 px higher, so the purple line ends at row 1612. That is where the second title line ends on the covers of Dating, Unfortunately. and Love & Other Uncertainties, which the grid shows whole.
+- In the cover's params for `dating-explained/tools/cover.js`: `"up": 80`, `labelTop` 1301, `headTop` 1350, `syllTop` 1490, `lineTop` 1538. The logo stays at 1764; the grid does not show it on any series.
+- Keep faces, and anything the picture needs to be understood, between rows 240 and about 1160, where the fade into the panel begins.
+- The title is one line at the usual 119 px. If it does not fit, choose a shorter title; do not shrink it or break it in two (Jackie turned down both).
+- Before handing over a cover, crop it to rows 240 to 1680 and look: every word of the entry must be there with room under it.
+- Covers already published (EP01 to EP06) stay as they are unless she asks.
+
 The rest of this series' finishing (end card, cover layout, assembly) lives in `dating-explained/tools/` and `dating-explained/epNN/post/`, and its publishing rules in `dating-explained/publishing.md`. The fixed choices below belong to Love & Other Uncertainties.
 
 ## The series' fixed choices

@@ -5,7 +5,8 @@ const p = JSON.parse(fs.readFileSync(process.argv[2]));
 const u = f => 'data:font/woff2;base64,' + fs.readFileSync(F + f).toString('base64');
 const img = f => 'data:image/png;base64,' + fs.readFileSync(f).toString('base64');
 const stops = [[1240,0],[1260,.09],[1280,.24],[1300,.40],[1320,.53],[1340,.65],[1360,.78],[1380,.87],[1400,.96],[1420,1]];
-const fade = stops.map(([y,a])=>`rgba(246,243,252,${a}) ${y}px`).join(',');
+const up = p.up || 0;   // moves the pale panel up, for Instagram's 3:4 grid crop (rows 240 to 1680 of the cover)
+const fade = stops.map(([y,a])=>`rgba(246,243,252,${a}) ${y-up}px`).join(',');
 const art = p.art ? `<img src="${img(p.art)}" style="position:absolute;left:${p.x||0}px;top:${p.y||0}px;width:${1080*(p.zoom||1)}px">` : `<div style="position:absolute;inset:0;background:${p.bg||'#213f86'}"></div>`;
 const html = `<html><head><style>
 @font-face{font-family:PD;src:url(${u('playfair-display-latin.woff2')});font-style:normal;font-weight:400 900}
@@ -16,8 +17,8 @@ html,body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;
 .l{position:absolute;left:${p.left}px;white-space:nowrap}
 </style></head><body>${art}
 ${p.topScrim ? `<div style="position:absolute;left:0;top:0;width:1080px;height:300px;background:linear-gradient(180deg,rgba(30,41,59,${p.topScrim}),rgba(30,41,59,0))"></div>`:''}
-<div style="position:absolute;left:0;top:0;width:1080px;height:1420px;background:linear-gradient(180deg,rgba(246,243,252,0) 0,${fade})"></div>
-<div style="position:absolute;left:0;top:1420px;width:1080px;height:500px;background:linear-gradient(180deg,rgb(246,243,252),rgb(240,235,250))"></div>
+<div style="position:absolute;left:0;top:0;width:1080px;height:${1420-up}px;background:linear-gradient(180deg,rgba(246,243,252,0) 0,${fade})"></div>
+<div style="position:absolute;left:0;top:${1420-up}px;width:1080px;height:${500+up}px;background:linear-gradient(180deg,rgb(246,243,252),rgb(240,235,250))"></div>
 <div style="position:absolute;left:0;width:1080px;text-align:center;top:${p.topTop}px;font:500 ${p.topSize}px/1 Sat;letter-spacing:${p.topLS}em;color:${p.topColor||'#fff'};white-space:nowrap">BONDARY ORIGINALS</div>
 <div class=l style="top:${p.labelTop}px;font:500 ${p.labelSize}px/1 Sat;letter-spacing:.3em;color:#8f74c9">${p.label}</div>
 <div class=l style="top:${p.headTop}px;font:italic 460 ${p.headSize}px/1 PD;color:#1e293b">${p.head}</div>

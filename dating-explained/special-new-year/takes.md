@@ -14,7 +14,7 @@ Piano: Salamander Grand Piano (Alexander Holm). Cello: tonejs-instruments. CC BY
 
 标题 · 2026-12-26：Jackie 把标题从 Left in 2026 改成 **goodbye**（告别是关系里永恒的主题，不绑在某一年上）。小字 "not everyone makes the trip."，标签行 "DATING, EXPLAINED. · HAPPY NEW YEAR"。成片叫 `What Goodbye Looks Like.mp4`。她不要长标题：封面标题保持前几集的字号，排一行。
 
-封面：`post/cover.png`，画面是她走进 2027、围巾扬起（放大版第 211 帧），带词典行，和前几集同一版式（Jackie："肯定要有词典卡，跟原来一样"）。`post/cover_options/` 里是改标题之前的草稿。
+封面：`post/cover.png`，画面是她走进 2027、围巾扬起（放大版第 211 帧），带词典行（Jackie："肯定要有词典卡，跟原来一样"）。文字整体上移 80 像素，因为 Instagram 主页格子只显示第 240 到 1680 行，前几集的紫色小字被切掉一半；现在最后一行停在 1612，和 Dating, Unfortunately. 的封面一样（Jackie，2026-12-26）。规则写在 post-production skill 里。`post/cover_options/` 里是改标题之前的草稿。
 
 字卡：`post/endcard.png`，系列的词典卡（goodbye / good · bye noun / Not everyone makes the trip.），用 `post/endcard.py` 做。
 
