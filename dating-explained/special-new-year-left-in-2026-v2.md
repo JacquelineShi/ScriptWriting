@@ -36,17 +36,17 @@ Recounted from the approved start frame (2026-12-26). Still 11 s; a little time 
 | 时间 | 动作 | 需要 | 给 | 镜头 |
 |---|---|---|---|---|
 | 0-1 | 牵着手走最后一步，他走进画面 | 1.0 | 1.0 | 全景不动 |
-| 1-1.6 | 她停下 | 0.5 | 0.6 | 全景不动 |
-| 1.6-2.4 | 她转身面对他 | 0.7 | 0.8 | 全景不动 |
-| 2.4-3.1 | 掌心按在他胸口，他停住 | 0.6 | 0.7 | 开始慢慢推近 |
-| 3.1-4.3 | 他的笑停住，愣了一下 | 1.0 | 1.2 | 继续推近，停稳 |
-| 4.3-5.5 | 她轻轻笑了 | 1.0 | 1.2 | 停在近处 |
-| 5.5-6.5 | 她把手抽出来 | 0.9 | 1.0 | 停在近处 |
-| 6.5-8 | 她退过线，全身变暖 | 1.4 | 1.5 | 慢慢拉回全景 |
+| 1-1.5 | 她停下，他还在往前走 | 0.5 | 0.5 | 全景不动 |
+| 1.5-2.3 | 她转身面对他 | 0.7 | 0.8 | 全景不动 |
+| 2.3-2.9 | 掌心按上他胸口（因） | 0.6 | 0.6 | 开始慢慢推近 |
+| 2.9-4.4 | 他停住，笑收起来，愣住（果，转折） | 1.5 | 1.5 | 推近后停稳 |
+| 4.4-5.6 | 她轻轻笑了 | 1.0 | 1.2 | 停在近处 |
+| 5.6-6.5 | 她把手抽出来 | 0.9 | 0.9 | 停在近处 |
+| 6.5-8 | 她退过线，掌心随着离开，全身变暖 | 1.4 | 1.5 | 慢慢拉回全景 |
 | 8-8.7 | 她转身，围巾甩开 | 0.7 | 0.7 | 全景不动 |
-| 8.7-10.4 | 她走出画面 | 1.6 | 1.7 | 全景不动 |
+| 8.7-10.4 | 她走出画面，他的手放下来 | 1.6 | 1.7 | 全景不动 |
 | 10.4-11 | 他一个人站着，雪落下来 | 0.5 | 0.6 | 全景不动 |
-| **合计** | | **9.9** | **11.0** | |
+| **合计** | | **10.4** | **11.0** | |
 
 ---
 
@@ -104,7 +104,7 @@ Kling 4.5 in TapNow works from a start and an end frame only, with no reference 
 Attach one image: `special-new-year/frame-start.webp`. Use the same model that made the start frame.
 
 ```
-[Image 1: frame-start] Controls: everything. This is an edit of image 1, not a new picture: the same place, seconds later. Keep exactly: the camera and the framing; the vertical edge of light in the centre; the deep blue night sky with small snowflakes on the left; the pink and peach morning sky on the right; the horizon; the blue snow on the left and the pale pink snow on the right; "2026" in white and "2027" in muted mauve, same typeface, size and position; the drawing style, the linework and the paper grain; the man's face, hair, height and size in the picture, dark navy overcoat, white shirt, dark tie, dark trousers and dark shoes.
+[Image 1: frame-start] Controls: everything. This is an edit of image 1, not a new picture: the same place, seconds later. Keep exactly: the camera and the framing; the vertical edge of light in the centre; the deep blue night sky with small snowflakes on the left; the pink and peach morning sky on the right; the horizon; the blue snow on the left and the pale pink snow on the right; "2026" in white and "2027" in muted mauve, same typeface, size and position; the drawing style, the linework and the paper grain; the footprints already on the blue snow; the man: his face, softly tousled dark hair, straight dark brows, clean-shaven, his height and size in the picture, dark navy overcoat, white shirt, dark tie, dark trousers and dark shoes.
 
 Vertical 9:16, one single still image.
 
@@ -112,11 +112,11 @@ Change only the following three things:
 
 1. The woman is gone. She has walked out of the picture on the right. Where she was there is only the blue night sky and the blue snow. No part of her, her hair or her red scarf is left in the picture.
 
-2. The man now stands still, alone, in the middle of the blue 2026 half. His whole body is inside the picture, from hair to shoes, nothing cut off by the left edge. He stands upright in side view facing right, both feet together on the snow, on the same ground line as in image 1. Both arms hang down at his sides, both hands empty and open. He is close to the edge of light but has not crossed it. He looks to the right, into the empty morning. His smile is gone: mouth closed and relaxed, eyes quiet, a calm face that has understood. Not crying, not angry. A few snowflakes rest on his hair and shoulders. He is lit by cool blue light.
+2. The man now stands still, alone, in the middle of the blue 2026 half. His whole body is inside the picture, from hair to shoes, nothing cut off by the left edge. He stands upright in side view facing right, both feet together on the snow, on the same ground line as in image 1. Both arms hang down at his sides, both hands empty and open. He has not crossed the edge of light. He looks to the right, into the empty morning. His smile is gone: mouth closed and relaxed, eyes quiet, a calm face that has understood. Not crying, not angry. A few snowflakes rest on his hair and shoulders. He is lit by cool blue light, with the same thin warm rim along the front edge of his coat as in image 1.
 
 3. On the pale pink snow of the 2027 half there is one single line of small boot prints. It starts at the edge of light and runs straight to the right, out of the picture. Nothing and nobody else is on that side.
 
-Exactly one person in the picture, with exactly two hands. No bag, no scarf, no phone, no animals. No other text, no borders.
+An adult face with natural, slim proportions and a restrained expression. Not Disney, not Ghibli, not glossy anime, no big round eyes. Exactly one person in the picture, with exactly two hands. No bag, no scarf, no phone, no animals. No other text, no borders.
 ```
 
 出图后先看四处 · Check first：
@@ -130,9 +130,8 @@ Exactly one person in the picture, with exactly two hands. No bag, no scarf, no 
 
 ## 视频提示词 · Video prompt
 
-**先不要用，等尾帧定稿。** 到时候一起改：填上尾帧；他愣住给到 1.5 秒；“按住”和“停住”分成两拍；画风补上排除项。
-**Do not use yet; it waits for the end frame.** To change then: name the end frame; give his reaction 1.5 s; split the palm and his stopping into two beats; add what the style must not be.
-
+**先不要用，等尾帧定稿。** 尾帧出来以后只核对他站的位置、脚印和光，对得上就能用。
+**Do not use yet; it waits for the end frame.** Then only his position, the footprints and the light are checked against it.
 
 照定稿的首帧写，等 Jackie 看过再生成。音乐后期加（Jackie，2026-12-26）。
 Written from the approved start frame; nothing is generated until Jackie has read it. Music is added in the edit (Jackie, 2026-12-26).
@@ -151,34 +150,34 @@ Written from the approved start frame; nothing is generated until Jackie has rea
 
 时长：11 秒 · 画幅：竖版 9:16
 首帧：[插入 frame-start]
-尾帧：无
+尾帧：[插入 frame-end]
 参考图：无
 
 提示词
-首帧那种成熟的平面 2D 编辑插画风格，带细腻的纸张颗粒；画风、人脸和衣服全程跟随首帧。安静、克制、温柔的告别，不是争吵。动作流畅自然，头发、围巾和大衣下摆有跟随动作。一个连续镜头，没有剪辑。没有对白。除了天空里的 2026 和 2027，没有任何文字。人脸、手和身体不变形。
+首尾帧那种成熟的平面 2D 编辑插画风格，带细腻的纸张颗粒；画风、人脸和衣服全程跟随首尾帧。成年人的脸和比例，表情含蓄。不是吉卜力，不是迪士尼，不是少女漫。安静、克制、温柔的告别，不是争吵。动作流畅自然，头发、围巾和大衣下摆有跟随动作。一个连续镜头，没有剪辑。没有对白。除了天空里的 2026 和 2027，没有任何文字。人脸、手和身体不变形。
 女主：黑色长直发，齐刘海，炭灰色长大衣，黑色高领，很长的红围巾，黑色短靴。沉着，坚定，温柔。每一个动作都由她开始，她没有犹豫，也没有在等他。
 男主：微乱的深色头发，深海军蓝大衣，白衬衫，深色领带。温暖，真诚。他只是在回应她，从头到尾没有跨过分界线。
 
-全程不变的场景：侧面平视。一条笔直的竖直分界线在画面正中，从最上面到最下面，位置始终不动。它只是光的分界，不是墙，也不是门。左边是 2026 的夜晚：深蓝色的天空，小雪花慢慢落下，蓝色的雪地。右边是 2027 的清晨：粉色和蜜桃色的天空，淡粉色的雪地，没有下雪，没有人。左边天空里白色的 2026 和右边天空里紫灰色的 2027 始终清晰完整，字形和它们在天空里的位置不变。
-站位：两个人都在左边的 2026。女主在前，靠近分界线，靴尖离线很近。男主在她身后，靠近画面左边缘。
-光的规则：在 2026 里，两个人身上是冷蓝色的光，只有大衣边缘和脚下的雪上有一道很细的暖光，和首帧一样。女主过线以后，全身才变成暖粉色的光，过线的部分先变。男主身上始终是蓝色的光。
+全程不变的场景：侧面平视。一条笔直的竖直分界线在画面正中，从最上面到最下面，位置始终不动。它只是光的分界，不是墙，也不是门。左边是 2026 的夜晚：深蓝色的天空，小雪花慢慢落下，蓝色的雪地。右边是 2027 的清晨：粉色和蜜桃色的天空，淡粉色的雪地，没有下雪，一开始没有人，也没有脚印。左边天空里白色的 2026 和右边天空里紫灰色的 2027 始终清晰完整，字形和它们在天空里的位置不变。
+站位：两个人都在左边的 2026。女主在前，靠近分界线，靴尖离线很近。男主在她身后，靠近画面左边缘。男主走进画面以后，一直站在左半边的中间，不再移动位置。
+光的规则：在 2026 里，两个人身上是冷蓝色的光，只有大衣边缘和脚下的雪上有一道很细的暖光，和首帧一样。女主过线以后，全身才变成暖粉色的光，过线的部分先变。男主身上始终是蓝色的光，只有大衣前边缘那道细细的暖光。
 每个人只有两只手。没有别的人，没有动物，没有别的道具。
 
 开场衔接：两个人已经在走，牵着手，她的前脚正在落地，围巾在身后扬着。
 
-[0:00-0:01] 全景，镜头不动。两个人牵着手向右走。男主往前迈一步，整个人走进画面，笑着看向前方的早晨。女主看着前方，神情平静。
-[0:01-0:01.6] 全景，镜头不动。女主先停下，双脚站在分界线的左边，离线很近。男主没有察觉，还在往前迈。
-[0:01.6-0:02.4] 全景，镜头不动。女主朝镜头这一侧转过身，面对男主，背对着早晨，头发和围巾跟着甩过来。两个人的手还牵着。男主的目光从前方移到她脸上。
-[0:02.4-0:03.1] 女主抬起空着的那只手，掌心轻轻按在男主的胸口。男主停住了。动作很轻，是拦住他，不是推开他。镜头开始慢慢推近。
-[0:03.1-0:04.3] 镜头继续慢慢推近一点，然后停稳，两个人的脸都看得清楚，2026 和 2027 都还在画面里。男主看着她，笑容停住，慢慢收起来，眉毛微微抬起，愣了一下。女主的掌心一直按着，没有动。
-[0:04.3-0:05.5] 镜头停在近处不动。女主看着他的眼睛，目光很稳，嘴角慢慢扬起来，露出一个很轻、很温柔的笑。这是告别的笑，没有眼泪。
-[0:05.5-0:06.5] 镜头停在近处不动。女主把牵着的那只手从男主手里慢慢抽出来，指尖最后离开他的指尖。男主没有抓住她，手停在原处。
-[0:06.5-0:08] 镜头慢慢拉回开头的全景。女主的掌心离开他的胸口。她面对着他，从容地向后退，双脚先后跨过分界线，整个人站进 2027。暖粉色的光从她的背和头发开始，漫过她的全身，蓝色完全褪掉，红围巾一下子变得鲜亮。男主站在原地，没有跟上去。
-[0:08-0:08.7] 全景，镜头不动。女主转过身去，面向右边的早晨，围巾在空中划出一道红色的弧线。
-[0:08.7-0:10.4] 全景，镜头不动。女主向右走，步子轻快而坚定，在淡粉色的雪地上留下一行新的脚印，从画面右边完全走出去。她没有回头。男主的手慢慢放下来，目光送着她，神情安静下来。
-[0:10.4-0:11] 结尾衔接：全景，镜头不动。女主已经不在画面里。男主一个人站在 2026 的夜里，雪花慢慢落在他的头发和肩膀上。右边是空的早晨和她的一行脚印。画面停在这里。
+[0:00–0:01] 全景，镜头不动。两个人牵着手向右走。男主往前迈一步，整个人走进画面，笑着看向前方的早晨。女主看着前方，神情平静。
+[0:01–0:01.5] 全景，镜头不动。女主先停下，双脚站在分界线的左边，离线很近。男主没有察觉，还在往前走。
+[0:01.5–0:02.3] 全景，镜头不动。女主朝镜头这一侧转过身，面对男主，背对着早晨，头发和围巾跟着甩过来。两个人的手还牵着。男主还在向前靠近，目光从前方移到她脸上，还在笑。
+[0:02.3–0:02.9] 镜头开始慢慢推近。女主抬起空着的那只手，掌心轻轻按在男主的胸口。动作很轻，是拦住他，不是推开他。
+[0:02.9–0:04.4] 男主停住了。镜头继续慢慢推近一点，然后停稳，两个人的脸都看得清楚，2026 和 2027 都还在画面里。男主看着她，笑容停住，慢慢收起来，眉毛微微抬起，愣了一下。女主的掌心一直按着，没有动。
+[0:04.4–0:05.6] 镜头停在近处不动。女主看着他的眼睛，目光很稳，嘴角慢慢扬起来，露出一个很轻、很温柔的笑。这是告别的笑，没有眼泪。
+[0:05.6–0:06.5] 镜头停在近处不动。女主把牵着的那只手从男主手里慢慢抽出来，指尖最后离开他的指尖。男主没有抓住她，手停在原处。
+[0:06.5–0:08] 镜头慢慢拉回开头的全景。女主面对着他，从容地向后退，掌心随着这一步离开他的胸口，双脚先后跨过分界线，整个人站进 2027。暖粉色的光从她的背和头发开始，漫过她的全身，蓝色完全褪掉，红围巾一下子变得鲜亮。男主站在原地，没有跟上去。
+[0:08–0:08.7] 全景，镜头不动。女主转过身去，面向右边的早晨，围巾在空中划出一道红色的弧线。
+[0:08.7–0:10.4] 全景，镜头不动。女主向右走，步子轻快而坚定，在淡粉色的雪地上留下一行新的脚印，连人带围巾从画面右边完全走出去。她没有回头。男主的手慢慢放下来，目光送着她，神情安静下来。
+[0:10.4–0:11] 结尾衔接：全景，镜头不动，停在尾帧的画面里。女主已经不在画面里。男主一个人站在左半边的中间，双脚并拢，两只手垂在身边，嘴轻轻闭着，安静地看着右边空的早晨。雪花落在他的头发和肩膀上。右边雪地上只有她的一行脚印。
 
-声音：没有音乐，只有音效，没有人说话。两个人踩雪的脚步声，她的先停，他的又响了一步才停。大衣布料转身的一声窸窣，掌心轻轻落在大衣上，很软的一声。然后一片安静，他们看着对方。手指滑开时轻轻的摩擦声。她的靴子往后踩进新雪，清脆的两声。围巾甩开的一声。她一个人的脚步声，轻快，稳定，越走越远，直到听不见。
+声音：没有音乐，只有音效。两个人踩雪的脚步声，她的先停，他的又响了一步才停。大衣布料转身的一声窸窣，掌心轻轻落在大衣上，很软的一声。然后一片安静，他们看着对方。手指从他手里慢慢滑开，一长声很轻的摩擦。她的靴子往后踩进新雪，清脆的两声。围巾甩开的一声。她一个人的脚步声，轻快，稳定，越走越远，直到听不见。
 ```
 
 剪辑 · Edit：最后一帧后接字卡 Happy New Year，0.3 秒淡入，再配音乐。
