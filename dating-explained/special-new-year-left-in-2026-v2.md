@@ -53,7 +53,11 @@ The outline in chat said 9 s. By the measured numbers the actions need 9.8 s, so
 Attach one image: `ep01/frame-start.webp`. Make it in ChatGPT, which made the EP01 frames.
 
 ```
-[Image 1: EP01 start frame] Controls: the art style, and the two people: their faces, hair, body proportions and clothes. Keep the same fine tapered linework, flat colour blocks, very little soft shading, subtle paper grain. Do not take from image 1: the field, the dry grass, the maple leaves, the moon, the paper bag, the bread, the envelope, the distance between the two people.
+[Image 1: EP01 start frame] Controls: the art style, and the two people: their faces, hair, body proportions and clothes.
+Keep exactly, style: fine tapered dark linework, flat colour blocks, very little soft shading, subtle paper grain.
+Keep exactly, the woman: long oval face, narrow phoenix eyes, straight thin brows, small muted red mouth, long straight black hair, blunt bangs, long charcoal wool coat, black turtleneck, black trousers, black ankle boots, very long red scarf with fringed ends.
+Keep exactly, the man: softly tousled dark hair, straight dark brows, clean-shaven, warm handsome face, dark navy overcoat, white shirt, dark tie, dark trousers, dark shoes.
+Do not take from image 1: the field, the dry grass, the maple leaves, the moon, the paper bag, the bread, the envelope, the distance between the two people.
 
 Vertical 9:16, one single still image. A new picture, seen exactly from the side, at eye level.
 
@@ -61,13 +65,13 @@ The picture is divided into two parts by one straight, clean vertical edge of li
 
 Left of the edge it is night: a deep cobalt blue sky, a few small snowflakes falling, snow on the ground in flat muted blue. Right of the edge it is early morning: a clear sky in pale gold and soft apricot, the same flat snow in warm cream, no snowfall. One flat horizon runs straight across both parts. On it stands one small, very simple New York skyline that continues across the edge: dark blue with a few lit windows on the night side, a pale golden silhouette with the low sun behind it on the morning side.
 
-In the upper sky, both at the same height and the same size, in a thin, plain, modern typeface: "2026" in white, centred in the night part, and "2027" in warm brown, centred in the morning part. This is the only text in the picture.
+In the sky, a short distance above the height of the two people's heads, at about 28 percent of the way down from the top, both on the same line and the same size, in a thin, plain, modern typeface: "2026" in white, centred in the night part, and "2027" in warm brown, centred in the morning part. The sky above the numbers is empty. This is the only text in the picture.
 
-Both people are in the night part, left of the edge, lit by cool blue light. They are walking to the right in the snow, hand in hand, both in side view facing right, full body visible from head to boots, about half the height of the picture. They walk close together. Behind them, a line of two people's footprints comes in from the left edge of the picture. The snow on the morning side is untouched.
+Both people are in the night part, left of the edge, lit by cool blue light. They are walking to the right in the snow, hand in hand, both in side view facing right, full body visible from head to boots, about half the height of the picture. The tops of their heads are a little below the numbers and their boots are near the bottom, with a strip of snow under them. Nothing overlaps the numbers. They walk close together. Behind them, a line of two people's footprints comes in from the left edge of the picture. The snow on the morning side is untouched.
 
-The woman is in front, half a step ahead of him, one short step away from the edge of light. No part of her has crossed it yet. Exactly the woman from image 1: early thirties, long oval face, narrow phoenix eyes, straight thin brows, small muted red mouth, long straight black hair with blunt bangs, long charcoal wool coat, black turtleneck, black trousers, black ankle boots, and the long red scarf wrapped once around her neck, its ends lifting behind her. She is caught mid-step, her front foot just coming down. One arm reaches back to hold his hand. Her other hand is free and empty. She looks straight ahead at the morning, calm and sure, her mind made up. Not sad.
+The woman is in front, half a step ahead of him, one short step away from the edge of light. No part of her has crossed it yet. Exactly the woman from image 1, early thirties, the red scarf wrapped once around her neck, its ends lifting behind her. She is caught mid-step, her front foot just coming down. One arm reaches back to hold his hand. Her other hand is free and empty. She looks straight ahead at the morning, calm and sure, her mind made up. Not sad.
 
-The man is just behind her, on the left. Exactly the man from image 1: tall, early thirties, softly tousled dark hair, clean-shaven, warm and handsome, dark navy overcoat, white shirt, dark tie, dark trousers, dark shoes. He is also mid-step, holding her hand. His other hand is empty. He looks at her with a warm, relaxed smile, expecting to go with her.
+The man is just behind her, on the left. Exactly the man from image 1, tall, early thirties. He is also mid-step, holding her hand. His other hand is empty. He looks at her with a warm, relaxed smile, expecting to go with her.
 
 Their joined hands are clearly visible between them, not hidden by a coat or the scarf.
 
@@ -79,15 +83,25 @@ Adults with natural, slim proportions and restrained faces. Not Disney, not Ghib
 1. 两个人都在 2026 这边，她一点都没有过线。 · Both are on the 2026 side; no part of her has crossed.
 2. 牵着的手看得清，她另一只手是空的，后面要按在他胸口。 · The joined hands are clear and her other hand is free.
 3. 他手里没有面包袋。 · He holds no bakery bag.
-4. 2026 和 2027 没有写错，高度和大小一样。 · The two years are spelled right, same height and size.
+4. 2026 和 2027 没有写错，在两个人头顶上方不远，高度和大小一样。 · The two years are spelled right, just above their heads, same height and size.
 5. 她右边留够走出去的空间。 · There is room on the right for her to walk out.
 
 ---
 
 ## 视频提示词 · Video prompt
 
-首帧定稿以后再用。声音先按这个系列的写法，只有音效，音乐后期加。
-Use it once the start frame is approved. Sound follows the series' layout: effects only, music added in the edit.
+**草稿，先不要用。** 首帧定稿以后照着真实画面改，要改的三处：
+**Draft, do not use yet.** To be revised from the approved start frame, in three places:
+
+- 镜头（Jackie，2026-12-26 同意）：她的掌心按上他胸口时慢慢推近，看清两个人的脸；她退过线时慢慢拉回全景。2026 和 2027 一直在画面里。每一拍都写明镜头。
+  Camera (agreed by Jackie, 2026-12-26): a slow push in as her palm lands on his chest, so both faces read; a slow pull back to the wide as she steps over the line. Both years stay in frame. Every beat names its camera.
+- 场景段写明两个人的站位和分界线的位置。
+  The setting names where each person stands and where the line is.
+- 音乐放不放进生成里，写声音之前先问 Jackie。
+  Ask Jackie about music before writing the sound line.
+
+动作段不用系列固定的拖影和挤压拉伸，因为这是一段安静的告别（Jackie，2026-12-26 同意，只用于这一条）。
+The series' fixed motion paragraph (smear frames, squash and stretch) is left out here because this is a quiet goodbye (agreed by Jackie, 2026-12-26, for this film only).
 
 ### 新年特别篇 · Left in 2026 ｜0:00-0:11
 
