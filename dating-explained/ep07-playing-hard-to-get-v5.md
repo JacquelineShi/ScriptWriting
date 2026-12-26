@@ -17,17 +17,17 @@ She assumes he’ll offer the flowers again. When he takes her at her word, she 
 
 A sunny New York afternoon. A long hedge divides two parallel paths that connect at both ends. One short section dips to waist height. A tree marks the right end, a yellow bench the left. The pair start near the tree, walking right on the near path. He doubles back to the left. She slips around the tree onto the far path, overtakes him going left and comes out by the bench. They finish walking left on the near path.
 
-开头和结尾都从人物正面倒退跟拍，花、手、脸同框。中间从前路外侧平行跟拍，略升高，让观众看到树篱后面的她。镜头从开场正面随他掉头转向侧面，跟她绕出绿篱时再回正面。整集只有一束花：亮黄色的玫瑰，大花头，钴蓝色包装纸，比她的头大一圈，不挡住他的脸。花始终在他手里。
+开头和结尾都从人物正面倒退跟拍，花、手、脸同框。中间从前路外侧平行跟拍，略升高，让观众看到树篱后面的她。镜头从开场正面随他掉头转向侧面，跟她绕出绿篱时再回正面。整集只有一束花：几十朵粉红色的玫瑰，扎成又大又圆的一捧，白色包装纸，比她的肩膀还宽。画面边缘可以切掉它的一部分。花举在她一侧时，他的脸从她另一侧的肩膀后面露出来。花始终在他手里。
 
-Track backward facing the couple at both ends of the film, with the flowers, hands and faces together. For the race, track laterally from the near side and rise just enough to see over the hedge. Follow his turn into profile and her final turn back into a frontal view. One bouquet throughout: big bright yellow roses in cobalt blue paper, a little larger than her head, never hiding his face. It stays in his hand throughout.
+Track backward facing the couple at both ends of the film, with the flowers, hands and faces together. For the race, track laterally from the near side and rise just enough to see over the hedge. Follow his turn into profile and her final turn back into a frontal view. One bouquet throughout: dozens of pink roses in one big round dome, wrapped in white paper, wider than her shoulders. The frame edge may crop it. Whenever it is up on one side of her, his face shows over her other shoulder. It stays in his hands throughout.
 
-[女主 / Her](https://github.com/JacquelineShi/ScriptWriting/blob/main/dating-explained/characters/her-sheet.webp) · 黑长发、齐刘海、金耳环。这一集穿红色连衣裙：长袖，裙摆过膝、宽大，平底鞋。设定图只管五官和体型，不管衣服。Long black hair, blunt bangs, gold hoops. In this episode she wears a red dress with long sleeves and a full skirt below the knee, and flats. Her sheet sets her face and build only, not her clothes.  
+[女主 / Her](https://github.com/JacquelineShi/ScriptWriting/blob/main/dating-explained/characters/her-sheet.webp) · 黑长发、齐刘海、金耳环。这一集穿红色长裙：方领，宽肩带，无袖，贴身，鱼尾裙摆拖到脚面。白色粗跟高跟鞋，不是细高跟。设定图只管五官和体型，不管衣服。Long black hair, blunt bangs, gold hoops. In this episode she wears a floor-length red gown: square neck, wide straps, sleeveless, fitted, with a mermaid hem that brushes the ground. White block-heeled shoes, never stilettos. Her sheet sets her face and build only, not her clothes.  
 [男主 / Him](https://github.com/JacquelineShi/ScriptWriting/blob/main/dating-explained/characters/him-sheet.webp) · 深棕乱发、藏青西装、白衬衫、暗红领带。Tousled brown hair, navy suit, white shirt and dark red tie.  
 [EP04 画风与日光 / Illustration and daylight](https://github.com/JacquelineShi/ScriptWriting/blob/main/dating-explained/ep06/ref-ep04-frame-A.webp) · 公园为新场景。New location.
 
 ## 01 · 第三次 / The third time · 0:00–0:04
 
-开场，一束黄玫瑰已经从她左肩旁探到脸颊。她竖着食指，指尖轻轻一点，把花按出画面。
+开场，一大捧粉玫瑰已经从她左肩旁探到脸颊。她竖着食指，指尖轻轻一点，把花按出画面。
 
 花立刻从她右肩旁冒出来。她差点笑出来，咬住下唇，又把花按下去。
 
@@ -35,7 +35,7 @@ Track backward facing the couple at both ends of the film, with the flowers, han
 
 等着点第三下。
 
-A bouquet of yellow roses is already brushing her left cheek. One fingertip gently pushes it out of frame. Up it pops by her right cheek. She bites back a smile and presses it down again. Eyes front, she has her finger poised over her left shoulder, ready for number three.
+A great dome of pink roses is already brushing her left cheek. One fingertip gently pushes it out of frame. Up it pops by her right cheek. She bites back a smile and presses it down again. Eyes front, she has her finger poised over her left shoulder, ready for number three.
 
 声音与衔接 / Sound and transition · 轻快室内乐。单簧管随花上扬，小提琴拨弦随指尖落下。两次。留出第三次的空位。镜头陪她等。  
 A buoyant chamber score. A little clarinet lift for the flowers, a violin pluck for her finger. Twice. Leave a space for the third. Stay with her.
@@ -59,20 +59,20 @@ One lonely pluck. His footsteps recede. Follow her look into a side view. He’s
 
 她顺势把举到半空的手插进头发，慢条斯理地把头发拨到耳后。
 
-他转回去。她一步闪到树后。红裙摆的一角刚消失在树干边，另一侧的她已经俯身冲了出去，双臂猛摆，像在跑百米决赛。
+他转回去。她一步闪到树后。红裙摆的一角刚消失在树干边，另一侧的她已经俯身冲了出去：两手把裙摆提到膝盖，白色高跟鞋倒得飞快，像在跑百米决赛。
 
 She takes a long step after him, hand up to call him back. His head turns a fraction. The hand sails straight into her hair. She takes her time tucking it behind one ear.
 
-He faces forward. She ducks behind the tree. The hem of her red skirt barely clears the trunk before she bursts out on the far path in a full sprinter’s drive.
+He faces forward. She ducks behind the tree. The hem of her red gown barely clears the trunk before she bursts out on the far path in a full sprinter’s drive, skirt hauled up to her knees in both fists, white heels a blur.
 
 声音与衔接 / Sound and transition · 一口要喊人的吸气，收住。头发轻擦耳环。树干遮住她的瞬间，弦乐骤然加速，前路的低音拨奏仍是散步速度。  
 A breath in, checked. Hair brushes her earring. The strings break into a gallop behind the tree. The bass keeps his casual walking pace.
 
 ## 04 · 最矮的地方 / The low hedge · 0:14–0:24
 
-男人在前路慢慢走，步子有点泄气，低头看着手里那束花。
+男人在前路慢慢走，步子有点泄气，低头看着怀里那一大捧花。
 
-他身后的篱顶上，一个黑脑袋飞快地追上来。只看得见她的头、红色的肩膀、猛摆的手臂和甩成一条水平线的长发。她跑过的地方，篱叶一路被掀起来。同一个画面里两种速度。
+他身后的篱顶上，一个黑脑袋飞快地追上来。只看得见她的头、肩膀、红色的肩带、前后猛摆的手肘和甩成一条水平线的长发。她跑过的地方，篱叶一路被掀起来。同一个画面里两种速度。
 
 她刚追到和他并排，前面的绿篱忽然矮了一截。
 
@@ -80,28 +80,28 @@ A breath in, checked. Hair brushes her earring. The strings break into a gallop 
 
 她贴着矮篱，仰起脸偷偷看他。两张脸隔着一排叶子。他望着画面右端那棵树。树下没有人，他的眉毛慢慢落了下来。她已经溜到他前面半步，刘海蹭过了嫩绿的枝叶。
 
-趁他还望着远处，她抱住裙摆，保持深蹲，膝盖几乎贴着下巴，飞快地挪过整段矮篱。刚过高篱，立刻弹起来，继续狂奔，头上肩上挂满了叶子。
+趁他还望着远处，她攥着裙摆，保持深蹲，膝盖几乎贴着下巴，踩着高跟鞋飞快地挪过整段矮篱。刚过高篱，立刻弹起来，继续狂奔，头上肩上挂满了叶子。
 
-He walks the near path slowly, a little deflated, looking down at the bouquet in his hand.
+He walks the near path slowly, a little deflated, looking down at the big bouquet in his arm.
 
-Behind him a dark head comes tearing along the top of the hedge. All we see of her is head, red shoulders, pumping arms and long black hair stretched out flat behind her. Hedge leaves fly up in her wake. One frame, two speeds.
+Behind him a dark head comes tearing along the top of the hedge. All we see of her is head, shoulders, red straps, pumping elbows and long black hair stretched out flat behind her. Hedge leaves fly up in her wake. One frame, two speeds.
 
 Just as she draws level, the hedge dips. She drops into a deep squat. He stops and looks back toward the tree where they parted, brows lifted, still hoping.
 
 She steals a look up through the leaves. He’s looking back at the tree on screen right. Nobody there. His brows slowly come down. She’s half a step ahead of him already, her bangs brushing the leaves.
 
-While he’s still looking, she hugs her skirt to her and scuttles the length of the low section, knees practically at her chin. The instant the hedge rises she springs upright and sprints away, leaves all over her hair and shoulders.
+While he’s still looking, she scuttles the length of the low section on her heels, skirt still in her fists, knees practically at her chin. The instant the hedge rises she springs upright and sprints away, leaves all over her hair and shoulders.
 
 声音与衔接 / Sound and transition · 她冲过时篱叶哗哗响，一路不停。急刹一声。弦乐缩成又轻又密的拨奏，她蹲着快走时，两只鞋轮流蹭地，头发擦过枝叶沙沙响。镜头随她越过他，带出左端黄长椅。他回身继续朝左走。  
 Hedge leaves thrash the whole length of her sprint. One skid. Rapid, muted plucks follow her crouched steps and the brush of leaves. Follow her into the lead. The yellow bench comes into view as he resumes walking left.
 
 ## 05 · 好巧 / Fancy seeing you here · 0:24–0:34
 
-她绕过绿篱左端，在黄长椅旁猛地撑住膝盖，大口喘气。整个人都跑散了：头发炸开，红裙拧歪了半圈，头上肩上全是叶子。
+她绕过绿篱左端，在黄长椅旁猛地撑住膝盖，大口喘气。整个人都跑散了：头发炸开，裙摆还攥在膝盖上，头上肩上全是叶子。
 
 脚步声越来越近。
 
-她只来得及深吸一口气。头一甩，炸开的头发和拧歪的裙子一起落回原位。手从头顶往下一扫，叶子哗地全掉了。
+她只来得及深吸一口气。手一松，头一甩，裙摆落回脚面，炸开的头发落回原位。手从头顶往下一扫，叶子哗地全掉了。
 
 漏了一片，插在刘海上。
 
@@ -113,11 +113,11 @@ Hedge leaves thrash the whole length of her sprint. One skid. Rapid, muted pluck
 
 那片小绿叶还插在她的刘海上。
 
-She hooks around the end of the hedge and doubles over by the yellow bench, gulping for air. She has come completely undone: hair blown out in every direction, dress twisted halfway round her, leaves all over her head and shoulders.
+She hooks around the end of the hedge and doubles over by the yellow bench, gulping for air. She has come completely undone: hair blown out in every direction, skirt still bunched at her knees, leaves all over her head and shoulders.
 
 Footsteps approach.
 
-One deep breath is all she has time for. One toss of her head, and the hair and the dress drop back into place together. One sweep of her hand from crown to shoulder, and the leaves shower off.
+One deep breath is all she has time for. She lets go and tosses her head: the hem drops back to her feet and the hair falls into place. One sweep of her hand from crown to shoulder, and the leaves shower off.
 
 She misses one. It stays in her bangs.
 
@@ -143,7 +143,7 @@ A tiny snap. One breath of quiet. Return to the opening framing around her shoul
 
 ## 07 · 第三次，终于 / There it is · 0:38–0:45
 
-那束黄玫瑰，终于从她左肩旁冒了出来。
+那一大捧粉玫瑰，终于从她左肩旁冒了出来。
 
 她习惯性地竖起食指。刚碰到花瓣，他便顺着那一点力道把花往下收。
 
@@ -159,7 +159,7 @@ A tiny snap. One breath of quiet. Return to the opening framing around her shoul
 
 她始终没松手。
 
-At last the yellow roses pop up by her left cheek. Her index finger rises out of habit. At the lightest touch, he starts to withdraw the flowers.
+At last the pink roses pop up by her left cheek. Her index finger rises out of habit. At the lightest touch, he starts to withdraw the flowers.
 
 Her hand dives out of frame after it.
 
@@ -205,7 +205,7 @@ The third clarinet lift. The familiar pluck, then the sudden rustle of a cuff ca
 | 他慢慢走，低头看花 | 1.0 | 绕出，撑膝喘气，看清她跑散的样子 | 1.8 |
 | 篱顶上她追上来，两种速度 | 2.0 | 脚步声近，她抬头 | 0.5 |
 | 绿篱矮下去，她急刹深蹲 | 0.9 | 深吸一口气 | 0.5 |
-| 他停下回头，眉毛抬着 | 1.2 | 头一甩，头发和裙子归位 | 0.7 |
+| 他停下回头，眉毛抬着 | 1.2 | 手一松，头一甩，裙摆和头发归位 | 0.7 |
 | 她仰脸偷看，两张脸隔着叶子 | 1.2 | 一把扫掉叶子，漏一片 | 0.8 |
 | 树下没人，他眉毛落下 | 1.0 | 挺直，头发拨到耳后 | 0.7 |
 | 她蹲着挪过矮篱 | 1.6 | 最悠闲的两步 | 1.4 |
@@ -251,8 +251,8 @@ The third clarinet lift. The familiar pluck, then the sudden rustle of a cuff ca
 | 推开花，第三下的手指已经举好 | 嘴上拒绝，算准他会再来 | 连节拍都替他数好了 |
 | 要喊他的手拐进头发 | 被看见就装作在做别的 | 原样，靠表演 |
 | 走到树后，另一边出来已在冲刺 | 一转身就拼命 | 树干一挡，瞬间换挡 |
-| 篱顶上的头和甩成水平的长发 | 为了一次偶遇费尽力气 | 同一个画面里两种速度，篱叶一路掀起 |
-| 矮篱前深蹲，蹲着挪 | 怕被看见自己在费力 | 就在他眼皮底下 |
+| 提着长裙、踩着高跟鞋在篱后冲刺 | 为了一次偶遇费尽力气 | 同一个画面里两种速度，篱叶一路掀起 |
+| 矮篱前深蹲，蹲着挪 | 怕被看见自己在费力 | 穿着长裙和高跟鞋，就在他眼皮底下 |
 | 穿红裙跑散的人一甩头变回完美 | 装作毫不在意 | 一个动作全部归位，只漏一片叶子 |
 | 攥住他的手腕闻花 | 嘴上不要，手不放 | 脸上端庄，手一直攥着 |
 
@@ -262,14 +262,14 @@ Jackie，2026-12-26：只换服装和道具。结构、每一段的时间、动�
 
 | | V4 | V5 |
 |---|---|---|
-| 花 | 一枝大朵黄玫瑰 | 一束黄玫瑰，大花头，钴蓝色包装纸，比她的头大一圈 |
-| 她的衣服 | 黑高领、红围巾、黑长裤 | 红色连衣裙，长袖，裙摆过膝、宽大。金耳环和平底鞋不变 |
+| 花 | 一枝大朵黄玫瑰 | 几十朵粉玫瑰扎成又大又圆的一捧，白色包装纸，比她的肩膀还宽 |
+| 她的衣服 | 黑高领、红围巾、黑长裤、平底鞋 | 红色长裙：方领、宽肩带、无袖、贴身、鱼尾裙摆到脚面。白色粗跟高跟鞋。金耳环不变 |
 | 02 | 花垂在他身侧 | 花束垂在他身侧，花头朝下 |
-| 03 树后 | 围巾尾巴消失在树干边 | 红裙摆的一角消失在树干边 |
-| 04 他 | 低头转着花 | 低头看着手里那束花 |
-| 04 篱顶 | 头、手臂、水平的红围巾 | 头、红色的肩膀、手臂、水平的长发 |
-| 04 矮篱 | 深蹲着挪 | 抱住裙摆，深蹲着挪 |
-| 05 | 围巾拧到背后，一甩头归位 | 裙子拧歪半圈，一甩头，头发和裙子一起归位 |
+| 03 树后 | 围巾尾巴消失在树干边，双臂猛摆冲出去 | 红裙摆的一角消失在树干边，两手把裙摆提到膝盖、踩着高跟鞋冲出去 |
+| 04 他 | 低头转着花 | 低头看着怀里那一大捧花 |
+| 04 篱顶 | 头、手臂、水平的红围巾 | 头、肩膀、红色肩带、手肘、水平的长发 |
+| 04 矮篱 | 深蹲着挪 | 攥着裙摆，踩着高跟鞋深蹲着挪 |
+| 05 | 围巾拧到背后，一甩头归位 | 裙摆还攥在膝盖上。手一松，头一甩，裙摆落回脚面，头发归位 |
 | 07 尾帧 | 脸、花、手腕同框 | 脸、花束、手腕同框，她的脸在花的上方 |
 
 V3 → V4 的改动见 V4 文件。
@@ -277,7 +277,7 @@ V3 → V4 的改动见 V4 文件。
 ## 制作备注
 
 - 出首帧时挂她的设定图 `characters/her-sheet.webp`，写明只管五官和体型，不管衣服。红裙写在提示词里（Jackie，2026-12-26）。
-- 红裙的长袖和过膝的宽裙摆是为这一集的动作定的：篱顶上要看得见红，深蹲和冲刺要成立。款式在出首帧时还可以调。
+- 红裙和花束照 Jackie 给的两张参考图（2026-12-26）：`ep07/ref-dress.png` 只管裙子，`ep07/ref-bouquet.png` 只管花束。出首帧时挂上，提示词里写明各管什么。白色粗跟高跟鞋没有参考图，写在提示词里。
 - 镜头有两次转向（约 0:07 转到侧面并升高，约 0:25 绕回正面）。EP04 从 V3 到 V4 删掉的就是环绕、升降和掉头，第一条出来先看这两处有没有变形。
-- 第一条还要看：花束有没有挡住他的脸；篱顶上是不是只露出她的头、肩膀、手臂和长发；05 一甩头之后是不是只剩一片叶子；07 花是不是一直在他手里，她攥的是手腕，脸没有埋进花里。
+- 第一条还要看：花举起来时他的脸有没有从她另一侧露出来；篱顶上是不是只露出她的头、肩膀、肩带、手肘和长发；她是不是一直穿着高跟鞋；05 一甩头之后是不是只剩一片叶子；07 花是不是一直在他手里，她攥的是手腕，脸没有埋进花里。
 - 06 是全片的转折，只有 4 秒，这一版没有动。如果表情来不及读，从 02 借 1 秒。
