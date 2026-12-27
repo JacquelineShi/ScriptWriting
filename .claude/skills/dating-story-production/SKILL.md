@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.7 (Claude edition)
+Version 1.12 (Claude edition)
 
 ## Purpose and format
 
@@ -35,6 +35,13 @@ Written after Modern Dating (Dating, Explained. EP06): seven versions of the vid
 6. **While she is discussing, discuss.** No new version until she asks for one or says yes to an offer.
 
 For a comic Dating, Explained. episode, also ask before the script is written: can the joke be told in one sentence, with one prop? Mama's Boy could (a cord pulls him home to his mother); Modern Dating needed its rules explained through three dates and four places, which gave both viewer and model more to follow.
+
+Then check every gag against real life (agreed with Jackie, 2026-12-26, from the Playing Hard to Get drafts; comic Dating, Explained. episodes only). For each absurd beat, fill in two columns: the real dating behaviour it shows, one a viewer recognises at once, and how the picture enlarges it past what could really happen. A beat needs both: the gap between a true behaviour and an impossible picture is where the comedy of this series lives. The finished script carries the two columns as a table (画面 / 现实里的行为 / 放大在哪里), and it is checked before the script is approved (Jackie, 2026-12-26; example in `dating-explained/ep07-playing-hard-to-get-v6.md`).
+
+- Mama's Boy has both in every beat: a grown man still looked after like a child is dinosaur nuggets in a briefcase; a son who never separated from his mother is a cord across the city; being used to it is smoothing the bib like a lapel.
+- No behaviour behind the gag: Playing Hard to Get V2 built a set of cartoon rules (he taps his heel and she hops, his shoes work her like a remote control). Nobody could say which dating behaviour that was. The action kept growing and the people got thinner.
+- Behaviour at life size: V3 had the true behaviour (he walks away, so she races round a hedge to bump into him by chance) but played it like a live-action rom-com scene, with nothing impossible in the picture.
+- When a beat fails either column, cut it or rework that beat. Do not add a rule to the world to keep it, and do not shape the story to fit a location that was designed first.
 
 ### Pacing: how much fits in how many seconds
 
@@ -166,6 +173,13 @@ Transition: [how this scene opens from the previous scene and leads into the nex
 
 End at story approval. Do not generate a separate scene breakdown at this stage. The purpose is to approve the narrative, sound and continuity before spending credits on images.
 
+**The feeling is written into the script, before the action** (Jackie, 2026-12-27; both series). Her summary after Playing Hard to Get: the emotion has to be in the script itself, and it comes before the action, so that the model understands why the character does it. Without it the film looks like a string of actions spliced together, with no logic between them.
+
+- In every beat of the script, write what the character feels first, then what they do. The feeling is the reason for the action, and it is what links one action to the next. "她把头发拨到耳后" is only a movement; "她恼羞成怒，嘴硬起来，把头发拨到耳后" says why.
+- The feelings are designed when the story is written. The video prompt carries them over from the script; it does not invent them. In Playing Hard to Get the script had the actions and the feelings were only added when the ending prompt was rewritten, after a paid take had come out wrong.
+- The table of causes in a "Dating, Explained." script gets a middle column: 看到或经历了什么 / 心里是什么 / 所以做了什么. If the middle cell cannot be filled, the action has no reason yet.
+- Read the script through as feelings only. They should form a line that makes sense by itself, each one growing out of the one before.
+
 ### Output 2 — Storyboard Prompt Pack
 
 **First the cuts, then the frames.** Before writing any image prompt, write a cut-by-cut table: for every cut, what the last picture of one clip and the first picture of the next have in common (an object, a gesture, a direction, a stillness) and how the sound crosses. Every start and end frame is chosen from that table. Working out transitions after the frames exist risks wasting them (Jackie, 2026-12-22).
@@ -256,6 +270,19 @@ With more than one clip, open the pack with the cut-by-cut table (接点 / 画�
 
 Example (Ghosting, clip 1): "Sound: no music, sound effects only. Rushing wings at full level from the first frame, a rubbery splat, a long squeak down the pane, the window sliding up, a small pop, paper tearing, fast pen scratching, a whoosh across the street, one loud kiss, paper rustling, furious pen scratching, one soft pat, a tiny tok as the peanut is caught. His pen is scratching again on the last frame."
 
+**Emotion first in every beat of a video prompt** (Jackie, 2026-12-26; both series, Love & Other Uncertainties and "Dating, Explained."). Written after the first take of Playing Hard to Get, a "Dating, Explained." episode: the model played every action, and the ending still made no sense, because the prompt described poses and never said what the two people felt.
+
+- The feelings come from the script (see Output 1); copy them, do not make new ones. In each beat, name what each character feels and wants in plain words first. Then write the action and the face that show it. Example: "她恼羞成怒，傲娇起来：哼，是又怎么样。她先瞪了他一眼，然后下巴一扬，鼻子里轻轻哼了一声，把脸转开，慢条斯理地把头发拨到耳后，抬眼看云，一副死不承认的样子。"
+- A pose is not an emotion. "下巴抬着，眼珠滑过去，嘴角快要绷不住" tells the model how to arrange a face and nothing about the feeling; it arranges the face and guesses the rest. Jackie could not tell from such a line what the character felt either.
+- What that take showed: beats that named a feeling came out right ("她慌了", "一脸得意", "还抱着一点希望"). Beats that listed parts of a face came out wrong ("那副惊喜僵在脸上，眼珠跟着叶子往下移" played as fright; "一脸若无其事" as a blank face).
+- Give each character a one-line emotional arc in the character lines at the top of the prompt.
+- Face and body go together: one small action that carries one feeling. Not a scene told only in close-ups of faces, and not a row of gestures with no feeling named.
+- When Jackie gives her own word for a feeling (恼羞成怒的傲娇, 又气又好笑), use that word in the prompt.
+- Test before handing over: read one beat on its own. If a person cannot tell what the character is feeling, the model cannot. When Jackie finds a beat confusing, that beat is not written yet.
+- The two series share this rule and keep their own tone. "Dating, Explained." plays the feeling big and clear. Love & Other Uncertainties plays it small: name the feeling just as plainly in the prompt, mixed feelings included, and let it show in a restrained gesture, a look or a pause.
+- The named feeling is for the model only. It is never spoken as dialogue or inner voice, and never put on screen.
+- Hand her the feelings as a small table (time / each character) with the prompt. She can check a feeling at a glance; she cannot judge acting from a long prompt.
+
 For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
 
 ## Final pre-generation checklist
@@ -267,6 +294,9 @@ For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescr
 - Every image prompt says what each attached image controls, names what stays fixed and lists only what changes.
 - Every video prompt has all of: title with timecode, Length, Format, frames, References, style line, characters, Setting held throughout, Transition in, timed beats with camera, Transition out, Sound.
 - "Dating, Explained." only: a character is already acting on the first frame, and the next action comes within the first second.
+- Comic "Dating, Explained." episodes only: the script carries the table of real behaviours, and every beat has both columns filled, a behaviour a viewer recognises and how the picture enlarges it.
+- Both series: the script names the feeling before each action, and the feelings read as one line that makes sense by itself.
+- Both series: every beat of a video prompt names what each character feels before the action and the face, and each character has a one-line emotional arc at the top. Read alone, a beat says what the character is feeling.
 - Sound and dialogue are planned in Output 1 and included in each Output 3 prompt as needed, including silence and bridge timing.
 - Output 3 is the sole detailed scene breakdown/video prompt deliverable; no duplicated production documents.
 - The requested stage is delivered and the relevant approval gate is respected.
