@@ -89,13 +89,13 @@ A long gulp. The clasp clicks. One drawn-out metallic scrape as long as the pull
 
 ## 03 · 他握了我的手 / He held my hand · 0:12–0:15
 
-她信心十足，扳手探进去，拧了两下。
+她信心十足，取下咬着的那颗螺丝，按进他肩膀的齿轮里，扳手拧了两下。
 
 他整个人还瘫着，只有一条手臂自己弹起来，在空中摸了摸，找到她的手，握住。
 
 就这么一下，她心软了。肩膀垮下来，歪着头看那只手，融化了。他的脸还是死机的，胸口还在冒烟。
 
-Full of confidence, she reaches in and gives it two turns. The rest of him stays limp. One arm springs up by itself, feels around in the air, finds her hand and holds it. That is all it takes. Her shoulders drop, her head tilts, she melts over that hand. His face is still blank and his chest is still smoking.
+Full of confidence, she takes the screw from her teeth, sets it into the gears at his shoulder and gives it two turns. The rest of him stays limp. One arm springs up by itself, feels around in the air, finds her hand and holds it. That is all it takes. Her shoulders drop, her head tilts, she melts over that hand. His face is still blank and his chest is still smoking.
 
 声音 / Sound · 棘轮两声。手臂"嘣"地弹起来。手握住时轻轻一声。
 Two ratchet clicks. A springy twang. A soft clasp.
@@ -157,9 +157,9 @@ The jacket shuts like a car hood. One crisp tug of the suit. The heartbeat stays
 
 镜头自己慢慢回来。
 
-她还捧着手，手心里是那张小费。她先是懵的，笑容还挂在脸上，不知道该放到哪里去。然后明白了，笑容一点一点掉下来。双手慢慢放下。
+她还捧着手，手心里是那张小费。她先是懵的，笑容还挂在脸上，不知道该放到哪里去。然后明白了，笑容一点一点掉下来。双手慢慢放下，小费滑到桌布上。
 
-He looks down and sees a mask, a wrench and a face full of grease. He is truly grateful, the way you are to a good mechanic. He gives a courteous nod and lays a folded tip in her cupped hands. Then he walks past her. The camera follows the heart to the left. The woman at the next table lowers her menu and we see her face for the first time. He is smitten. He offers her the heart in both hands; delighted, she takes it. They leave arm in arm, out of frame left. The camera drifts back alone. Her hands are still cupped around the tip. At first she is blank, the smile still on with nowhere to go. Then she understands, and it slips away. Slowly she lowers her hands.
+He looks down and sees a mask, a wrench and a face full of grease. He is truly grateful, the way you are to a good mechanic. He gives a courteous nod and lays a folded tip in her cupped hands. Then he walks past her. The camera follows the heart to the left. The woman at the next table lowers her menu and we see her face for the first time. He is smitten. He offers her the heart in both hands; delighted, she takes it. They leave arm in arm, out of frame left. The camera drifts back alone. Her hands are still cupped around the tip. At first she is blank, the smile still on with nowhere to go. Then she understands, and it slips away. Slowly she lowers her hands, and the tip slides onto the tablecloth.
 
 声音 / Sound · 纸币落进手心，很轻。皮鞋声经过。心跳跟着他往左走远，越来越小，没了。然后全静。
 Paper landing in a palm. His shoes going by. The heartbeat travels left with him, fades and is gone. Then silence.
@@ -206,7 +206,7 @@ Kling 4.5 在 TapNow 里一次最长 45 秒（2026-12-28 查过）。加起来 4
 
 | 01 送心 | 秒 | 02 有备而来 | 秒 | 03 手 | 秒 |
 |---|---:|---|---:|---|---:|
-| 心拿出来，送到她面前 | 0.9 | 喝干香槟，螺丝咬住 | 1.5 | 扳手拧两下 | 0.9 |
+| 心拿出来，送到她面前 | 0.9 | 喝干香槟，螺丝咬住 | 1.5 | 螺丝按进去，扳手拧两下 | 0.9 |
 | 她双手伸出去 | 0.6 | 拿包，拨开搭扣 | 0.6 | 手臂弹起来，找到她的手 | 1.0 |
 | 叮，螺丝掉进杯子 | 0.5 | 扳手一直往外抽 | 1.6 | 她心软 | 1.3 |
 | 心发抖，冒黑烟 | 1.0 | 扛上肩 | 0.5 | | |
