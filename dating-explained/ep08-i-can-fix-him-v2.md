@@ -2,6 +2,9 @@
 
 A Bondary Original · Script V2 · 定稿 / Approved（Jackie，2026-12-28）
 
+动作时间和最后几处改动以定稿的视频提示词为准：`ep08/video-prompt.md`（2026-12-28）。
+Final timings and the last changes are in the approved video prompt: `ep08/video-prompt.md`.
+
 45 秒正片 + 0.7 秒片尾卡。竖版 9:16。一次生成，一镜到底，首尾两帧。无对白、旁白、消息或产品露出。
 45 seconds plus a 0.7-second card. Vertical 9:16. One generation, one continuous take, a start frame and an end frame. No dialogue, narration, messages or product.
 
