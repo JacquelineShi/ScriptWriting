@@ -1,6 +1,6 @@
 # Dating, Explained. EP08 · 我能修好他 / I Can Fix Him
 
-A Bondary Original · Script V2 · 剧本讨论稿 / Story review
+A Bondary Original · Script V2 · 定稿 / Approved（Jackie，2026-12-28）
 
 45 秒正片 + 0.7 秒片尾卡。竖版 9:16。一次生成，一镜到底，首尾两帧。无对白、旁白、消息或产品露出。
 45 seconds plus a 0.7-second card. Vertical 9:16. One generation, one continuous take, a start frame and an end frame. No dialogue, narration, messages or product.
