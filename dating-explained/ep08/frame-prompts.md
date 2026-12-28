@@ -70,3 +70,26 @@ Only these two people: the woman and the waiter. Nothing else is changed. No tex
 第一张 · 2026-12-28：`frame-B-take1.webp`。构图、她、道具都对。Jackie 把服务生换成英俊的亚洲男人，其他不动，用 B2 在这张上改。
 
 写视频提示词时要对上的两处：扳手是她举着的，没有撑在桌上；服务生最后看着她微笑，前面倒酒时低着头。
+
+---
+
+### B2 — 换服务生 · The waiter only | end frame
+
+挂图：只挂 B 第一张的原图
+
+```
+[Image 1: approved end frame] This is an edit of image 1, not a new picture. Keep everything exactly as it is: the camera and framing, the art style, the visible paper grain, the flat matte colours, the light, the background, both tables, the champagne glass with the screw, the wrench, the drill, the blowtorch, the banknote, the silver bag, and the woman: her face, expression, eyes, hair, welding mask, hands, dress and grease marks.
+
+Vertical 9:16, one single still image.
+
+Change only who the waiter is. He is now a handsome East Asian man in his early thirties:
+- Light warm skin on his face, neck, ear and both hands, including the hand holding the bottle and the hand behind his back.
+- Neat, short, straight black hair, side-parted and swept back, clearly different from messy or curly hair.
+- A grown-up, elegant face in profile: a straight nose, a defined jaw, straight dark brows, warm dark eyes, clean-shaven.
+
+Everything else about him stays the same: his height, position, pose, the angle of his head, his gaze towards the woman, his warm open smile, his white shirt, black bow tie, black waistcoat, black trousers and black shoes, the bottle and the way he holds it.
+
+Nothing else is changed. No text.
+```
+
+结果 · 2026-12-28：只有服务生变了，其他和上一张对得上。Jackie 定稿。`frame-B-final.webp` 是聊天里收到的压缩版（1125×2000），原图在 Jackie 手上，做视频时尾帧挂原图。
