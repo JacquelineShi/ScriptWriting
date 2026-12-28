@@ -32,7 +32,7 @@ Setting, simple and flat: a plain cream wall on the left, a pale cream awning ac
 Only these three people. The heart is the only large red shape. No text, captions, borders or signs.
 ```
 
-第一张 · 2026-12-28：`frame-A-take1.webp`。构图、两个人、画风、裙子、隔壁桌都对。只有弹簧那头钉在了西装外面，没有通进衣服里。没有重出，用 `fix-spring.py` 在图上补回西装，存为 `frame-A-fixed.png`，等 Jackie 定稿。
+第一张 · 2026-12-28：`frame-A-take1.webp`。构图、两个人、画风、裙子、隔壁桌都对。只有弹簧那头钉在了西装外面，没有通进衣服里。没有重出，用 `fix-spring.py` 在图上补回西装，存为 `frame-A-fixed.png`，1125×2000。Jackie 2026-12-28 定稿，视频的首帧用这一张。她手上的原图约 4.5 MB，更大，但弹簧还在西装外面；出 B 时挂原图也可以，因为 B 里他和弹簧都不在。
 
 写视频提示词时要对上的几处：
 
