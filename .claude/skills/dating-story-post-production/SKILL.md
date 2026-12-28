@@ -36,6 +36,9 @@ Jackie, 2026-12-26; for this series only.
 - In the cover's params for `dating-explained/tools/cover.js`: `"up": 80`, `labelTop` 1301, `headTop` 1350, `syllTop` 1490, `lineTop` 1538. The logo stays at 1764; the grid does not show it on any series.
 - Keep faces, and anything the picture needs to be understood, between rows 240 and about 1160, where the fade into the panel begins.
 - The title is one line at the usual 119 px. If it does not fit, choose a shorter title; do not shrink it or break it in two (Jackie turned down both).
+- A long title that still fits at 119 px but runs close to the right edge keeps its size and closes its spacing a little: `"headLS": -0.016, "headWS": -0.05` gave "playing hard to get" a right margin of 70 px (EP07).
+- Start from `ep07/post/cover_params_v2.json`. The `cover_params.json` files of EP01 to EP06 hold the old positions; EP07 was first published with them, 80 px too low, and Jackie had to point it out (2026-12-28). `cover.js` now refuses those positions.
+- Set the new cover beside two earlier ones in the grid crop and check that the words sit on the same lines.
 - Before handing over a cover, crop it to rows 240 to 1680 and look: every word of the entry must be there with room under it.
 - The published covers of EP01 to EP04 and EP06 were redone this way on 2026-12-26, at her request. `dating-explained/tools/raise_cover.py` works from the finished cover, so the picture stays the same and only the panel and words move; run it with `0` as the last argument and it must give the old cover back. The new files are `*_cover_v2.png` beside the old ones. EP05 has no cover.
 - Jackie found on 2026-12-26 that her Instagram app lets her replace the cover image of a Reel that is already posted, and uploads the new covers herself. Instagram's help page still says a cover cannot be changed after upload, so do not promise this for other accounts.
