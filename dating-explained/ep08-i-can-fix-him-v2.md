@@ -27,8 +27,8 @@ He means it. He breaks. He comes back one part at a time. Good as new. Politely 
 
 ## 空间与人物 / The terrace
 
-纽约，阳光明媚的露天餐厅。画面中间一张铺白桌布的长桌，桌上两杯香槟，一小瓶白花。她坐在左边，他站在右边。她身后（画面左后方）是隔壁桌，一个女人独自坐着，脸一直挡在一本很大的菜单后面。奶油色的墙，浅色遮阳篷，远处很淡的楼，蓝天。
-A sunny New York terrace. One long table with a white cloth in the middle of the frame, two glasses of champagne, a small vase of white flowers. She sits on the left, he stands on the right. Behind her, back left, is the next table: a woman alone, her face behind a very large menu the whole time. Cream wall, pale awning, faint towers, blue sky.
+纽约，阳光明媚的露天餐厅。画面中间一张铺白桌布的小圆桌，桌上只有她的那杯香槟和银色晚宴包。她坐在左边，他站在右边。她身后（画面左后方）是隔壁桌，一个女人独自坐着，脸一直挡在一本很大的菜单后面。奶油色的墙，浅色遮阳篷，远处很淡的楼，蓝天。
+A sunny New York terrace. One small round table with a white cloth in the middle of the frame, with only her glass of champagne and her silver evening bag on it. She sits on the left, he stands on the right. Behind her, back left, is the next table: a woman alone, her face behind a very large menu the whole time. Cream wall, pale awning, faint towers, blue sky.
 
 **镜头只有一个规律：一直停在这张桌子的侧面，只推近和拉回。全片只离开一次，跟着那颗心往左走，然后自己回来。**
 **One camera rule: stay side-on at this table and only push in or ease back. It leaves once, following the heart to the left, and comes back without it.**
