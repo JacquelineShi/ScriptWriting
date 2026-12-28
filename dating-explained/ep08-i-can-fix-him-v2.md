@@ -39,8 +39,8 @@ A sunny New York terrace. One small round table with a white cloth in the middle
   The series lead. Tousled dark brown hair, thick eyebrows. Navy suit, white shirt, no tie this time. The red belongs to the heart.
 - **隔壁桌的女人 / The woman at the next table**：金色短发，浅蓝色裙子，干干净净。她从头到尾没看见维修，只看见成品。
   Short blonde hair, pale blue dress, spotless. She misses the whole repair and sees only the result.
-- **服务生 / The waiter**：深棕色皮肤，短卷发，白衬衫，黑马甲。英俊，真诚，完全不知道自己少了颗螺丝。
-  Dark brown skin, short curls, white shirt, black waistcoat. Handsome, sincere, unaware he is missing a screw.
+- **服务生 / The waiter**：英俊的亚洲男人，利落的黑色短发，侧分往后梳，白衬衫，黑马甲，黑领结（Jackie 定，2026-12-28）。真诚，完全不知道自己少了颗螺丝。
+  A handsome East Asian man, neat short black hair, side-parted and swept back, white shirt, black waistcoat, black bow tie. Sincere, unaware he is missing a screw.
 - **红心 / The heart**：红色金属，两只手捧得住，后面连着一小截弹簧，通到他胸口里。修好以后，弹簧没有了，可以真的送出去。
   Red metal, a two-handed size, on a short spring that runs back into his chest. Once repaired the spring is gone, and it can really be given away.
 - **晚宴包 / The evening bag**：银色，手掌大。一共打开三次，掏出来的东西一次比一次大。
