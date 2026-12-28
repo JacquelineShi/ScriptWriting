@@ -1,6 +1,6 @@
 # EP07 Playing Hard to Get · 发布 · Publishing (2026-12-26)
 
-封面 · Cover: Jackie 选 A，他抱着花回头望，她蹲在树篱后面偷看，副标题 "totally not following him"（2026-12-26）。成品 `post/EP07_cover.png`，从第一条 480p 的 20.9 秒截的，放大到 1080。她没用 "she hasn't even noticed he left"：和画面说反了。
+封面 · Cover: Jackie 选 A，他抱着花回头望，她蹲在树篱后面偷看，副标题 "totally not following him"（2026-12-26）。成品 `post/EP07_cover_v2.png`（2026-12-28 重做：词条上移 80 像素、标题 119 号字，和 EP01 到 EP06 的新封面对齐；第一版 `post/EP07_cover.png` 用了旧版式，副标题在 Instagram 网格里压到播放量），从第一条 480p 的 20.9 秒截的，放大到 1080。她没用 "she hasn't even noticed he left"：和画面说反了。
 
 One shared Metricool post for all three platforms, same as EP01 to EP06. The YouTube title goes in its own field. Draft, waiting for Jackie.
 
