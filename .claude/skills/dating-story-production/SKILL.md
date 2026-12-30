@@ -5,7 +5,7 @@ description: Produce episodes of Love & Other Uncertainties, the Bondary Origina
 
 # Dating Story Production Skill
 
-Version 1.12 (Claude edition)
+Version 1.13 (Claude edition)
 
 ## Purpose and format
 
@@ -42,6 +42,10 @@ Then check every gag against real life (agreed with Jackie, 2026-12-26, from the
 - No behaviour behind the gag: Playing Hard to Get V2 built a set of cartoon rules (he taps his heel and she hops, his shoes work her like a remote control). Nobody could say which dating behaviour that was. The action kept growing and the people got thinner.
 - Behaviour at life size: V3 had the true behaviour (he walks away, so she races round a hedge to bump into him by chance) but played it like a live-action rom-com scene, with nothing impossible in the picture.
 - When a beat fails either column, cut it or rework that beat. Do not add a rule to the world to keep it, and do not shape the story to fit a location that was designed first.
+
+### Two lightweight quality gates before paid generation (Jackie, 2026-12-30)
+
+Use both checks below in the existing Output 1 and Output 3 gates respectively. They are checks on the work already being delivered, not separate production deliverables. Neither requires generating storyboard images, animatics or test clips. Preserve the intended uninterrupted one-take workflow for Dating, Explained. Passing these checks reduces avoidable script and prompt errors; it does not guarantee comedy, timing or the quality of a generated performance.
 
 ### Pacing: how much fits in how many seconds
 
@@ -180,6 +184,13 @@ End at story approval. Do not generate a separate scene breakdown at this stage.
 - The table of causes in a "Dating, Explained." script gets a middle column: 看到或经历了什么 / 心里是什么 / 所以做了什么. If the middle cell cannot be filled, the action has no reason yet.
 - Read the script through as feelings only. They should form a line that makes sense by itself, each one growing out of the one before.
 
+**Gate A: Camera-only causal audit (Output 1, before story approval).** A screenplay can make a weak turn sound natural by explaining a thought the audience will never see. Temporarily strip all author-only explanations and inner states ("he mistakes her for a repair worker", "she realizes", "he changes his mind"). Re-read the events from a cold viewer's perspective, retaining only what is actually visible or, in a dialogue episode, actually audible/readable. For a no-dialogue episode the pictures must carry the causal chain on their own.
+
+- At every significant change of intention, allegiance, emotion or behaviour, trace: previous intention/state (as established on screen) -> visible trigger -> visible reaction -> new action. The viewer must be able to connect the change to the trigger, in the order the viewer actually sees it. Check especially changes between affectionate and distant behaviour, attraction shifting to another character, reveals and the final payoff.
+- Do not give credit for a psychological explanation merely because it makes sense on the page. If the trigger is invisible, arrives after the reaction, or does not explain the new action, flag the exact beat and repair the script before story approval. Make the missing causal link legible through an action, object, eyeline or reaction; trim/rework the premise if it cannot be shown economically. Preserve deliberate ambiguity where it is the intended emotional truth, while making the visible situation and choice intelligible.
+- Example from I Can Fix Him: "He sees her covered in oil, mistakes her for a repair worker, and turns to another woman" sounds plausible in prose. On camera it only shows him seeing oil and turning to someone else. Oil stains alone do not convey that mistaken identity or explain the sudden loss of interest. A legible alternative is to establish the new woman first, show the repaired heart react to her, then show the man's reaction and the heart visibly pulling him toward her. Do not reverse trigger and reaction, and do not require the viewer to read a character's mind.
+- This stripped camera-only pass is diagnostic only. Keep the approved script's internal motives/emotional progression intact. Never use the stripped version as the generation prompt. Surface only material gaps and proposed repairs alongside Output 1; no need to make or generate additional frames to pass it.
+
 ### Output 2 — Storyboard Prompt Pack
 
 **First the cuts, then the frames.** Before writing any image prompt, write a cut-by-cut table: for every cut, what the last picture of one clip and the first picture of the next have in common (an object, a gesture, a direction, a stillness) and how the sound crosses. Every start and end frame is chosen from that table. Working out transitions after the frames exist risks wasting them (Jackie, 2026-12-22).
@@ -283,6 +294,14 @@ Example (Ghosting, clip 1): "Sound: no music, sound effects only. Rushing wings 
 - The named feeling is for the model only. It is never spoken as dialogue or inner voice, and never put on screen.
 - Hand her the feelings as a small table (time / each character) with the prompt. She can check a feeling at a glance; she cannot judge acting from a long prompt.
 
+**Gate B: Performance and beat-fidelity audit (Output 3, before prompt approval).** Compare the actual final video prompt against the approved script beat by beat, not against a summary of the script. Do this after every prompt rewrite, even when the script is unchanged. A literal list of movements is insufficient as direction for the video model.
+
+- Map every approved story-critical trigger, action, reaction, change of expression, transition and payoff to an explicit timed line in the final prompt. Check the order and the time budget; causes, reactions and consequences must be separately legible. Read the prompt itself, not the intended meaning or other documents. No critical beat may exist only in the script or in the assistant's head.
+- For each active character in each beat, retain the approved emotion, immediate intention/motive and its cause before the action; specify a concrete expressive action, face/eyeline or body language that conveys it and how the feeling changes into the next beat. Where necessary, state the emotional continuity through the transition. Write performance guidance in the model prompt; do not turn unspoken motivation into dialogue, narration or text. The director's intended psychology may help the model play an action but cannot substitute for the visible causal evidence verified in Gate A.
+- Example: "He turns to look at another woman" is a literal movement. "After the repaired heart visibly leaps at the woman, he is startled, looks down at the heart, follows its pull with his eyes and leans forward involuntarily" specifies the cause, emotional reaction and how to play the movement. Use the actual approved emotional arc, not an invented one.
+- Check for any missing or altered actions and emotions by comparing script -> final prompt line-by-line (including at handoffs and revised segments). If a beat is missing or squeezed out, fix the prompt or adjust the pacing with Jackie before handing it over. Do not silently shorten, merge or omit it to save time. Confirm that the model has the performance guidance in the prompt itself.
+- Keep this audit lightweight: fold it into the existing pacing and emotion tables; report only material gaps/fixes rather than producing a new director's document. Passing Gate B catches avoidable prompt omissions and literal acting instructions; the model's actual final performance still needs review.
+
 For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescribing visual details already established by an approved start frame. Add specific constraints only for new requirements or known recurring failures. Ensure the two sides of every scene boundary match. Preserve exact user-approved product UI and message wording. If no editing is needed beyond assembly, say so; do not create unnecessary post tasks. Use local clip times and reconcile them with the global episode runtime. Stop for prompt approval; the user generates manually.
 
 ## Final pre-generation checklist
@@ -295,6 +314,9 @@ For image-to-video, prioritize motion, dialogue, camera and sound. Avoid redescr
 - Every video prompt has all of: title with timecode, Length, Format, frames, References, style line, characters, Setting held throughout, Transition in, timed beats with camera, Transition out, Sound.
 - "Dating, Explained." only: a character is already acting on the first frame, and the next action comes within the first second.
 - Comic "Dating, Explained." episodes only: the script carries the table of real behaviours, and every beat has both columns filled, a behaviour a viewer recognises and how the picture enlarges it.
+- Gate A passed: a cold, camera-only read of the script shows each important change of intention through a legible trigger, reaction and subsequent action, without relying on author-only psychological explanations.
+- Gate B passed: the final timed video prompt retains every approved story-critical action, trigger, reaction and emotional beat, gives the model motivation and concrete performance direction, and has no silent omissions.
+
 - Both series: the script names the feeling before each action, and the feelings read as one line that makes sense by itself.
 - Both series: every beat of a video prompt names what each character feels before the action and the face, and each character has a one-line emotional arc at the top. Read alone, a beat says what the character is feeling.
 - Sound and dialogue are planned in Output 1 and included in each Output 3 prompt as needed, including silence and bridge timing.
